@@ -1,0 +1,40 @@
+# Explicit trusted-cohort experiment. The general lane never claims native jobs.
+# Set ENABLE_EXPERIMENTAL_CKKS=true for API admission, then use both Compose files.
+# For hostile inputs deploy this worker on a separate hardened host/VM; container
+# isolation and resource-limited subprocesses are not a confidential enclave.
+services:
+  crypto-worker:
+    build:
+      context: .
+      dockerfile: infra/crypto/Dockerfile
+    init: true
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    pids_limit: 96
+    mem_limit: 2g
+    cpus: 2
+    tmpfs: ['/tmp:rw,nosuid,nodev,noexec,size=64m,mode=1777']
+    environment:
+      SKYLEE_MODE: ${SKYLEE_MODE:-local}
+      SERVICE_ROLE: worker
+      WORKER_LANE: crypto
+      ENABLE_EXPERIMENTAL_CKKS: ${ENABLE_EXPERIMENTAL_CKKS:?explicitly enable the trusted cohort experiment}
+      LOCAL_MASTER_KEY: ${LOCAL_MASTER_KEY:-}
+      GRAPH_LINK_KEY: ${GRAPH_LINK_KEY:-}
+      KMS_KEY_ID: ${KMS_KEY_ID:-}
+      S3_KMS_KEY_ID: ${S3_KMS_KEY_ID:-}
+      S3_ENDPOINT: ${S3_ENDPOINT:-http://minio:9000}
+      S3_BUCKET: ${S3_BUCKET:-skylee-private}
+      PROVIDERS_JSON: ${PROVIDERS_JSON:?run bootstrap}
+      RECEIPT_SIGNING_KEY: ${RECEIPT_SIGNING_KEY:-}
+      AWS_DEFAULT_REGION: ${AWS_DEFAULT_REGION:-us-east-1}
+      DATABASE_URL: postgresql://skylee_worker:${WORKER_DB_PASSWORD}@postgres:5432/skylee
+      REDIS_URL: redis://:${REDIS_PASSWORD}@redis:6379/0
+      HF_HUB_OFFLINE: '1'
+      TRANSFORMERS_OFFLINE: '1'
+    depends_on:
+      postgres: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    networks: [private]

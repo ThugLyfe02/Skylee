@@ -1,0 +1,11 @@
+{
+  "application_version": "0.4.0",
+  "typed_operations": 80,
+  "http_paths": 39,
+  "sql_prepare_statements": 28,
+  "frontier_database_assertions": 24,
+  "python_files": 97,
+  "implementation_marker_matches": 0,
+  "python_ast": "passed",
+  "dependency_components": 245
+}

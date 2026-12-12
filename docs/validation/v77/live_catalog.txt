@@ -1,0 +1,12 @@
+221 historical catalog contracts compatible
+231 V7.5 catalog contracts compatible
+240 V7.6 catalog contracts compatible
+248 V7.7 catalog contracts exact
+Traceback (most recent call last):
+  File "/mnt/data/v77/skylee/scripts/check_contract_compat.py", line 40, in <module>
+    from skylee.sovereign.service import catalog
+  File "/mnt/data/v77/skylee/backend/skylee/sovereign/service.py", line 9, in <module>
+    from ..db import scoped,audit
+  File "/mnt/data/v77/skylee/backend/skylee/db.py", line 3, in <module>
+    import asyncpg
+ModuleNotFoundError: No module named 'asyncpg'

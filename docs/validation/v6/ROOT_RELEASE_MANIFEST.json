@@ -1,0 +1,1898 @@
+{
+  "project": "Skylee",
+  "version": "0.6.0",
+  "release": "V6 Horizon Intelligence",
+  "created_at_utc": "2026-12-02T04:24:23.163871+00:00",
+  "source_base": "Skylee_V5_Discovery_Intelligence.zip",
+  "source_base_sha256": "897eb118bd4f6115431c0a2a69f3f344162c4fa08c97cb308e5b9d16a52b8427",
+  "capabilities": {
+    "new_operations": 50,
+    "total_operations": 191,
+    "families_added": 20,
+    "new_checked_computation_families": 17,
+    "total_checked_computation_families": 32,
+    "new_database_tables": 3
+  },
+  "validation": {
+    "release": "Skylee V6",
+    "version": "0.6.0",
+    "new_operations": 50,
+    "registered_operations": 191,
+    "new_capability_families": 20,
+    "new_replay_families": 17,
+    "total_replay_families": 32,
+    "new_database_tables": 3,
+    "new_tests": 295,
+    "pytest": {
+      "passed": 1167,
+      "skipped": 1,
+      "warnings": 1,
+      "subtests_passed": 18,
+      "seconds": 24.9
+    },
+    "postgres": {
+      "server_version": "16.10",
+      "pgvector_version": "0.8.1",
+      "relations": 46,
+      "verification": "disposable_loopback_role_separated_database",
+      "v6_prepared_statements": 8,
+      "v6_assertions": 43,
+      "network_role_tests": 11
+    },
+    "source_checks": {
+      "syntax_files": 162,
+      "operations": 191,
+      "http_paths": 39,
+      "version": "0.6.0",
+      "compose_settings_forwarded": [
+        "SKYLEE_ROYALTY_POOLS_JSON",
+        "CHAT_REFILL_PER_MINUTE",
+        "CHAT_BURST",
+        "SKYLEE_VOICE_ASR_SHA256"
+      ],
+      "compose_runtime_executed": false,
+      "docker_available": false,
+      "node_version": "v24.22.3",
+      "csp_check": "passed",
+      "ruff_F_E9": "passed",
+      "dependency_components": 245,
+      "redis_server_available": false,
+      "compose_static_yaml_parse": "passed; API/worker inherit all four V6 settings; interpolation and runtime not executed"
+    },
+    "files": {
+      "REPORT.md": {
+        "bytes": 10351,
+        "sha256": "5c4ad76f789ad01dec2f9391cba5748015700a980e89ecc885fd9e880856fcdb"
+      },
+      "database-engine.txt": {
+        "bytes": 7936,
+        "sha256": "c4ea2f4049ade4d83c59d220599b12530214e2303e74b671b4fe1a1f3e8bd357"
+      },
+      "fresh-schema.sql": {
+        "bytes": 56872,
+        "sha256": "aa2deddbbb6a014d85bec012c4d0bd8931e95c217df950b9d49176aa115fc828"
+      },
+      "frontend-build.txt": {
+        "bytes": 503,
+        "sha256": "1f44cf68bee075f59c8007e0dbf170120b094f79963abe85a3ff38e0abaa098b"
+      },
+      "network-postgres.txt": {
+        "bytes": 3561,
+        "sha256": "fed670906563c488550c77e2490efd67e7f3f0ad5541bfede64575901aca586b"
+      },
+      "postgres-environment.json": {
+        "bytes": 141,
+        "sha256": "fa2005fce3cb2d1bd0a79d085ae8a84c1f21727971151ec1559f8f059d9dbaf0"
+      },
+      "postgres-setup.txt": {
+        "bytes": 9091,
+        "sha256": "49140ff0f87f065b27bd8e195a98716070acaee8cc71de0bf105745b63a0de3f"
+      },
+      "postgres_checks.sql": {
+        "bytes": 19340,
+        "sha256": "4b41fe6f45fb9dfe070c87270465373ee1575187e4ef247431f4e976d9e32770"
+      },
+      "pytest.txt": {
+        "bytes": 2103,
+        "sha256": "0daf3de71df0e05a7beab1d6a3c656cf731d0afdb8d4e5864109b89c1ca14ad5"
+      },
+      "pytest.xml": {
+        "bytes": 165146,
+        "sha256": "6c028942ea338f645c1b6fe861e3a66ba9310ac849cabe6a211f3ac46c990635"
+      },
+      "ruff.txt": {
+        "bytes": 102,
+        "sha256": "a86f560a13bf1c24ed0202c562be3cf37381588cbda3a6584766357bf53a1bf7"
+      },
+      "source_checks.json": {
+        "bytes": 574,
+        "sha256": "8635efff1f7ab2b7686e4779614446335ddcd6fbb07347fc1a8f5e5440e3504d"
+      },
+      "v31-engine.txt": {
+        "bytes": 795,
+        "sha256": "b5e3dc1756e9dc3037e58b5a7eb4906797e9c82b8b5710f5c2122e2b3efe46c9"
+      },
+      "v4-engine.txt": {
+        "bytes": 4096,
+        "sha256": "f5ee0d7d761b37d4b384c809fd7f8be3aa71ed55df17f04d2cfdaadd71dfd190"
+      },
+      "v5-engine.txt": {
+        "bytes": 7295,
+        "sha256": "21a2d40ea6cbd2510ceb861437002344800b4d03cdb71780397e2d3fa6855013"
+      }
+    }
+  },
+  "changes_from_base": {
+    "added": [
+      "backend/skylee/sovereign/adaptive.py",
+      "backend/skylee/sovereign/automata.py",
+      "backend/skylee/sovereign/chaos.py",
+      "backend/skylee/sovereign/compute_economics.py",
+      "backend/skylee/sovereign/conjectures.py",
+      "backend/skylee/sovereign/consolidation.py",
+      "backend/skylee/sovereign/credentials.py",
+      "backend/skylee/sovereign/dialect.py",
+      "backend/skylee/sovereign/extraction_shield.py",
+      "backend/skylee/sovereign/governor.py",
+      "backend/skylee/sovereign/hardware.py",
+      "backend/skylee/sovereign/portable.py",
+      "backend/skylee/sovereign/prior_art.py",
+      "backend/skylee/sovereign/probes.py",
+      "backend/skylee/sovereign/royalties.py",
+      "backend/skylee/sovereign/royalty_state.py",
+      "backend/skylee/sovereign/spatial.py",
+      "backend/skylee/sovereign/spectral.py",
+      "backend/skylee/sovereign/structuring.py",
+      "backend/skylee/sovereign/survival.py",
+      "backend/skylee/sovereign/voice.py",
+      "db/horizon_schema.sql",
+      "docs/V6_BLUEPRINT.md",
+      "docs/V6_CAPABILITY_MATRIX.md",
+      "docs/V6_CONTROL.md",
+      "docs/V6_DEPLOYMENT.md",
+      "docs/V6_ENGINEERING.md",
+      "docs/V6_EXPERIENCE.md",
+      "docs/V6_EXPERIENCE_SECURITY_REVIEW.md",
+      "docs/V6_NUMERICAL.md",
+      "docs/V6_REVIEW.md",
+      "docs/validation/v5/REPORT.md",
+      "docs/validation/v6/REPORT.md",
+      "docs/validation/v6/database-engine.txt",
+      "docs/validation/v6/fresh-schema.sql",
+      "docs/validation/v6/frontend-build.txt",
+      "docs/validation/v6/manifest.json",
+      "docs/validation/v6/network-postgres.txt",
+      "docs/validation/v6/postgres-environment.json",
+      "docs/validation/v6/postgres-setup.txt",
+      "docs/validation/v6/postgres_checks.sql",
+      "docs/validation/v6/pytest.txt",
+      "docs/validation/v6/pytest.xml",
+      "docs/validation/v6/ruff.txt",
+      "docs/validation/v6/source_checks.json",
+      "docs/validation/v6/v31-engine.txt",
+      "docs/validation/v6/v4-engine.txt",
+      "docs/validation/v6/v5-engine.txt",
+      "frontend/public/voice-capture-processor.js",
+      "frontend/src/HorizonCapabilities.ts",
+      "frontend/src/VoiceCapture.tsx",
+      "frontend/src/voicePcm.ts",
+      "scripts/portable_context.py",
+      "scripts/smoke_horizon.py",
+      "scripts/verify_competence.py",
+      "tests/test_v6_control.py",
+      "tests/test_v6_controller.py",
+      "tests/test_v6_database.py",
+      "tests/test_v6_engineering.py",
+      "tests/test_v6_experience.py",
+      "tests/test_v6_numeric.py",
+      "tests/test_v6_security_review.py"
+    ],
+    "modified": [
+      ".env.example",
+      ".github/workflows/verify.yml",
+      "README.md",
+      "VALIDATION.md",
+      "backend/skylee/config.py",
+      "backend/skylee/main.py",
+      "backend/skylee/parser.py",
+      "backend/skylee/sovereign/api.py",
+      "backend/skylee/sovereign/common.py",
+      "backend/skylee/sovereign/discovery.py",
+      "backend/skylee/sovereign/evidence.py",
+      "backend/skylee/sovereign/frontier_common.py",
+      "backend/skylee/sovereign/proof_loop.py",
+      "backend/skylee/sovereign/service.py",
+      "db/schema.sql",
+      "docker-compose.yml",
+      "docs/dependency_sbom.cdx.json",
+      "docs/openapi.json",
+      "docs/operation_catalog.json",
+      "frontend/nginx.conf",
+      "frontend/package-lock.json",
+      "frontend/package.json",
+      "frontend/src/ArtifactPreview.tsx",
+      "frontend/src/FrontierWorkbench.tsx",
+      "frontend/src/IntelligenceStudio.tsx",
+      "frontend/src/main.tsx",
+      "frontend/src/style.css",
+      "requirements-test.txt",
+      "scripts/smoke_discovery.py",
+      "scripts/sync_artifact_csp.py",
+      "scripts/verify_local_postgres.py",
+      "scripts/verify_proof_bundle.py"
+    ],
+    "removed": []
+  },
+  "source_files": [
+    {
+      "path": ".env.example",
+      "bytes": 2887,
+      "sha256": "87758becf5e8b56602f7dbe1d54c8b294a8ec5ec3995e05a8171e17550949e4a"
+    },
+    {
+      "path": ".github/workflows/verify.yml",
+      "bytes": 3709,
+      "sha256": "7de84cf65a34b1f204d37b8621fce37bbfb44575aaa4dd1de62ba691174edadd"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 72,
+      "sha256": "ed26af06449170dfe56377b1e51dbe91c0de97cb9cb6ad676d28ff06dc242d48"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 1905,
+      "sha256": "e0521157455ad2352265ea3dc7ffd9bdbafb16415abf74e0957820fd69a47b4f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 23741,
+      "sha256": "08c79afd14763be38ec226c16c02c12b09b4a4619b658dc38666737d8c61d986"
+    },
+    {
+      "path": "VALIDATION.md",
+      "bytes": 10350,
+      "sha256": "ae19fe6975333702865315d8b7505295bcc0ecbf3132ec4a587ca9a9f6b87739"
+    },
+    {
+      "path": "backend/.dockerignore",
+      "bytes": 29,
+      "sha256": "3e73f60dc0cd11a1701e83aa16773a983e07e0da95eb97ff74d57ca75ab140e4"
+    },
+    {
+      "path": "backend/Dockerfile",
+      "bytes": 764,
+      "sha256": "f82edfb0b40b4a8ba52505500b4a94fcae63643abc60c2531db2e288ea72ceb6"
+    },
+    {
+      "path": "backend/requirements.lock",
+      "bytes": 350553,
+      "sha256": "48a1df59e6f2e910cb173c6a871ba97c9d24dc30aedf079a3e183eee252f8202"
+    },
+    {
+      "path": "backend/requirements.txt",
+      "bytes": 409,
+      "sha256": "e4de05dbe6b114b88d9fb8009394244cb1f2be72b26eca4e0dfc69b7f14652ce"
+    },
+    {
+      "path": "backend/skylee/__init__.py",
+      "bytes": 45,
+      "sha256": "4c5acaa1308a89256a96aa71eae22477c5a6cf65ead0f19c9591559e1518d5fb"
+    },
+    {
+      "path": "backend/skylee/admin.py",
+      "bytes": 12139,
+      "sha256": "4d85b09aef05765d182386c90890b3b379e5c90d453a207b5f1cab881e18e9a8"
+    },
+    {
+      "path": "backend/skylee/auth.py",
+      "bytes": 2224,
+      "sha256": "c109321d80938cde39603858b8b0acd5287259d76756b0047b4b302176b4ec4d"
+    },
+    {
+      "path": "backend/skylee/config.py",
+      "bytes": 12647,
+      "sha256": "5c0a63d7ad06548dc3764fcbe7ee69135d0bbd3f0d8d062d78c9a25ffd404184"
+    },
+    {
+      "path": "backend/skylee/crypto.py",
+      "bytes": 4000,
+      "sha256": "4b71f8d8198f773096352c3c667d791d8bc08823b793f0e748e724881cddf885"
+    },
+    {
+      "path": "backend/skylee/db.py",
+      "bytes": 1178,
+      "sha256": "c39f1e50f724a46d055727eed71869264b241091f7d262f6c3b2f3dbd3c3bd33"
+    },
+    {
+      "path": "backend/skylee/intelligence/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "backend/skylee/intelligence/api.py",
+      "bytes": 9399,
+      "sha256": "cd017e5fa3a12494095684e63956420209ef006de5b629519f64399da13eb8c8"
+    },
+    {
+      "path": "backend/skylee/intelligence/backfill.py",
+      "bytes": 1207,
+      "sha256": "e6af681c2e7fc39c3c910823fe35afff13c868cd2e04e9788b839409554fe402"
+    },
+    {
+      "path": "backend/skylee/intelligence/context.py",
+      "bytes": 4201,
+      "sha256": "17e8147554dd6756b38a33d9166adf5feefdd2777d390b1a98df507ac92273dc"
+    },
+    {
+      "path": "backend/skylee/intelligence/counterfactual.py",
+      "bytes": 9250,
+      "sha256": "d7eb79d55cc9e5d71cea4c5002e3529f0b2db24097b439dfa2263524c66065f0"
+    },
+    {
+      "path": "backend/skylee/intelligence/epistemic.py",
+      "bytes": 3423,
+      "sha256": "233498cb0dd606de0c7b5e8dcbea23e17e423a8ab50be61ff62671afbe3eb1be"
+    },
+    {
+      "path": "backend/skylee/intelligence/firewall.py",
+      "bytes": 3081,
+      "sha256": "01c6da98ec9d5f3211b45b71f0902814937139c54a567064210a8953d065c6aa"
+    },
+    {
+      "path": "backend/skylee/intelligence/observatory.py",
+      "bytes": 1183,
+      "sha256": "7ab3f846b28a6cfe51010374c0c46b94e486c06142f2b56eaba35ff7bb942336"
+    },
+    {
+      "path": "backend/skylee/intelligence/retrieval.py",
+      "bytes": 7901,
+      "sha256": "94cbc4176c411692b28d4f4a0a885d2aff52afeb7e7c5cbbfc0ab2273c076a59"
+    },
+    {
+      "path": "backend/skylee/intelligence/scheduler.py",
+      "bytes": 4521,
+      "sha256": "b97151ffb8c55810f70935d023e52b8765b3f654b80a93a3ac7ea09df795528e"
+    },
+    {
+      "path": "backend/skylee/intelligence/temporal.py",
+      "bytes": 4495,
+      "sha256": "61627096913a905153238bda8cd236bf11c980caba9ca5fd9f468de50c7c1363"
+    },
+    {
+      "path": "backend/skylee/main.py",
+      "bytes": 39173,
+      "sha256": "88ecb0daf07935b087fe37aee11530028d0d16a31c6b5b50242c926e7096d169"
+    },
+    {
+      "path": "backend/skylee/models.py",
+      "bytes": 2414,
+      "sha256": "03b201bfd072f4e2fdf064dad4e1bb3a24822e4800aeb5f4616ee46c18f3d478"
+    },
+    {
+      "path": "backend/skylee/parser.py",
+      "bytes": 6995,
+      "sha256": "0389bce7feaf6fd159e28d88651bdfd6d5952a47bfe4298a0c4571c0f1984d11"
+    },
+    {
+      "path": "backend/skylee/pii.py",
+      "bytes": 3554,
+      "sha256": "03e03f406ccf8df4c3e814378bfdd0fdfe7adedac3892a86ebeed423e4202f7b"
+    },
+    {
+      "path": "backend/skylee/prompt_lab.py",
+      "bytes": 3424,
+      "sha256": "8578687080951244f34eb08acac6531e5bfd63e9c3a8579807f1497651dabdde"
+    },
+    {
+      "path": "backend/skylee/providers.py",
+      "bytes": 32132,
+      "sha256": "6ed52d960b0a9d88066db4adabdd79f21ee90f9198c5006c429da9faf1ac0692"
+    },
+    {
+      "path": "backend/skylee/rag.py",
+      "bytes": 3959,
+      "sha256": "4165b7192e9ab4b1c43020cc101ecfa11da49414ccc344add2b38bda5f47c404"
+    },
+    {
+      "path": "backend/skylee/router.py",
+      "bytes": 11161,
+      "sha256": "6ea9f8453817a3c7694144f9480496bddd2c1d88b79088129aec90471f541758"
+    },
+    {
+      "path": "backend/skylee/sovereign/__init__.py",
+      "bytes": 74,
+      "sha256": "559ca0c4a07d89629abf1e79a4f3c1db6c0a98441afdc275801729fe84fe7d47"
+    },
+    {
+      "path": "backend/skylee/sovereign/abstractions.py",
+      "bytes": 12582,
+      "sha256": "08d1befd4cb60748e70f60907a1ddcb36558ec2b23d5d48e83f5e6a06f4dbe20"
+    },
+    {
+      "path": "backend/skylee/sovereign/adaptive.py",
+      "bytes": 8589,
+      "sha256": "7281f823f4bb46ecc3128eb04e84381dcb6c685ed7a11c4f51951f6f474c2aee"
+    },
+    {
+      "path": "backend/skylee/sovereign/api.py",
+      "bytes": 11791,
+      "sha256": "1bc1ee00ecd5aae2e2f69da53034f9d8208526be837543ec54f99ab5ac836886"
+    },
+    {
+      "path": "backend/skylee/sovereign/artifact_apps.py",
+      "bytes": 17244,
+      "sha256": "ab280d6718bde24436707b91cb0e4bd2561b7d76d897834fbd7b1f6e5c9d0598"
+    },
+    {
+      "path": "backend/skylee/sovereign/artifact_runtime.js",
+      "bytes": 15927,
+      "sha256": "e5cd18dc08ca74984ecc22f6c2071dc4e5e16356c658d65095072e29e79a7a3e"
+    },
+    {
+      "path": "backend/skylee/sovereign/assurance_state.py",
+      "bytes": 11303,
+      "sha256": "8963243ee5ea1c4676b26d79dee69dfae129862c2ddebcd0d1963d7f3b72c559"
+    },
+    {
+      "path": "backend/skylee/sovereign/automata.py",
+      "bytes": 16268,
+      "sha256": "33506b63f6f43e2c57168bef5d1f0e34ff02d5a858a59124a019f661b62fa55c"
+    },
+    {
+      "path": "backend/skylee/sovereign/belief_design.py",
+      "bytes": 20025,
+      "sha256": "89358afe8a335b6b23d1445ff7a0d919f38dd1fe2e3bc4e7b1d7ef00d3305ac9"
+    },
+    {
+      "path": "backend/skylee/sovereign/binary_intelligence.py",
+      "bytes": 53047,
+      "sha256": "f0b57b1746d7168f60d46d9cbcdb8074ce6285126d619f17e4403912abd3b86a"
+    },
+    {
+      "path": "backend/skylee/sovereign/bounty.py",
+      "bytes": 17369,
+      "sha256": "e810369d166bff8219b9d283f6d543d6319842ffd93114cccd14ba9efedce9b7"
+    },
+    {
+      "path": "backend/skylee/sovereign/canary.py",
+      "bytes": 9052,
+      "sha256": "ffa7e9b2718da9d67a64f831b1d1a4ee01f5ad0ab28a967710fac43713376d01"
+    },
+    {
+      "path": "backend/skylee/sovereign/causal.py",
+      "bytes": 25783,
+      "sha256": "3ff5508a98dcd0f6d1ed675a94acfc7031c3b81073dec05d87e10b66ebede1c7"
+    },
+    {
+      "path": "backend/skylee/sovereign/chaos.py",
+      "bytes": 20924,
+      "sha256": "92b7f9f3af4e502c74f0645767a7ee1357642434da5a4bb78e05322d7aa8921f"
+    },
+    {
+      "path": "backend/skylee/sovereign/chat_bridge.py",
+      "bytes": 4175,
+      "sha256": "150237cb26ad6f81795e119a88cd04b212992c3ad8c7e9f29e9c4ba018595473"
+    },
+    {
+      "path": "backend/skylee/sovereign/common.py",
+      "bytes": 16209,
+      "sha256": "8cd4ce6998bf23474199a4b67472d2a405853d83e1958e170ae51e1998f8bb45"
+    },
+    {
+      "path": "backend/skylee/sovereign/compute_economics.py",
+      "bytes": 12402,
+      "sha256": "05c071aebcd53bb99bd8a9174e7790abfd760258d82380da141f1c5e14e35038"
+    },
+    {
+      "path": "backend/skylee/sovereign/conjectures.py",
+      "bytes": 14662,
+      "sha256": "6a87bdbf0f055af90f7edaf4537f53fdf7e1a73b11419f252a1b1a9997ed7e5a"
+    },
+    {
+      "path": "backend/skylee/sovereign/connectors.py",
+      "bytes": 39260,
+      "sha256": "0d4c7727338b9c857d7bba23901bdb33a2deaba5ad36e3588f154a06b7472bb5"
+    },
+    {
+      "path": "backend/skylee/sovereign/consolidation.py",
+      "bytes": 11321,
+      "sha256": "190f30de2749c373bd47eebc3ceeb48ef1b5c329356a0094e9551b1e86823e9e"
+    },
+    {
+      "path": "backend/skylee/sovereign/controller.py",
+      "bytes": 20886,
+      "sha256": "7f078a7a058f6906f1175ad3d7015fcb22eee5956bde791650806550ccc43797"
+    },
+    {
+      "path": "backend/skylee/sovereign/credentials.py",
+      "bytes": 14017,
+      "sha256": "6ff52ade1cfd0d214cb934105da4b25065af19df53812d8e757c615c7760666f"
+    },
+    {
+      "path": "backend/skylee/sovereign/dialect.py",
+      "bytes": 15712,
+      "sha256": "74aafd2039645c693861bdb264dd7e91c83851901b6c8ed7361950829cb2cf54"
+    },
+    {
+      "path": "backend/skylee/sovereign/discovery.py",
+      "bytes": 4026,
+      "sha256": "22cd0a0a5dc67be7f0e073dff3374ee13dbbbb6fd526d7c6232ece87d7add978"
+    },
+    {
+      "path": "backend/skylee/sovereign/documents.py",
+      "bytes": 19200,
+      "sha256": "2620407b71cf80fcf51ec565615f4271cc188a435998b31486e06e26eb74b691"
+    },
+    {
+      "path": "backend/skylee/sovereign/evidence.py",
+      "bytes": 29232,
+      "sha256": "9e103ba4b968b226304ea67e402966c3c97fb2e6598bf2f0acd89e59510d475d"
+    },
+    {
+      "path": "backend/skylee/sovereign/execution.py",
+      "bytes": 29563,
+      "sha256": "50e1decb1b91767e5239f0e1935b0788a8a87c7f0e7f1e470b510075f8329f44"
+    },
+    {
+      "path": "backend/skylee/sovereign/extraction_shield.py",
+      "bytes": 9071,
+      "sha256": "2a6912cb43ec9ad9ec368c3a72e3e012b1e46d6571b69089e27faf543bf41cf9"
+    },
+    {
+      "path": "backend/skylee/sovereign/forensics.py",
+      "bytes": 18344,
+      "sha256": "7a2a6eb51db167370b567a24b841dc788826ccbf72e966eeb65980e84a59ceb9"
+    },
+    {
+      "path": "backend/skylee/sovereign/formal.py",
+      "bytes": 14543,
+      "sha256": "984ef12e75e155f18d95f108f1975e73582e4b20b2e1b5cc10e86848a93db793"
+    },
+    {
+      "path": "backend/skylee/sovereign/frontier_common.py",
+      "bytes": 4385,
+      "sha256": "f457254c95943e6849ff8d874fd67491e7ab26429eb989bc9e96f65b427e6a60"
+    },
+    {
+      "path": "backend/skylee/sovereign/frontier_state.py",
+      "bytes": 13705,
+      "sha256": "4e804a1ef6050db492350e2f63c98ee2caff8762bfc08fc48873670dc7e815fa"
+    },
+    {
+      "path": "backend/skylee/sovereign/geometry.py",
+      "bytes": 28178,
+      "sha256": "19ebe991df28750a47a72dec3ccaed63cae67ac6487ad721337da7f9010bee42"
+    },
+    {
+      "path": "backend/skylee/sovereign/goal_planning.py",
+      "bytes": 13335,
+      "sha256": "246a1350c4f8dc1aaeb631b0bf3c91ef1119d61d3e7a212a3aed0edbf5dde2e3"
+    },
+    {
+      "path": "backend/skylee/sovereign/governor.py",
+      "bytes": 8093,
+      "sha256": "067a6567918e10b50099d54a26a072352e2060580790f70d6f0e9bb2b91f7f5b"
+    },
+    {
+      "path": "backend/skylee/sovereign/hardware.py",
+      "bytes": 22661,
+      "sha256": "4dbab2a5add34e9fefd7390e3e159fa022c93771b787698b3d069be9bf23f300"
+    },
+    {
+      "path": "backend/skylee/sovereign/immune.py",
+      "bytes": 22372,
+      "sha256": "0952c13d3725919bf2621e05015c3e5e66f87a811752c64784f6554ea991bb18"
+    },
+    {
+      "path": "backend/skylee/sovereign/insights.py",
+      "bytes": 7638,
+      "sha256": "a0eb6d6bab78000963fadaefd9c05c0771a1f7ab7bac54e91d7bdde950e2e4b5"
+    },
+    {
+      "path": "backend/skylee/sovereign/interrogation.py",
+      "bytes": 12773,
+      "sha256": "aa18b474e3bf1fbd1bef382fda166c77e6c633fe811ca717e7f90fcb656040d9"
+    },
+    {
+      "path": "backend/skylee/sovereign/jurisdiction.py",
+      "bytes": 13306,
+      "sha256": "7f44556d69c29879b1a5048203e511ed996feb955ae8857462a0ff89ba857a6a"
+    },
+    {
+      "path": "backend/skylee/sovereign/knowledge.py",
+      "bytes": 32004,
+      "sha256": "883bd6aa81df71c0426673b9dd524a2c470c22b8fda4fb9712b7331117c66205"
+    },
+    {
+      "path": "backend/skylee/sovereign/learning.py",
+      "bytes": 33659,
+      "sha256": "baef90cf160556b3638ce034d130fd41bc07804c2a80cc37cf91c71d7b203e0d"
+    },
+    {
+      "path": "backend/skylee/sovereign/lineage.py",
+      "bytes": 7578,
+      "sha256": "47419d28b652da581ec131fb9277604d97347e6c1d76613dd3493d77c2feea39"
+    },
+    {
+      "path": "backend/skylee/sovereign/market_state.py",
+      "bytes": 5373,
+      "sha256": "4e967deab71d16839ed49ec08cb4d6744d20de6b27de7e38e0df9ffdc55c9e4c"
+    },
+    {
+      "path": "backend/skylee/sovereign/markets.py",
+      "bytes": 12822,
+      "sha256": "07c5e7fad3dfc409547108d7ca63a06596d0da8c2f5200c4e5f15168e6a927c5"
+    },
+    {
+      "path": "backend/skylee/sovereign/mechanism_design.py",
+      "bytes": 17653,
+      "sha256": "66e07ff4df1fe940b25f9457cda46bce94300454014cd4b98a35389727daa4c1"
+    },
+    {
+      "path": "backend/skylee/sovereign/multilingual.py",
+      "bytes": 11819,
+      "sha256": "acf0e473dc79cffcb1150c857cbcb75f71038a831dcb03fe221e1537a9aba84d"
+    },
+    {
+      "path": "backend/skylee/sovereign/narrative.py",
+      "bytes": 8144,
+      "sha256": "9d63d260dda31a48d5a1d356009867bf668da44809f3e66eedabdb8184c191de"
+    },
+    {
+      "path": "backend/skylee/sovereign/numeric_dsl.py",
+      "bytes": 5469,
+      "sha256": "80086ba0eb149a7bf13a9f26286cf98cf826de806172cbb124095bef18d48244"
+    },
+    {
+      "path": "backend/skylee/sovereign/orchestration.py",
+      "bytes": 10398,
+      "sha256": "2e937c12dc9b7a03d1c14be95ef897ed97d3d6fb5f1a8b0b26fb4b6bdaf77f46"
+    },
+    {
+      "path": "backend/skylee/sovereign/portable.py",
+      "bytes": 12634,
+      "sha256": "600820b2bb4784ecc8bf14f91ede4250323d3112b7c16b20e4f481110b4b0683"
+    },
+    {
+      "path": "backend/skylee/sovereign/prior_art.py",
+      "bytes": 12179,
+      "sha256": "9623868107f60e1c0677e255894dd62ca5c990f722a9a2b52cb09af53d3758f1"
+    },
+    {
+      "path": "backend/skylee/sovereign/privacy_lab.py",
+      "bytes": 15445,
+      "sha256": "b1802f07ae8e220b48144f8bb4f4066f1d98752c233c594106aa56d2d4d71b45"
+    },
+    {
+      "path": "backend/skylee/sovereign/private_exchange.py",
+      "bytes": 33945,
+      "sha256": "d2dd5cf5f9396937f6096af4c2dcc9a6b5fba35951f397251b865649871a6351"
+    },
+    {
+      "path": "backend/skylee/sovereign/probes.py",
+      "bytes": 8417,
+      "sha256": "1d4ceb6f8b56b59503ee072e82aff47c2213ad21e037c7843964a0fd3e83b634"
+    },
+    {
+      "path": "backend/skylee/sovereign/proof_loop.py",
+      "bytes": 33933,
+      "sha256": "30cc3f8dd0682d14efbc8f234c31ea2ee1b35850028df29a7345bd88e7012e00"
+    },
+    {
+      "path": "backend/skylee/sovereign/provenance.py",
+      "bytes": 3446,
+      "sha256": "78dac87b56757e406f037162b7589f74dff5257e21fe20bb2768ae482f56d019"
+    },
+    {
+      "path": "backend/skylee/sovereign/research.py",
+      "bytes": 21744,
+      "sha256": "1e1afc559e0447c657d39b0f5e2dfdfb983d30a21cba113eed35ad6b70ab567b"
+    },
+    {
+      "path": "backend/skylee/sovereign/royalties.py",
+      "bytes": 10619,
+      "sha256": "20e360b949372b162f0becb244f14ce3a2e8a8be6463662ed5c1a4a9eda4f586"
+    },
+    {
+      "path": "backend/skylee/sovereign/royalty_state.py",
+      "bytes": 3707,
+      "sha256": "24701b9d67380504ed687e68a62c6d599eef358a47f5536ec32da6e3d98d1f18"
+    },
+    {
+      "path": "backend/skylee/sovereign/sandbox.py",
+      "bytes": 9914,
+      "sha256": "8aba5528ebb572e144bb4ca5a0763a9ce3110f1b3366cf2ae11bd27adbbaddf8"
+    },
+    {
+      "path": "backend/skylee/sovereign/security.py",
+      "bytes": 3552,
+      "sha256": "5c97602a1053860612886ef84ed31837c5e4948bb1d3868309fa843bdc680d05"
+    },
+    {
+      "path": "backend/skylee/sovereign/service.py",
+      "bytes": 11701,
+      "sha256": "8d0971a27e559d4089e92646dd8c4bbff5f896e86052295f48f6f6ac0eba6ff7"
+    },
+    {
+      "path": "backend/skylee/sovereign/spatial.py",
+      "bytes": 17220,
+      "sha256": "7393a101f03e250a46c18475781879bc2f98b3b5156f7dba66649814a8a1ab8d"
+    },
+    {
+      "path": "backend/skylee/sovereign/spectral.py",
+      "bytes": 10568,
+      "sha256": "d81b022dbb97bc52b3de1a04d2342f014b94c8f381e8493036ed388a00e6ee48"
+    },
+    {
+      "path": "backend/skylee/sovereign/store.py",
+      "bytes": 10975,
+      "sha256": "713f6837c4ab9ee226beb052444a0858954b56de564d3aca2528509cad6c3f40"
+    },
+    {
+      "path": "backend/skylee/sovereign/structural.py",
+      "bytes": 12047,
+      "sha256": "7ede41cf32af3e8f722d34e4a5a2b801e3d19166fca0b2be739e3270d473e5aa"
+    },
+    {
+      "path": "backend/skylee/sovereign/structuring.py",
+      "bytes": 13825,
+      "sha256": "41827ac0ea62bed434f77a6c87bb807e1f43befdd999b6fd821ec44716a871b3"
+    },
+    {
+      "path": "backend/skylee/sovereign/survival.py",
+      "bytes": 14236,
+      "sha256": "bc3d65e096e1512f11482091f755bc1ee2bc5ed381b4e9268e164de093f4b22d"
+    },
+    {
+      "path": "backend/skylee/sovereign/tensor_memory.py",
+      "bytes": 16155,
+      "sha256": "9e7b332f06f78b18c8f83e9b448655f0e8de3946f70d3f86cc34c3717edcf18e"
+    },
+    {
+      "path": "backend/skylee/sovereign/threshold_vault.py",
+      "bytes": 20821,
+      "sha256": "a5a313d93e033ec76b189c566f16ec15d19a729af98251bf395a7e74c25cc4c9"
+    },
+    {
+      "path": "backend/skylee/sovereign/tournament.py",
+      "bytes": 13872,
+      "sha256": "75832451076c92ddb71bdc357a4829961248b187cafa8ea5e06b09be709cc636"
+    },
+    {
+      "path": "backend/skylee/sovereign/training.py",
+      "bytes": 40330,
+      "sha256": "fb9f6f1db4b3467d75fee035ef2ed998a35710ea830a3d2e798e7ad3da6ca48e"
+    },
+    {
+      "path": "backend/skylee/sovereign/trajectories.py",
+      "bytes": 15361,
+      "sha256": "e2ef8052321636acf04329083a3fae2aead98a5df48d96058d71e8e4aa0d5976"
+    },
+    {
+      "path": "backend/skylee/sovereign/transition_systems.py",
+      "bytes": 17589,
+      "sha256": "16fcf083ec589f2b8d170edf0dde1dddb739019e9c6f8a45fcce9bd38bbe55cf"
+    },
+    {
+      "path": "backend/skylee/sovereign/twin.py",
+      "bytes": 13589,
+      "sha256": "565516dec9adcca56547c829ed350ec3345bbc8ea8256a5518030386bf7ae20b"
+    },
+    {
+      "path": "backend/skylee/sovereign/voice.py",
+      "bytes": 24216,
+      "sha256": "88578f5994ab8906ac08a61c967088ee69e38929b111208bc73982f24cd73e49"
+    },
+    {
+      "path": "backend/skylee/storage.py",
+      "bytes": 2169,
+      "sha256": "e65eac7ab5b33a13edb2f8d3b0e8eb941b0355cdd17a1fe9e54213879ff8c840"
+    },
+    {
+      "path": "backend/skylee/telemetry.py",
+      "bytes": 15019,
+      "sha256": "4315d58ab92d897b1d7c3b62878f4da1e0eb3951693c5f08b68b4a3e20ddcec3"
+    },
+    {
+      "path": "backend/skylee/worker.py",
+      "bytes": 15024,
+      "sha256": "deafbdeac0b59c985121275d9255b49fe5c143db8b6996e2493c07f52d615c6c"
+    },
+    {
+      "path": "db/assurance_schema.sql",
+      "bytes": 7110,
+      "sha256": "95daf4f41e3d143fee017cbc0cab42e55d17a6050dc64d0fdd15d1a8e1d853b3"
+    },
+    {
+      "path": "db/audit_schema.sql",
+      "bytes": 2131,
+      "sha256": "df72274792d9ffa704e145b249bf604781ae309a1e79a704f1aa93ee820fe8a1"
+    },
+    {
+      "path": "db/discovery_schema.sql",
+      "bytes": 5318,
+      "sha256": "b14ad0589e7dda5a483653e27903c23b2dafc8e95999e0f3d76a1f755c620481"
+    },
+    {
+      "path": "db/frontier_schema.sql",
+      "bytes": 7183,
+      "sha256": "c53316f3a5d1614584421c9d79ac22692740f41b1445317ace2386266c47721c"
+    },
+    {
+      "path": "db/horizon_schema.sql",
+      "bytes": 6305,
+      "sha256": "00130f016737b7c4f3bfec938bd6537c23ec4318586e9b0dac99e52ec679f892"
+    },
+    {
+      "path": "db/init.sh",
+      "bytes": 492,
+      "sha256": "34d25019993cf3bfcf89375086565d1ad105dae05940d1d201babb49321ac6fd"
+    },
+    {
+      "path": "db/intelligence_schema.sql",
+      "bytes": 4065,
+      "sha256": "6c6dac4ed2de96094ef133dbba44abd55e48a1cd0f7f390a274a11feca641d61"
+    },
+    {
+      "path": "db/schema.sql",
+      "bytes": 13420,
+      "sha256": "fd56863851a3b686ce4efc4dd001a5fd8a3b25d3745f36f246a264e956ec4be1"
+    },
+    {
+      "path": "db/sovereign_schema.sql",
+      "bytes": 9952,
+      "sha256": "0043e5ac195330e35cf67b704f92918d5f700eab15f4c3e0e04ce657af6974e0"
+    },
+    {
+      "path": "db/telemetry_schema.sql",
+      "bytes": 1598,
+      "sha256": "25975c45377c641669a2952cdf6fc340b4524bdb19d475548f967218f92db560"
+    },
+    {
+      "path": "db/verify_audit.sql",
+      "bytes": 1078,
+      "sha256": "cb6de8bb2cbd8b50d61387ba23e4eea13c79578fb9dd0709611fbeef15892492"
+    },
+    {
+      "path": "docker-compose.crypto.yml",
+      "bytes": 1638,
+      "sha256": "e7660593da329fc49544b418f7dfe8b62fb035d5c02c730799cc7faf925bb6b9"
+    },
+    {
+      "path": "docker-compose.vllm.yml",
+      "bytes": 926,
+      "sha256": "589cdf9a0fc222975c248aa1eb874e5fcb466448667e749368008f1270d67c22"
+    },
+    {
+      "path": "docker-compose.yml",
+      "bytes": 8119,
+      "sha256": "dbb4e15bbe3a31b94651e5bc357980fc05d31534ae85ac8a4308f3456bcd80c1"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "bytes": 8102,
+      "sha256": "d2e086825b5a50ac668bee9ed0ad2cb73b0acbcf9e724f1f9833889e1610bf03"
+    },
+    {
+      "path": "docs/INTELLIGENCE_V2.md",
+      "bytes": 15058,
+      "sha256": "14efd3bac4de4871bf4423671ded06a5542518f0d49cb906b41540746726a7bb"
+    },
+    {
+      "path": "docs/OPERATIONS.md",
+      "bytes": 9175,
+      "sha256": "695b8d78302ba17abedb413f0114c2ff4514cd211ec934c25e4499be5327eb6c"
+    },
+    {
+      "path": "docs/V31_DATABASE_VALIDATION.md",
+      "bytes": 9084,
+      "sha256": "0c951955a4fd6dc9c4ca697e3ba01080c3f74d44fe840e1f308fe3034a7a3b5e"
+    },
+    {
+      "path": "docs/V31_DEPENDENCIES.md",
+      "bytes": 4150,
+      "sha256": "4254f768abf1f37ff640f2031458b3862acd2a41af494d9076944d479d545354"
+    },
+    {
+      "path": "docs/V31_EVIDENCE.md",
+      "bytes": 12203,
+      "sha256": "3f09ad3f52025711bc719a2dce3c372e7dad05897a8797ac768e85ae6d3393f0"
+    },
+    {
+      "path": "docs/V31_INTEGRATION.md",
+      "bytes": 18629,
+      "sha256": "cc260ff3dff8d158a116289b12dd79f6d3e21b8cf32fd095c4509bdd14710326"
+    },
+    {
+      "path": "docs/V31_PROVIDERS.md",
+      "bytes": 20366,
+      "sha256": "3c31c8db5fd42b793208cb4a7ab2b1b8df733b6e43898aea5ef3711c3e0c44cc"
+    },
+    {
+      "path": "docs/V31_STUDIO.md",
+      "bytes": 7977,
+      "sha256": "bc368b5193936210923d9a5b33770750ce2c52e727d5c249a48bd4974cf0b246"
+    },
+    {
+      "path": "docs/V31_VALIDATION.md",
+      "bytes": 9311,
+      "sha256": "a18dbff723f891ba1918461466bf66f4d695c5769a841633318df95bbffe356e"
+    },
+    {
+      "path": "docs/V3_ARCHITECTURE.md",
+      "bytes": 22163,
+      "sha256": "3e998442bbc1a91e52c57bbe3127f7e81c5cb25ae98984a5f427e89689a23c21"
+    },
+    {
+      "path": "docs/V3_DATABASE_VALIDATION.md",
+      "bytes": 6607,
+      "sha256": "fde179720549920c40b9f01c9eb78d115d416c1c86881427d683447d03f648cd"
+    },
+    {
+      "path": "docs/V3_EXECUTION.md",
+      "bytes": 17972,
+      "sha256": "76aa65d7577a794dfae1301254a1f25943e8a0134e17f37b2c22dd0c903c71f3"
+    },
+    {
+      "path": "docs/V3_KNOWLEDGE.md",
+      "bytes": 16651,
+      "sha256": "f391a75322d78e7b07050224446e40a0a64872c8aa855d011660121831ac5df2"
+    },
+    {
+      "path": "docs/V3_LEARNING.md",
+      "bytes": 21461,
+      "sha256": "1d1d677b616f02af4bfaf0664cf3518022db028c9aa915f7469d0ee58cd8d4b1"
+    },
+    {
+      "path": "docs/V3_RELEASE.md",
+      "bytes": 18729,
+      "sha256": "f81673a3d43aca43262c0787d18a85b151a7fdb37526d1fa5984b16ebd7913c2"
+    },
+    {
+      "path": "docs/V3_RUNBOOK.md",
+      "bytes": 12373,
+      "sha256": "374581808012b5b9132b2f4179d08597326b4e7e148c4caf4ba9bcb99d59f8fc"
+    },
+    {
+      "path": "docs/V3_VALIDATION.md",
+      "bytes": 6891,
+      "sha256": "e17180534b953112ba50fa9bdcdb8313d25a840b023e348d46573f1d299dcdae"
+    },
+    {
+      "path": "docs/V4_BLUEPRINT.md",
+      "bytes": 18929,
+      "sha256": "e2470d90450ded7617e6ce2323e591ac080e7a7c2c6d15b47eec4f4e1840bb23"
+    },
+    {
+      "path": "docs/V4_CAPABILITY_MATRIX.md",
+      "bytes": 17333,
+      "sha256": "79e73d6417f4e606683067caafb7e381d7855e2d99bbbfdd33e9f498c111c033"
+    },
+    {
+      "path": "docs/V4_CONNECTORS_BINARY.md",
+      "bytes": 19721,
+      "sha256": "66b7cd0f78b083d0b260dedd895cd511afa08d9e1274b926cec0c4598c2d3117"
+    },
+    {
+      "path": "docs/V4_CRYPTO.md",
+      "bytes": 24035,
+      "sha256": "7fbd4a560b00972ab5e40c56607b0d209262473e7a13ef4db87377a44b6af62a"
+    },
+    {
+      "path": "docs/V4_DEPLOYMENT.md",
+      "bytes": 25123,
+      "sha256": "a03e7825a306f9229ca06a870d01f03a310c8ec208a02bc51786c8e12fd554c3"
+    },
+    {
+      "path": "docs/V4_PROOF_CAUSAL.md",
+      "bytes": 20808,
+      "sha256": "0c8bc8afc25c752f4575ee5f13e2012764b38fb9f64a3172ae31d902e5c0c4fa"
+    },
+    {
+      "path": "docs/V4_REVIEW.md",
+      "bytes": 11118,
+      "sha256": "2edbcfb832f8168578f63fd57642bd9cfe625e3d270dafcc23892fe4afbe2dce"
+    },
+    {
+      "path": "docs/V5_ASSURANCE.md",
+      "bytes": 27818,
+      "sha256": "f5b516e85e28e37070d1b80ab66e2d0b43308ad947721cac04a31dbb93c3e598"
+    },
+    {
+      "path": "docs/V5_BLUEPRINT.md",
+      "bytes": 10556,
+      "sha256": "06e7b5187b49bd87997fbdac2799d91cb7d6e937d5e232c486b427a5bda82fea"
+    },
+    {
+      "path": "docs/V5_CAPABILITY_MATRIX.md",
+      "bytes": 7377,
+      "sha256": "59e6b1ec93eb475c88a4bf59d5d27d070122ee90531ae1d76af0f5e2068a31d1"
+    },
+    {
+      "path": "docs/V5_DECISION.md",
+      "bytes": 16909,
+      "sha256": "4243adadad2b7c8de166e53b154dc05af4bd2c60da452d2517cf71f7b6618152"
+    },
+    {
+      "path": "docs/V5_DEPLOYMENT.md",
+      "bytes": 23722,
+      "sha256": "f60d7e53b6181c729c6aa6ea9bf05fd868d8afbbe9faed77ce128c2bbe52b81b"
+    },
+    {
+      "path": "docs/V5_GEOMETRY_MEMORY.md",
+      "bytes": 21342,
+      "sha256": "d26adf09b56c30e68f08598a7fc3067c43f02572a28bf724aa0c99a0e827a5ab"
+    },
+    {
+      "path": "docs/V5_REVIEW.md",
+      "bytes": 6387,
+      "sha256": "21c1ec9db9118006314114259ba21023a9d9d8c8869153974536e9313faec340"
+    },
+    {
+      "path": "docs/V5_WORKFLOWS.md",
+      "bytes": 14454,
+      "sha256": "de0957a9fdb3628e00042bfb93cdf1d8404fdcf6934e1b814170587694277ae5"
+    },
+    {
+      "path": "docs/V6_BLUEPRINT.md",
+      "bytes": 9977,
+      "sha256": "7e5c868fedd9cac5b8f6f680d663a7fb6255c26dea7b6b3ca4a1cac88d0431c7"
+    },
+    {
+      "path": "docs/V6_CAPABILITY_MATRIX.md",
+      "bytes": 23757,
+      "sha256": "6418c4c0f5fb7781b747c9afa721f9414109ad1877bd3f31127ef670e676a231"
+    },
+    {
+      "path": "docs/V6_CONTROL.md",
+      "bytes": 12758,
+      "sha256": "0ae339dd037afb1f2792b90f930a1a58dddd6abb236c6762fbf19bdb14dbe78a"
+    },
+    {
+      "path": "docs/V6_DEPLOYMENT.md",
+      "bytes": 12253,
+      "sha256": "60e79f4541fd83801c14deb3a9d9c53161219ce864d580aef5eccde0f6226c35"
+    },
+    {
+      "path": "docs/V6_ENGINEERING.md",
+      "bytes": 15880,
+      "sha256": "447523cf3fc99a3dbb9ab7c6f7044ace30b7222db3298e9b6d8004ff159523d1"
+    },
+    {
+      "path": "docs/V6_EXPERIENCE.md",
+      "bytes": 13996,
+      "sha256": "712550d56c9d5a56a9a9238193c2152f6b577213269c5b3cfd10ad41fcf1ca70"
+    },
+    {
+      "path": "docs/V6_EXPERIENCE_SECURITY_REVIEW.md",
+      "bytes": 16764,
+      "sha256": "6444279729094b082bac4d553fd41eb664caaa10a7a195ba01e2903410675a53"
+    },
+    {
+      "path": "docs/V6_NUMERICAL.md",
+      "bytes": 17986,
+      "sha256": "27b056a42ea831662e29ea44ff84a73eea71f9f5fd8194cdcc6e55fc394852d5"
+    },
+    {
+      "path": "docs/V6_REVIEW.md",
+      "bytes": 5814,
+      "sha256": "3e1517dc8e39c58466b4adc9429a730e30c8b94f8f228994810b084c61c4800a"
+    },
+    {
+      "path": "docs/dependency_sbom.cdx.json",
+      "bytes": 126944,
+      "sha256": "856eba96e3070bc653df85dd845f28944b6a02117d8aa27298ab1707904b5b9e"
+    },
+    {
+      "path": "docs/openapi.json",
+      "bytes": 51374,
+      "sha256": "75a94cdccaf03ad965c8cba7db4e242a0d98f78e4cb9e0c96df4f073a808a559"
+    },
+    {
+      "path": "docs/operation_catalog.json",
+      "bytes": 461983,
+      "sha256": "e4cfd153269690b0e782d2a1e8ac4fd7645d73ed4b267dbb24c1292a0718b2e9"
+    },
+    {
+      "path": "docs/schema_complete.sql",
+      "bytes": 50566,
+      "sha256": "1e0d9b3562c467f96776a09a90d3242cdb6126bf454da27f1f1d13c515f1cc8b"
+    },
+    {
+      "path": "docs/validation/frontend_build.txt",
+      "bytes": 538,
+      "sha256": "274403b9bd508c8b5eed9b85b52c5cfa65a0da9109bf4891375db66707696ffc"
+    },
+    {
+      "path": "docs/validation/postgres_engine.txt",
+      "bytes": 1296,
+      "sha256": "5377df39c428a93c5fcb32c2d517a74f0507aa1e05348b12c0c14f09f40256c6"
+    },
+    {
+      "path": "docs/validation/pytest.txt",
+      "bytes": 2113,
+      "sha256": "6bbce5c1dc652abf495b1237c9f1bd422adfc0a3d1209d6a25a8c10d280b7d5c"
+    },
+    {
+      "path": "docs/validation/pytest.xml",
+      "bytes": 29647,
+      "sha256": "5a98834b0ae05ad0edf984c403c8a3199a8621035dfa458ea0c53008fbdf7cdd"
+    },
+    {
+      "path": "docs/validation/source_checks.json",
+      "bytes": 1451,
+      "sha256": "4fddabb34a73f051a2bdba644f75a4dc9b13a9359b475053285d4bf9379a1817"
+    },
+    {
+      "path": "docs/validation/v31/dependency_lock.txt",
+      "bytes": 3267,
+      "sha256": "9936462dc71d5fd0b5492581ff32b6ca273e8db967a296577c47efe6bb45c207"
+    },
+    {
+      "path": "docs/validation/v31/frontend_build.txt",
+      "bytes": 538,
+      "sha256": "ccc87d5fc1fc1031151994412b9efa63871eb1c268cc106191e45f0961141094"
+    },
+    {
+      "path": "docs/validation/v31/postgres_combined.sql",
+      "bytes": 13070,
+      "sha256": "7beb2f3d409debd2b4ec8ccb48e4aadc858f201951fda30c1f0947c90710c3b3"
+    },
+    {
+      "path": "docs/validation/v31/postgres_combined.txt",
+      "bytes": 793,
+      "sha256": "382ad5ac7f4dd3ae04c2885683e4aed48dafb063fd90b0c7a2f3b6d67fbb1ed3"
+    },
+    {
+      "path": "docs/validation/v31/postgres_focused.sql",
+      "bytes": 13070,
+      "sha256": "0e476e1ecd02b736d17fec57bef53e1c9d04a9a8556aca0861a781687dc7bcf5"
+    },
+    {
+      "path": "docs/validation/v31/postgres_focused.txt",
+      "bytes": 793,
+      "sha256": "17c5c37428336a50205ecab8291d286cd8efc0317da059a563aa24ea6107b751"
+    },
+    {
+      "path": "docs/validation/v31/pytest.txt",
+      "bytes": 2193,
+      "sha256": "9cf702cdb1022f83f2347e48adedf4b9af32488701aea8afadd97a496b149e28"
+    },
+    {
+      "path": "docs/validation/v31/pytest.xml",
+      "bytes": 45272,
+      "sha256": "cb779c435da0c32a31fb8207d2c9ce7bc5069fa99ed096b56362cdbdb8c2b31b"
+    },
+    {
+      "path": "docs/validation/v31/sbom_validation.json",
+      "bytes": 357,
+      "sha256": "d94f54ac80d0a5f4bd857b756441a66e825e7757a53574383658134d96dec527"
+    },
+    {
+      "path": "docs/validation/v31/source_checks.json",
+      "bytes": 3531,
+      "sha256": "c45afcf39a1e88c036b10928aaaa8db58ec51eb9ec1463a78282bcee3f177c08"
+    },
+    {
+      "path": "docs/validation/v4/REPORT.md",
+      "bytes": 13372,
+      "sha256": "86ddb979d1c1cc79522996c66b0fa4b16318e842cafbdb922357eccd71dcf3c6"
+    },
+    {
+      "path": "docs/validation/v4/contracts.json",
+      "bytes": 271,
+      "sha256": "bb8d71633091e7aaf8f0c788b0d3028da229e31ed72434d86f3c1e7de01cdd25"
+    },
+    {
+      "path": "docs/validation/v4/database-engine.txt",
+      "bytes": 4095,
+      "sha256": "eb9814fb16b8be05ab3026503aeec8c30923e2410077fefd1d9c005ce5224bff"
+    },
+    {
+      "path": "docs/validation/v4/fresh-schema-engine.txt",
+      "bytes": 1741,
+      "sha256": "a7561472d86a1208e3ba8657f3e892427077244617d0872e3b67faab164f13ca"
+    },
+    {
+      "path": "docs/validation/v4/fresh-schema.json",
+      "bytes": 411,
+      "sha256": "eb028920c9acd97004ddc4e25520c09741b337e2df00de763bb0476531da6950"
+    },
+    {
+      "path": "docs/validation/v4/fresh-schema.sql",
+      "bytes": 39200,
+      "sha256": "8fe1c22c78411987fcfa7a5dc7ec7a7f8db6937174bbc64d8e574b8b2a41728b"
+    },
+    {
+      "path": "docs/validation/v4/frontend_build.txt",
+      "bytes": 388,
+      "sha256": "5e9a0e17cc684fcfaa77630c9d25e2d2889adeb35d71198054d6b69d102e2692"
+    },
+    {
+      "path": "docs/validation/v4/migration-engine.txt",
+      "bytes": 459,
+      "sha256": "f81bce52fc9ddf088cb602d0046b22a6c31f9970c670cdb682eae3ee4d9e4834"
+    },
+    {
+      "path": "docs/validation/v4/postgres_checks.sql",
+      "bytes": 17561,
+      "sha256": "b0887aa0e47ac3dede895694c2490de07891b0157618da0bc8076236b2ca0c7f"
+    },
+    {
+      "path": "docs/validation/v4/prepare-engine.txt",
+      "bytes": 2573,
+      "sha256": "43a1f3e59a28065378cd110dd426aeef2ce710a5b5f31e387b8f13e5f7d0b23d"
+    },
+    {
+      "path": "docs/validation/v4/pytest.txt",
+      "bytes": 2434,
+      "sha256": "05bf0e44974065ba625ff39e1389bf55bbc9421e0557446880da500d143ac60d"
+    },
+    {
+      "path": "docs/validation/v4/pytest.xml",
+      "bytes": 78394,
+      "sha256": "b0c3549064fb0c9c16446362683f27898418307705d5d4f10d0169d08e2e1d1c"
+    },
+    {
+      "path": "docs/validation/v4/source_checks.json",
+      "bytes": 1630,
+      "sha256": "57621a4964166e32df05d38f3e73a8227143fa498faa4bfc3681438e52b10823"
+    },
+    {
+      "path": "docs/validation/v5/REPORT.md",
+      "bytes": 9465,
+      "sha256": "66459e864ff53c9caf8eac63a1aca6d86976b1f407581a42333837261999ed4b"
+    },
+    {
+      "path": "docs/validation/v5/database-engine.txt",
+      "bytes": 7295,
+      "sha256": "50561a96e81af95c94ddc6ee85a685136f4b60022ac9c411ec8d8cbedb63c28e"
+    },
+    {
+      "path": "docs/validation/v5/fresh-schema-engine.txt",
+      "bytes": 771,
+      "sha256": "176df5dc27c43d02ef49239216536f07cea51a4a3d03fda4e0e46bebbc0aee08"
+    },
+    {
+      "path": "docs/validation/v5/fresh-schema.sql",
+      "bytes": 50671,
+      "sha256": "ed3ca65671d3f3f4e7f8da183972161271bd13f308875176d2408e7e6aee81e0"
+    },
+    {
+      "path": "docs/validation/v5/frontend-build.txt",
+      "bytes": 538,
+      "sha256": "2fd1baabc83ffcedf1ff1ff3c2ce11198f49b5ae3f6c3bb3663f992d01724401"
+    },
+    {
+      "path": "docs/validation/v5/manifest.json",
+      "bytes": 2441,
+      "sha256": "84aba0ddd2bda7a37ab658727abf6877107e2c23f813ca16ca6024a7852964ea"
+    },
+    {
+      "path": "docs/validation/v5/network-postgres.txt",
+      "bytes": 2948,
+      "sha256": "5ee87ab11c46569a411d2ae917b09c97956de8bd6927e25b7d4ed348ae42431a"
+    },
+    {
+      "path": "docs/validation/v5/postgres-setup.txt",
+      "bytes": 7290,
+      "sha256": "583c52de37b546aede0a0fd7ce10879d252aa0da127007622587ff1cf055e517"
+    },
+    {
+      "path": "docs/validation/v5/postgres_checks.sql",
+      "bytes": 19367,
+      "sha256": "19002d51433c4aaac5e72ee53f2dd772ab134a1dd25e331bb1cb66224241428c"
+    },
+    {
+      "path": "docs/validation/v5/pytest.txt",
+      "bytes": 1782,
+      "sha256": "0d92986fe4362ab024af462354865dfda413a9e47813f65ddae31d5a9a132945"
+    },
+    {
+      "path": "docs/validation/v5/pytest.xml",
+      "bytes": 123000,
+      "sha256": "53cc0907a4473d3b3848ef685b747022ec8eb83dec5f2a3cb46d27d77bd3b76a"
+    },
+    {
+      "path": "docs/validation/v5/ruff-cleanup.txt",
+      "bytes": 41,
+      "sha256": "3fa42eaf3009a617895cfc3c2f294aa33bcb89f633d865188c5f533408ab0753"
+    },
+    {
+      "path": "docs/validation/v5/ruff.txt",
+      "bytes": 19,
+      "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    {
+      "path": "docs/validation/v5/source_checks.json",
+      "bytes": 524,
+      "sha256": "52cacf85bb922f5207010ba03e2f4bcb28afedaec6d148f07b12bf024a0cb918"
+    },
+    {
+      "path": "docs/validation/v5/v31-engine.txt",
+      "bytes": 795,
+      "sha256": "bab0530a5c8bc8051571eed937220856bba4c903e136757be2302e5393fa4c0e"
+    },
+    {
+      "path": "docs/validation/v5/v4-engine.txt",
+      "bytes": 4096,
+      "sha256": "90e7d747d5d585c231cbad07a0d5d20db977c2a201c645468342856055e3ec97"
+    },
+    {
+      "path": "docs/validation/v6/REPORT.md",
+      "bytes": 10351,
+      "sha256": "5c4ad76f789ad01dec2f9391cba5748015700a980e89ecc885fd9e880856fcdb"
+    },
+    {
+      "path": "docs/validation/v6/database-engine.txt",
+      "bytes": 7936,
+      "sha256": "c4ea2f4049ade4d83c59d220599b12530214e2303e74b671b4fe1a1f3e8bd357"
+    },
+    {
+      "path": "docs/validation/v6/fresh-schema.sql",
+      "bytes": 56872,
+      "sha256": "aa2deddbbb6a014d85bec012c4d0bd8931e95c217df950b9d49176aa115fc828"
+    },
+    {
+      "path": "docs/validation/v6/frontend-build.txt",
+      "bytes": 503,
+      "sha256": "1f44cf68bee075f59c8007e0dbf170120b094f79963abe85a3ff38e0abaa098b"
+    },
+    {
+      "path": "docs/validation/v6/manifest.json",
+      "bytes": 3325,
+      "sha256": "1aa7ef3dedae7e0b69db45f177717e6c139c504172000aae33003e269bdd7005"
+    },
+    {
+      "path": "docs/validation/v6/network-postgres.txt",
+      "bytes": 3561,
+      "sha256": "fed670906563c488550c77e2490efd67e7f3f0ad5541bfede64575901aca586b"
+    },
+    {
+      "path": "docs/validation/v6/postgres-environment.json",
+      "bytes": 141,
+      "sha256": "fa2005fce3cb2d1bd0a79d085ae8a84c1f21727971151ec1559f8f059d9dbaf0"
+    },
+    {
+      "path": "docs/validation/v6/postgres-setup.txt",
+      "bytes": 9091,
+      "sha256": "49140ff0f87f065b27bd8e195a98716070acaee8cc71de0bf105745b63a0de3f"
+    },
+    {
+      "path": "docs/validation/v6/postgres_checks.sql",
+      "bytes": 19340,
+      "sha256": "4b41fe6f45fb9dfe070c87270465373ee1575187e4ef247431f4e976d9e32770"
+    },
+    {
+      "path": "docs/validation/v6/pytest.txt",
+      "bytes": 2103,
+      "sha256": "0daf3de71df0e05a7beab1d6a3c656cf731d0afdb8d4e5864109b89c1ca14ad5"
+    },
+    {
+      "path": "docs/validation/v6/pytest.xml",
+      "bytes": 165146,
+      "sha256": "6c028942ea338f645c1b6fe861e3a66ba9310ac849cabe6a211f3ac46c990635"
+    },
+    {
+      "path": "docs/validation/v6/ruff.txt",
+      "bytes": 102,
+      "sha256": "a86f560a13bf1c24ed0202c562be3cf37381588cbda3a6584766357bf53a1bf7"
+    },
+    {
+      "path": "docs/validation/v6/source_checks.json",
+      "bytes": 574,
+      "sha256": "8635efff1f7ab2b7686e4779614446335ddcd6fbb07347fc1a8f5e5440e3504d"
+    },
+    {
+      "path": "docs/validation/v6/v31-engine.txt",
+      "bytes": 795,
+      "sha256": "b5e3dc1756e9dc3037e58b5a7eb4906797e9c82b8b5710f5c2122e2b3efe46c9"
+    },
+    {
+      "path": "docs/validation/v6/v4-engine.txt",
+      "bytes": 4096,
+      "sha256": "f5ee0d7d761b37d4b384c809fd7f8be3aa71ed55df17f04d2cfdaadd71dfd190"
+    },
+    {
+      "path": "docs/validation/v6/v5-engine.txt",
+      "bytes": 7295,
+      "sha256": "21a2d40ea6cbd2510ceb861437002344800b4d03cdb71780397e2d3fa6855013"
+    },
+    {
+      "path": "examples/formal_contradiction.json",
+      "bytes": 717,
+      "sha256": "31b8fb971141dd134924eec65e96b936f536905ff34ee76aaa434374cbd827ab"
+    },
+    {
+      "path": "examples/integrated_analysis.json",
+      "bytes": 887,
+      "sha256": "be2aab03ba15dcef11b04e1f2a1a5d89165e2ca4a42484597dc38e22773763d3"
+    },
+    {
+      "path": "examples/review_workflow.json",
+      "bytes": 340,
+      "sha256": "40c087e2ffc18327f6b83554f661facc346c0faeb72a28c58eb348618a583ed0"
+    },
+    {
+      "path": "examples/simulation_budget.json",
+      "bytes": 830,
+      "sha256": "39e4cf55c7bf45272aedb469a459a94d027e5c80aa4ffd3ba373333aa21ee0ca"
+    },
+    {
+      "path": "frontend/.dockerignore",
+      "bytes": 23,
+      "sha256": "51b683467baace87247effed923b8aaecc559168ba0efbb43fd4714a8dc19362"
+    },
+    {
+      "path": "frontend/Dockerfile",
+      "bytes": 332,
+      "sha256": "81f6e3704a09fbad1d71f7610999cab7fec7c669f92703de0067699d8588e9e9"
+    },
+    {
+      "path": "frontend/index.html",
+      "bytes": 354,
+      "sha256": "60e4a88be46314a50aafdb43ba1cbab61cc733746ba77a95fe70b0796568ea5b"
+    },
+    {
+      "path": "frontend/nginx.conf",
+      "bytes": 846,
+      "sha256": "5697b00196c5b921ef007aabd81e1109e8a89d3bf0a25b81c3247c46c625f4ac"
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "bytes": 39289,
+      "sha256": "1f37949a8e91f2f883a83cb5fb58d95991ea1161049da6bb80a1a2c190509672"
+    },
+    {
+      "path": "frontend/package.json",
+      "bytes": 454,
+      "sha256": "8be36557bba8d30f5fc4c332d53f36e0c2a02d860b70631db63b879160518ed9"
+    },
+    {
+      "path": "frontend/public/voice-capture-processor.js",
+      "bytes": 1414,
+      "sha256": "e631b6f1bd5cbf947e6c2f93a2dd25abb49591912eb098178c0f7c111c38fd0a"
+    },
+    {
+      "path": "frontend/src/ArtifactPreview.tsx",
+      "bytes": 1610,
+      "sha256": "4fc311f32475b3ed5b644548092f6055e5860dd93c77c8fe99bfdcd72cdd35cd"
+    },
+    {
+      "path": "frontend/src/DiscoveryCapabilities.ts",
+      "bytes": 11250,
+      "sha256": "b08211c695e62e707a519cd205078f535a8de9ef7051f86ca9172f20d2286a5f"
+    },
+    {
+      "path": "frontend/src/FrontierWorkbench.tsx",
+      "bytes": 23434,
+      "sha256": "2301bd99e88997797b3c00f623d27c41f117900700b56c2bea9682a5d352dff1"
+    },
+    {
+      "path": "frontend/src/HorizonCapabilities.ts",
+      "bytes": 15688,
+      "sha256": "e044d95fa53bf4e3077d5bf38604ecc4a64c6a9b7d12ef8c47b93dcaecb6de63"
+    },
+    {
+      "path": "frontend/src/IntelligenceMonitor.tsx",
+      "bytes": 3355,
+      "sha256": "650859e0ade5442c56971c572e733fc72e5595bc3d56570807a91b5f964555b1"
+    },
+    {
+      "path": "frontend/src/IntelligenceStudio.tsx",
+      "bytes": 36996,
+      "sha256": "366ce0ded58b960ebc4744009449235be2b66748deab7f87d10ad184de9ca3cf"
+    },
+    {
+      "path": "frontend/src/LiveMonitor.tsx",
+      "bytes": 12272,
+      "sha256": "85ae3e4e2fe3028ade40660c2efcd2ce27d4300328383c900c79b3fdd3037906"
+    },
+    {
+      "path": "frontend/src/PreferenceEditor.tsx",
+      "bytes": 2343,
+      "sha256": "c819c16e9d6ea32d87f5e1fbfe9eb1e5987839a6dcb9401fae366b753ac518d3"
+    },
+    {
+      "path": "frontend/src/SovereignConsole.tsx",
+      "bytes": 10844,
+      "sha256": "afa5b65bccdf33205f5bc5ecf466dc801434b138af6e883fa5e1e269e122c1c7"
+    },
+    {
+      "path": "frontend/src/VoiceCapture.tsx",
+      "bytes": 12028,
+      "sha256": "1f0cd8b6e6d979e037ce654c09b8bc74646dba9c6a04b31b27f452ec260bf536"
+    },
+    {
+      "path": "frontend/src/api.ts",
+      "bytes": 1261,
+      "sha256": "b5b2f71bf2f59596797f5b49e80c25d4f4472555c432e0cc0a9bf505c97f351d"
+    },
+    {
+      "path": "frontend/src/env.d.ts",
+      "bytes": 108,
+      "sha256": "3d44f6a51ea9f2369670b9a8904c5fabb3d9c55bdf1e61d20e2e1cda5087275b"
+    },
+    {
+      "path": "frontend/src/main.tsx",
+      "bytes": 20870,
+      "sha256": "a133991724bb5b7675a2dac64f1dbff4649325522d2912073116a83ba2a99810"
+    },
+    {
+      "path": "frontend/src/style.css",
+      "bytes": 33272,
+      "sha256": "3758e19ffa4ea6787a0a1c48752d9f88ce365154756675d9ca080cc56c8d53bf"
+    },
+    {
+      "path": "frontend/src/useTelemetry.ts",
+      "bytes": 2879,
+      "sha256": "7375e6c7984127fc15ec785471bcd48d6ecded015f4f673e0994bb85eaf29063"
+    },
+    {
+      "path": "frontend/src/voicePcm.ts",
+      "bytes": 2882,
+      "sha256": "945db4a91db77519e3ddb417b745189a2b666f75b9ce440258182a82603566d0"
+    },
+    {
+      "path": "frontend/tsconfig.json",
+      "bytes": 245,
+      "sha256": "3632e3d3bd2c0bf33c9e77b80a19110eb7cf76062a4c541c43d6eb8c7f3b4e5e"
+    },
+    {
+      "path": "infra/analysis/BoundedFunctions.java",
+      "bytes": 3256,
+      "sha256": "28dedaf75dc25e0018deab5174bab8e38ac5e079195d01cd4c604f26495a6062"
+    },
+    {
+      "path": "infra/analysis/Dockerfile.runtime",
+      "bytes": 660,
+      "sha256": "ca69aebce0082937319a0f7db61a2ac87c6ada15a5e646c4afbc7246f93c7320"
+    },
+    {
+      "path": "infra/confidential/kms.tf",
+      "bytes": 1470,
+      "sha256": "b936bd30e40114daaff7bce05bc11b969742c17056282a3c41bc0ae36bca15e3"
+    },
+    {
+      "path": "infra/crypto/Dockerfile",
+      "bytes": 739,
+      "sha256": "3901d1f2c473e6e5c56434c5fa64d3ae3db0f329242487d64bd1cd80e3e2264b"
+    },
+    {
+      "path": "infra/sandbox/Dockerfile.runtime",
+      "bytes": 180,
+      "sha256": "0265080e3b04fbcb224590df2b5bb54bc5a6d23e88ee0c9974608a99d8b16b7a"
+    },
+    {
+      "path": "infra/sandbox/broker.py",
+      "bytes": 11773,
+      "sha256": "970a2b6a662be30743a19796316c321c3eefa5aa85a9fc24a6d70c5b05565366"
+    },
+    {
+      "path": "infra/sandbox/harness.py",
+      "bytes": 5738,
+      "sha256": "34e46e8c699b2f2ccdfa23a6667753322e79cf4ea52138de7e8fffb318d1dd3b"
+    },
+    {
+      "path": "infra/sandbox/skylee-sandbox.service",
+      "bytes": 826,
+      "sha256": "af3f48a083e2dfab9a13f8215362801a35352e6eb1fd66f3622f3581321cd0ab"
+    },
+    {
+      "path": "infra/sandbox/test_runner.py",
+      "bytes": 410,
+      "sha256": "4cf6eea9bcaeb8c4d9b1ae8c28be6daa8983f7cb4e5f63fc99b215140d501f5e"
+    },
+    {
+      "path": "pytest.ini",
+      "bytes": 73,
+      "sha256": "cb6db4efa98f4453d14a8e5fe4e1da86964b2a68f42e9d24812243acb473ec69"
+    },
+    {
+      "path": "requirements-crypto.lock",
+      "bytes": 5790,
+      "sha256": "8ab7f77d06fef466c6414a0cc112003907f35215e1efac5711103883fe50916d"
+    },
+    {
+      "path": "requirements-crypto.txt",
+      "bytes": 177,
+      "sha256": "58d8fa261c59b0edaef004ebd8c8456dfd3f5f0cb215fc2ac1be123b47051712"
+    },
+    {
+      "path": "requirements-test.txt",
+      "bytes": 464,
+      "sha256": "fb0f568b94ac92035b14171af6c01df4fa1503f00eec2881b3f97cda59741705"
+    },
+    {
+      "path": "scripts/bootstrap.py",
+      "bytes": 2321,
+      "sha256": "a8fe68feab6f72aafbcc6aa61e278c30b750b38d465e4911d8d741df67537566"
+    },
+    {
+      "path": "scripts/dependency_inventory.py",
+      "bytes": 6709,
+      "sha256": "8bc2d912ae83454665737a2b278af4cb2f83c4705f48131945be9aeb1ca19774"
+    },
+    {
+      "path": "scripts/export_contracts.py",
+      "bytes": 719,
+      "sha256": "4186fda2ad45f9472117be30e0535b82299bafeb57988791a6d2f386678faa97"
+    },
+    {
+      "path": "scripts/folder_agent.py",
+      "bytes": 8527,
+      "sha256": "97f15605af11a099771185639cedd6ce0e3affc1548c95fbf031b43bda9917c4"
+    },
+    {
+      "path": "scripts/portable_context.py",
+      "bytes": 5187,
+      "sha256": "ad7c3dd591eedee9ebcad390b87f9306a51e0f7d28a3a69e888f7ad8ced7ce9c"
+    },
+    {
+      "path": "scripts/private_exchange.py",
+      "bytes": 10451,
+      "sha256": "fd43ce7c4304a2bd66fb0f4d4a66be12ff701ebe72292b98eb05988bcf52e061"
+    },
+    {
+      "path": "scripts/release_controller.py",
+      "bytes": 44088,
+      "sha256": "74cd0d503446d283df47cf51a1fad25d260e63b73a732dcf66b1da6c24523e22"
+    },
+    {
+      "path": "scripts/smoke.py",
+      "bytes": 3334,
+      "sha256": "d5c16fec90e7f2a848cb65613c052f107a72801dd60c299bdee6316a4e56ef90"
+    },
+    {
+      "path": "scripts/smoke_discovery.py",
+      "bytes": 6666,
+      "sha256": "59ff97df728019fc9e5d1c753cdfa0d64dd143a330c486a2ea411f8304c3b072"
+    },
+    {
+      "path": "scripts/smoke_horizon.py",
+      "bytes": 16896,
+      "sha256": "cf5ad42095ac1ffe02759ee374c5ff8e2c0169aa47200fa2feead44d0a0ec304"
+    },
+    {
+      "path": "scripts/smoke_intelligence.py",
+      "bytes": 3607,
+      "sha256": "9ef42a8ec8b12c33894cfa2b8bc65b6c5a691595ee0dd6939092fee6a64553ee"
+    },
+    {
+      "path": "scripts/smoke_sovereign.py",
+      "bytes": 2088,
+      "sha256": "aadc99df6954e2415ce75ec9908b79ffa477222b9ad31aa207489c94ab101355"
+    },
+    {
+      "path": "scripts/sync_artifact_csp.py",
+      "bytes": 1767,
+      "sha256": "350a919d45424a6028879e0d4ff2260b67fc51b289f6a9963b54f92ad3489b10"
+    },
+    {
+      "path": "scripts/threshold_vault.py",
+      "bytes": 8414,
+      "sha256": "20020efb6fe7df2589d4342ba4f73b022b5757638a48d02149ca24aeb9cfd49b"
+    },
+    {
+      "path": "scripts/train_preferences.py",
+      "bytes": 2794,
+      "sha256": "3d1a40282e8b08cc0edd0b1af371002dedcac99ea5abc2a0951395c385504e1f"
+    },
+    {
+      "path": "scripts/verify_competence.py",
+      "bytes": 1000,
+      "sha256": "d7209dd2368c9803c091f137468383c6a3f4bd77c846e9866641de51f5d5c3e5"
+    },
+    {
+      "path": "scripts/verify_local_postgres.py",
+      "bytes": 7144,
+      "sha256": "2388aae1450b4320758471aa0f7e06dad9c590242366d19e9d2a1819c7e996b5"
+    },
+    {
+      "path": "scripts/verify_proof_bundle.py",
+      "bytes": 16068,
+      "sha256": "a5a301be0188a7a0b1306156b6f47198a9acfd0623c5a537e6f3c1417a40dab2"
+    },
+    {
+      "path": "tests/counterfactual_demo.json",
+      "bytes": 15300,
+      "sha256": "c1c6ebc94676e9f96dcaa5d0b6b7426bdb84d5787f4b2661a452f87f8167d617"
+    },
+    {
+      "path": "tests/postgres_engine_checks.sql",
+      "bytes": 8342,
+      "sha256": "88240e0daecf36880bf350b62ea070e0b00b6b8de66ff368a07014ab523ca22b"
+    },
+    {
+      "path": "tests/prompt_lab_fixture.json",
+      "bytes": 740,
+      "sha256": "78a1cdd21cd8cd2586542f6a841c22590ed3c9520c7a40c36fcf7239d031ee38"
+    },
+    {
+      "path": "tests/test_cloud_providers.py",
+      "bytes": 28707,
+      "sha256": "4c02623d39fc53a49c28530910d7d98db2ca21b19d949dca3d9ed5d22a2652a4"
+    },
+    {
+      "path": "tests/test_core.py",
+      "bytes": 6021,
+      "sha256": "3ebc0e458f69344ed4e905216967f76b770494458eb3ac0c1ba338a8eeb00156"
+    },
+    {
+      "path": "tests/test_evidence_bridge.py",
+      "bytes": 22489,
+      "sha256": "a5e8dd1d1254ced420aa2516b69664ffc784f62caff169341756160e50b17367"
+    },
+    {
+      "path": "tests/test_folder_agent.py",
+      "bytes": 7182,
+      "sha256": "ce0ac2004c15d295bd7a69f75161d7ba26cd5f8337c367c3b8a1f0bb9638d187"
+    },
+    {
+      "path": "tests/test_intelligence.py",
+      "bytes": 12906,
+      "sha256": "3d78ed4de6c1b76cc6d026146a880410694b6551b3d09903f6c7e581922513ab"
+    },
+    {
+      "path": "tests/test_intelligence_controller.py",
+      "bytes": 13981,
+      "sha256": "24dd0b71ab6991c3aca446bbb64c7b99e7ad464afd18ce8dfc0d22864d472e80"
+    },
+    {
+      "path": "tests/test_postgres_integration.py",
+      "bytes": 11285,
+      "sha256": "d4275953a68b6c23c2dc2fc2138da1d41a0b35611cd76c1310881add11583f27"
+    },
+    {
+      "path": "tests/test_release_controller.py",
+      "bytes": 22519,
+      "sha256": "87f006bee34cd72eb052e512d41d6ad949e1c4691c45aa40c9e64d7cb0cfb4f0"
+    },
+    {
+      "path": "tests/test_sovereign_core.py",
+      "bytes": 5806,
+      "sha256": "26c28002503ed2462f05871226cb7a5e537a930c2654115027c55e278b62df35"
+    },
+    {
+      "path": "tests/test_sovereign_execution.py",
+      "bytes": 21013,
+      "sha256": "fa37650ec7e8ee53913d60a32852cdd95b420b13f91308e5e3cecadb49d5e488"
+    },
+    {
+      "path": "tests/test_sovereign_knowledge.py",
+      "bytes": 27261,
+      "sha256": "9a13b179b7ec6be94501a5c6a1f538152a1ea3b60f2d8c946d98d204e1dfb7d6"
+    },
+    {
+      "path": "tests/test_sovereign_learning.py",
+      "bytes": 28323,
+      "sha256": "7fd93b377a47ef4311daf58480c3e6c8931f5113df0220f8364222189bbe4d46"
+    },
+    {
+      "path": "tests/test_sovereign_lineage.py",
+      "bytes": 11684,
+      "sha256": "ce6bd19cae9715e72d9d0e2a4ff62bc4d41894c193b4af013a4c9fa4e77cd467"
+    },
+    {
+      "path": "tests/test_v31_learning_lineage.py",
+      "bytes": 6757,
+      "sha256": "a80d7d9d05e9172770c232ba798156160a50c993f0ecf8e8b5b27533ad901fc5"
+    },
+    {
+      "path": "tests/test_v31_review.py",
+      "bytes": 23075,
+      "sha256": "b257d54758a60de6bd93c516026884d32e23a04c002d827c78b0dc24ca36e381"
+    },
+    {
+      "path": "tests/test_v4_connectors_binary.py",
+      "bytes": 27914,
+      "sha256": "4408493ebefe9361929e6de560335d5f53cc845490f9818998a1b68ea4217f9f"
+    },
+    {
+      "path": "tests/test_v4_controller.py",
+      "bytes": 21388,
+      "sha256": "41df8855eb0691563f3f7fda83335895aa60ab924e59a7a2c539b222349924f8"
+    },
+    {
+      "path": "tests/test_v4_crypto.py",
+      "bytes": 32395,
+      "sha256": "dc6ec26dee79e16b27a6dfa105c44963a7bb42243b482bfaa90351c6cb6347c5"
+    },
+    {
+      "path": "tests/test_v4_database.py",
+      "bytes": 10586,
+      "sha256": "a36103c92d75a84415334fa6dcbd311f80baee23024b8356c838b9311ced0092"
+    },
+    {
+      "path": "tests/test_v4_frontier.py",
+      "bytes": 13502,
+      "sha256": "4782605022155d692a81aa19f8e31c07f8bc5f6c47b3a56d459f473db69c2266"
+    },
+    {
+      "path": "tests/test_v4_proof_causal.py",
+      "bytes": 35987,
+      "sha256": "64e9fc7121b08af163d0cbf71f4b231846ae4e0dd9798afe775bc4e011f093c0"
+    },
+    {
+      "path": "tests/test_v4_review.py",
+      "bytes": 5907,
+      "sha256": "8a68d69c373920a5676192b72780e884d6ebf111d72675a15d278c93d502e0c6"
+    },
+    {
+      "path": "tests/test_v5_assurance.py",
+      "bytes": 31005,
+      "sha256": "669f5852b6527e3d206d7bf9ecdaf0bcf4561733005b3b5dd082fb8c32814f23"
+    },
+    {
+      "path": "tests/test_v5_controller.py",
+      "bytes": 19766,
+      "sha256": "8552357a1874ebdb45c27d98efe58826e0b4d6b379bf8b628808076eee3eeaaf"
+    },
+    {
+      "path": "tests/test_v5_database.py",
+      "bytes": 13507,
+      "sha256": "6243e3a536f13150096c68e9f9c441b9a015a40433f65c9a5278f987c53c0db6"
+    },
+    {
+      "path": "tests/test_v5_decision.py",
+      "bytes": 35616,
+      "sha256": "0055fe8e83f3f791f36c95f0c409daf697b233c72d2ba9579aa16aa56340dd3d"
+    },
+    {
+      "path": "tests/test_v5_geometry_memory.py",
+      "bytes": 34926,
+      "sha256": "78d5ea615a662e14dc6c49c28c61d49d59f4599209961086ff2ac8b3fadfc074"
+    },
+    {
+      "path": "tests/test_v5_market_review.py",
+      "bytes": 20682,
+      "sha256": "184294fb52c1ad1b343130498af4816c0bf7b7f9ef5c435c5ed7f7d569638f8c"
+    },
+    {
+      "path": "tests/test_v5_summary_review.py",
+      "bytes": 12043,
+      "sha256": "a39aa57cb7e85677dc7088e9ec87b6d1ee53b27167ca4e30d7b18ccd32940061"
+    },
+    {
+      "path": "tests/test_v5_workflow_review.py",
+      "bytes": 21455,
+      "sha256": "051aef8a10e0fc722aa76787d00bcb9ed2a1621625f3d59c2d9d2e56c88b9aec"
+    },
+    {
+      "path": "tests/test_v6_control.py",
+      "bytes": 18867,
+      "sha256": "7a267b8033cbd61c5f426f4bbe61e57fc4bf5aab6f0087e4addafa38635ec083"
+    },
+    {
+      "path": "tests/test_v6_controller.py",
+      "bytes": 12474,
+      "sha256": "8e08022a8c9ed23b0029052d5e7910f01ea80c53109fc46e8d4bded8c366bce7"
+    },
+    {
+      "path": "tests/test_v6_database.py",
+      "bytes": 23540,
+      "sha256": "0fcde004e58383ccc5de95e12b367842fef8bcb3515dfe25d84b6e7b4984efc1"
+    },
+    {
+      "path": "tests/test_v6_engineering.py",
+      "bytes": 33148,
+      "sha256": "25fb0e314e15e500a464daca5a54445a34e43e5a0dbaeb51fe01cc77ca877033"
+    },
+    {
+      "path": "tests/test_v6_experience.py",
+      "bytes": 32519,
+      "sha256": "6e4089c9fd637dab6bd6ddbac1a46453c85120dfd0d0130f75ac8500bbbb6266"
+    },
+    {
+      "path": "tests/test_v6_numeric.py",
+      "bytes": 25148,
+      "sha256": "eed49bc0a523f4e921942e0a76ae5f062dbc622d2c58e906456d387ed8b2aa40"
+    },
+    {
+      "path": "tests/test_v6_security_review.py",
+      "bytes": 10276,
+      "sha256": "e0e93842fb332713d646d8a7118992c958c820372af8749c55f0a21309c4f9a8"
+    }
+  ]
+}

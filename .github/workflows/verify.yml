@@ -1,0 +1,67 @@
+name: Verify Skylee
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: skylee_owner
+          POSTGRES_PASSWORD: isolated-ci-owner
+          POSTGRES_DB: skylee_test
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U skylee_owner -d skylee_test"
+          --health-interval 5s --health-timeout 5s --health-retries 20
+    env:
+      PYTHONPATH: backend:tests
+      SKYLEE_RUN_DATABASE_TESTS: '1'
+      SKYLEE_TEST_DB_OWNER_URL: postgresql://skylee_owner:isolated-ci-owner@localhost:5432/skylee_test
+      SKYLEE_TEST_DB_APP_URL: postgresql://skylee_app:isolated-ci-app@localhost:5432/skylee_test
+      SKYLEE_TEST_DB_WORKER_URL: postgresql://skylee_worker:isolated-ci-worker@localhost:5432/skylee_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - name: Install verification dependencies
+        run: |
+          python -m pip install -r requirements-test.txt
+          python -m pip install --require-hashes --no-deps -r requirements-crypto.lock
+          sudo apt-get update
+          sudo apt-get install -y postgresql-client
+          npm --prefix frontend ci --ignore-scripts
+      - name: Initialize isolated role-separated database
+        run: |
+          psql "$SKYLEE_TEST_DB_OWNER_URL" -v ON_ERROR_STOP=1 <<'SQL'
+          CREATE ROLE skylee_app LOGIN PASSWORD 'isolated-ci-app' NOSUPERUSER NOCREATEDB NOCREATEROLE NOBYPASSRLS;
+          CREATE ROLE skylee_worker LOGIN PASSWORD 'isolated-ci-worker' NOSUPERUSER NOCREATEDB NOCREATEROLE NOBYPASSRLS;
+          REVOKE CREATE ON SCHEMA public FROM PUBLIC;
+          SQL
+          psql "$SKYLEE_TEST_DB_OWNER_URL" -v ON_ERROR_STOP=1 -f db/schema.sql
+          psql "$SKYLEE_TEST_DB_OWNER_URL" -v ON_ERROR_STOP=1 -f db/sovereign_schema.sql
+          psql "$SKYLEE_TEST_DB_OWNER_URL" -v ON_ERROR_STOP=1 -f tests/postgres_engine_checks.sql
+          python -c "import runpy; print(runpy.run_path('tests/test_v31_review.py')['postgres_descriptor_sql']())" > /tmp/skylee-v31-descriptors.sql
+          psql "$SKYLEE_TEST_DB_OWNER_URL" -v ON_ERROR_STOP=1 -f /tmp/skylee-v31-descriptors.sql
+          python -c "import runpy; m=runpy.run_path('tests/test_v4_database.py'); print('SET search_path=skylee,public;'); print(m['statements']()); print(m['checks_sql']())" > /tmp/skylee-v4-checks.sql
+          psql "$SKYLEE_TEST_DB_OWNER_URL" -v ON_ERROR_STOP=1 -f /tmp/skylee-v4-checks.sql
+          python -c "import runpy; m=runpy.run_path('tests/test_v5_database.py'); print('SET search_path=skylee,public;'); print(m['statements']()); print(m['checks']())" > /tmp/skylee-v5-checks.sql
+          psql "$SKYLEE_TEST_DB_OWNER_URL" -v ON_ERROR_STOP=1 -f /tmp/skylee-v5-checks.sql
+          psql "$SKYLEE_TEST_DB_OWNER_URL" -v ON_ERROR_STOP=1 -f db/horizon_schema.sql
+          python -c "import runpy; m=runpy.run_path('tests/test_v6_database.py'); print('SET search_path=skylee,public;'); print(m['statements']()); print(m['checks']())" > /tmp/skylee-v6-checks.sql
+          psql "$SKYLEE_TEST_DB_OWNER_URL" -v ON_ERROR_STOP=1 -f /tmp/skylee-v6-checks.sql
+      - name: Verify source, roles and invariants
+        run: |
+          python -m compileall -q backend scripts infra/sandbox
+          python scripts/dependency_inventory.py
+          python scripts/sync_artifact_csp.py --check
+          python scripts/check_contract_compat.py --live
+          python -m pytest -q
+      - name: Build console
+        working-directory: frontend
+        run: |
+          npm run build

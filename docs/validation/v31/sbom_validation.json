@@ -1,0 +1,8 @@
+{
+  "valid": true,
+  "format": "CycloneDX 1.6",
+  "components": 243,
+  "schema_source": "https://raw.githubusercontent.com/CycloneDX/specification/master/schema/bom-1.6.schema.json",
+  "schema_sha256": "18f57f7482593bad9f21b4feed09084640cbeff419d62ad5090c5ceccca5b37d",
+  "scope": "JSON schema conformance only; not a vulnerability or installation audit"
+}

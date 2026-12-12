@@ -1,0 +1,82 @@
+{
+  "release": "Skylee V5",
+  "version": "0.5.0",
+  "new_operations": 61,
+  "registered_operations": 141,
+  "capability_families": 20,
+  "checked_replay_families": 15,
+  "new_database_tables": 6,
+  "pytest": {
+    "passed": 872,
+    "skipped": 1,
+    "subtests_passed": 18,
+    "warnings": 1,
+    "seconds": 21.06
+  },
+  "postgres": {
+    "version": "16.10",
+    "pgvector": "0.8.1",
+    "schema_tables_and_views": 43,
+    "v5_prepared_statements": 18,
+    "v5_assertions": 41,
+    "network_role_tests": 7
+  },
+  "files": {
+    "database-engine.txt": {
+      "bytes": 7295,
+      "sha256": "50561a96e81af95c94ddc6ee85a685136f4b60022ac9c411ec8d8cbedb63c28e"
+    },
+    "fresh-schema-engine.txt": {
+      "bytes": 771,
+      "sha256": "176df5dc27c43d02ef49239216536f07cea51a4a3d03fda4e0e46bebbc0aee08"
+    },
+    "fresh-schema.sql": {
+      "bytes": 50671,
+      "sha256": "ed3ca65671d3f3f4e7f8da183972161271bd13f308875176d2408e7e6aee81e0"
+    },
+    "frontend-build.txt": {
+      "bytes": 538,
+      "sha256": "2fd1baabc83ffcedf1ff1ff3c2ce11198f49b5ae3f6c3bb3663f992d01724401"
+    },
+    "network-postgres.txt": {
+      "bytes": 2948,
+      "sha256": "5ee87ab11c46569a411d2ae917b09c97956de8bd6927e25b7d4ed348ae42431a"
+    },
+    "postgres-setup.txt": {
+      "bytes": 7290,
+      "sha256": "583c52de37b546aede0a0fd7ce10879d252aa0da127007622587ff1cf055e517"
+    },
+    "postgres_checks.sql": {
+      "bytes": 19367,
+      "sha256": "19002d51433c4aaac5e72ee53f2dd772ab134a1dd25e331bb1cb66224241428c"
+    },
+    "pytest.txt": {
+      "bytes": 1782,
+      "sha256": "0d92986fe4362ab024af462354865dfda413a9e47813f65ddae31d5a9a132945"
+    },
+    "pytest.xml": {
+      "bytes": 123000,
+      "sha256": "53cc0907a4473d3b3848ef685b747022ec8eb83dec5f2a3cb46d27d77bd3b76a"
+    },
+    "ruff-cleanup.txt": {
+      "bytes": 41,
+      "sha256": "3fa42eaf3009a617895cfc3c2f294aa33bcb89f633d865188c5f533408ab0753"
+    },
+    "ruff.txt": {
+      "bytes": 19,
+      "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    "source_checks.json": {
+      "bytes": 524,
+      "sha256": "52cacf85bb922f5207010ba03e2f4bcb28afedaec6d148f07b12bf024a0cb918"
+    },
+    "v31-engine.txt": {
+      "bytes": 795,
+      "sha256": "bab0530a5c8bc8051571eed937220856bba4c903e136757be2302e5393fa4c0e"
+    },
+    "v4-engine.txt": {
+      "bytes": 4096,
+      "sha256": "90e7d747d5d585c231cbad07a0d5d20db977c2a201c645468342856055e3ec97"
+    }
+  }
+}

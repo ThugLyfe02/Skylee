@@ -1,0 +1,20 @@
+{
+  "syntax_files": 162,
+  "operations": 191,
+  "http_paths": 39,
+  "version": "0.6.0",
+  "compose_settings_forwarded": [
+    "SKYLEE_ROYALTY_POOLS_JSON",
+    "CHAT_REFILL_PER_MINUTE",
+    "CHAT_BURST",
+    "SKYLEE_VOICE_ASR_SHA256"
+  ],
+  "compose_runtime_executed": false,
+  "docker_available": false,
+  "node_version": "v24.22.3",
+  "csp_check": "passed",
+  "ruff_F_E9": "passed",
+  "dependency_components": 245,
+  "redis_server_available": false,
+  "compose_static_yaml_parse": "passed; API/worker inherit all four V6 settings; interpolation and runtime not executed"
+}

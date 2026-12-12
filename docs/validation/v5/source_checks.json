@@ -1,0 +1,18 @@
+{
+  "python_files_parsed": 131,
+  "ruff_F_E9": "All checks passed!",
+  "operations": 141,
+  "http_paths": 39,
+  "application_version": "0.5.0",
+  "csp_sha256_base64": "5c0Y3AjKdJhOzCL2wgcdxOXhY1bGWNZQlQcuKeeaej4=",
+  "artifact_runtime_sha256": "e5cd18dc08ca74984ecc22f6c2071dc4e5e16356c658d65095072e29e79a7a3e",
+  "compose_yaml_parsed": true,
+  "compose_runtime_executed": false,
+  "v5_registries_wired_to": [
+    "api",
+    "worker"
+  ],
+  "broken_V5_doc_links": [],
+  "docker_available": false,
+  "sbom_components": 245
+}

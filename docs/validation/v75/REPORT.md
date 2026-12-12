@@ -1,0 +1,7 @@
+# V7.5 observed verification
+
+- 314 selected tests passed; 1 inherited Google ADC refresh case deselected (missing google-auth). 37 additional cases relative to V7.4, including typed/replay registration, exact source binding, chronology, dependency optimization, expected sample information, counterexamples, group accounting, real restored file-byte verification, symlink rejection, and schema compatibility. Store/consent I/O substituted for the new replay test.
+- 221 historical catalog entries compatible (220 unchanged; Studio computation-family enum expanded additively). 231 exact V7.5 catalog entries validated. Runtime service catalog comparison not run because asyncpg is missing.
+- Python compilation passed. TypeScript/TSX syntax transpilation passed; no dependency-aware frontend build.
+- Full test collection: 23 errors due to unavailable runtime dependencies, including asyncpg. No live models, database, Redis, Docker, browser, production benchmarks or full restore exercise. No new migration or package dependency. Historical validation preserved separately.
+- Selected command: `PYTHONPATH=backend:tests pytest -q tests/test_v75_genome.py tests/test_v74_assurance.py tests/test_v73_qualification.py tests/test_v72_frontier.py tests/test_v71_hardening.py tests/test_v7_axiom.py tests/test_core.py tests/test_intelligence.py tests/test_cloud_providers.py -k 'not google_adc_refreshes_expired_tokens_and_rejects_failed_refresh'`.

@@ -1,0 +1,4 @@
+221 historical catalog contracts compatible
+231 V7.5 catalog contracts compatible
+240 V7.6 catalog contracts compatible
+248 V7.7 catalog contracts exact

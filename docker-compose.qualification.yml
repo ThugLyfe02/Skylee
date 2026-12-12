@@ -1,0 +1,22 @@
+# Optional: mount the directory, not the individual file, for atomic rotation.
+services:
+  api:
+    volumes:
+      - ${SKYLEE_QUALIFICATION_DIRECTORY:?set trusted policy directory}:/qualification:ro
+    environment:
+      SKYLEE_QUALIFICATION_SHARED: "true"
+      SKYLEE_QUALIFICATION_POLICY: /qualification/policy.json
+      SKYLEE_QUALIFICATION_KEY: ${SKYLEE_QUALIFICATION_KEY:?set pinned Ed25519 public key hex}
+  worker:
+    volumes:
+      - ${SKYLEE_QUALIFICATION_DIRECTORY:?set trusted policy directory}:/qualification:ro
+    environment:
+      SKYLEE_QUALIFICATION_SHARED: "true"
+      SKYLEE_QUALIFICATION_POLICY: /qualification/policy.json
+      SKYLEE_QUALIFICATION_KEY: ${SKYLEE_QUALIFICATION_KEY:?set pinned Ed25519 public key hex}
+  redis:
+    command: [redis-server, --requirepass, '${REDIS_PASSWORD:?run bootstrap}', --maxmemory, 256mb, --maxmemory-policy, noeviction, --save, '', --appendonly, 'yes', --appendfsync, always]
+    volumes:
+      - qualification_redis:/data
+volumes:
+  qualification_redis:

@@ -1,0 +1,30 @@
+2026-12-01 21:59:11.609 EST [31] LOG:  starting PostgreSQL 16.10 on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-01 21:59:11.609 EST [31] LOG:  listening on IPv4 address "127.0.0.1", port 53419
+2026-12-01 21:59:11.611 EST [35] LOG:  database system was shut down at 2026-12-01 21:59:10 EST
+2026-12-01 21:59:11.613 EST [31] LOG:  database system is ready to accept connections
+2026-12-01 21:59:11.925 EST [31] LOG:  received fast shutdown request
+2026-12-01 21:59:11.925 EST [31] LOG:  aborting any active transactions
+2026-12-01 21:59:11.926 EST [31] LOG:  background worker "logical replication launcher" (PID 38) exited with exit code 1
+2026-12-01 21:59:11.926 EST [33] LOG:  shutting down
+2026-12-01 21:59:11.926 EST [33] LOG:  checkpoint starting: shutdown immediate
+2026-12-01 21:59:11.934 EST [33] LOG:  checkpoint complete: wrote 1078 buffers (6.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.008 s, sync=0.001 s, total=0.009 s; sync files=508, longest=0.001 s, average=0.000 s; distance=5997 kB, estimate=5997 kB; lsn=0/1A71BC8, redo lsn=0/1A71BC8
+2026-12-01 21:59:11.938 EST [31] LOG:  database system is shut down
+2026-12-01 21:59:12.036 EST [48] LOG:  starting PostgreSQL 16.10 on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-01 21:59:12.036 EST [48] LOG:  listening on IPv4 address "127.0.0.1", port 53419
+2026-12-01 21:59:12.037 EST [52] LOG:  database system was shut down at 2026-12-01 21:59:11 EST
+2026-12-01 21:59:12.040 EST [48] LOG:  database system is ready to accept connections
+2026-12-01 21:59:15.536 EST [88] ERROR:  new row violates row-level security policy for table "users"
+2026-12-01 21:59:15.536 EST [88] STATEMENT:  INSERT INTO users(tenant_id,id) VALUES($1,$2)
+2026-12-01 21:59:15.589 EST [91] ERROR:  permission denied for function claim_job
+2026-12-01 21:59:15.589 EST [91] STATEMENT:  SELECT * FROM claim_job()
+2026-12-01 21:59:15.604 EST [91] ERROR:  permission denied for table platform_audit_events
+2026-12-01 21:59:15.604 EST [91] STATEMENT:  UPDATE platform_audit_events SET event_type='tampered' WHERE tenant_id=$1
+waiting for server to shut down....2026-12-01 21:59:34.296 EST [48] LOG:  received fast shutdown request
+2026-12-01 21:59:34.296 EST [48] LOG:  aborting any active transactions
+2026-12-01 21:59:34.297 EST [48] LOG:  background worker "logical replication launcher" (PID 55) exited with exit code 1
+2026-12-01 21:59:34.301 EST [50] LOG:  shutting down
+2026-12-01 21:59:34.301 EST [50] LOG:  checkpoint starting: shutdown immediate
+2026-12-01 21:59:34.317 EST [50] LOG:  checkpoint complete: wrote 1119 buffers (6.8%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.008 s, sync=0.009 s, total=0.017 s; sync files=508, longest=0.009 s, average=0.001 s; distance=6025 kB, estimate=6025 kB; lsn=0/1A78A58, redo lsn=0/1A78A58
+2026-12-01 21:59:34.326 EST [48] LOG:  database system is shut down
+ done
+server stopped

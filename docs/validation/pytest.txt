@@ -1,0 +1,23 @@
+...................................................sssssss.............. [ 35%]
+...............................................s........................ [ 71%]
+...................................................... [ 98%]
+....                                                                     [100%]
+=============================== warnings summary ===============================
+../../../../../opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14
+  /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_postgres_integration.py:66: Requires explicit disposable PostgreSQL owner/app/worker test DSNs
+SKIPPED [1] tests/test_postgres_integration.py:85: Requires explicit disposable PostgreSQL owner/app/worker test DSNs
+SKIPPED [1] tests/test_postgres_integration.py:151: Requires explicit disposable PostgreSQL owner/app/worker test DSNs
+SKIPPED [1] tests/test_postgres_integration.py:111: Requires explicit disposable PostgreSQL owner/app/worker test DSNs
+SKIPPED [1] tests/test_postgres_integration.py:96: Requires explicit disposable PostgreSQL owner/app/worker test DSNs
+SKIPPED [1] tests/test_postgres_integration.py:126: Requires explicit disposable PostgreSQL owner/app/worker test DSNs
+SKIPPED [1] tests/test_postgres_integration.py:170: Requires explicit disposable PostgreSQL owner/app/worker test DSNs
+SKIPPED [1] tests/test_sovereign_execution.py:368: Real isolation test requires an explicitly enabled dedicated Docker+gVisor execution host
+194 passed, 8 skipped, 1 warning, 18 subtests passed in 2.63s

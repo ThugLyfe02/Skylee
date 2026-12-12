@@ -1,0 +1,38 @@
+{
+  "operation": "formal.solve",
+  "payload": {
+    "problem": {
+      "variables": [
+        "x"
+      ],
+      "constraints": [
+        {
+          "id": "lower",
+          "left": {
+            "op": "var",
+            "name": "x"
+          },
+          "relation": "ge",
+          "right": {
+            "op": "const",
+            "value": "2"
+          }
+        },
+        {
+          "id": "upper",
+          "left": {
+            "op": "var",
+            "name": "x"
+          },
+          "relation": "le",
+          "right": {
+            "op": "const",
+            "value": "1"
+          }
+        }
+      ],
+      "check_z3": false
+    }
+  },
+  "idempotency_key": "1f24e7f9-9f4e-4dc3-bc45-000000000001"
+}

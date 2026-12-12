@@ -1,0 +1,37 @@
+{
+  "operation": "simulation.run",
+  "payload": {
+    "seed": 17,
+    "samples": 2000,
+    "variables": [
+      {
+        "name": "revenue",
+        "kind": "uniform",
+        "low": 80,
+        "high": 140
+      }
+    ],
+    "metrics": [
+      {
+        "name": "margin",
+        "expression": {
+          "op": "sub",
+          "args": [
+            {
+              "op": "var",
+              "name": "revenue"
+            },
+            {
+              "op": "const",
+              "value": "100"
+            }
+          ]
+        },
+        "event_relation": "le",
+        "event_threshold": 0
+      }
+    ],
+    "assumptions": "Illustrative synthetic revenue is uniform from 80 to 140 units; costs are fixed at 100 units. This is not an empirical forecast."
+  },
+  "idempotency_key": "1f24e7f9-9f4e-4dc3-bc45-000000000002"
+}

@@ -1,0 +1,135 @@
+{
+  "release": "0.3.1",
+  "observed_at_utc": "2026-12-02T00:56:02.942472+00:00",
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "compileall": {
+    "exit_code": 0,
+    "scope": [
+      "backend",
+      "scripts",
+      "infra/sandbox",
+      "tests"
+    ]
+  },
+  "ruff": {
+    "exit_code": 0,
+    "selected_rules": [
+      "F821",
+      "F822",
+      "F823",
+      "E9"
+    ],
+    "scope": [
+      "backend",
+      "scripts",
+      "infra/sandbox",
+      "tests"
+    ]
+  },
+  "unfinished_implementation_markers": {
+    "matches": 0,
+    "patterns": [
+      "TODO",
+      "NotImplementedError",
+      "IMPLEMENT_ME",
+      "PLACEHOLDER"
+    ],
+    "scope": [
+      "backend",
+      "frontend/src",
+      "scripts",
+      "infra"
+    ]
+  },
+  "pytest": {
+    "passed": 306,
+    "skipped": 8,
+    "subtests_passed": 18,
+    "warnings": 1,
+    "junit_suites": [
+      {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "8",
+        "tests": "332",
+        "time": "3.803",
+        "timestamp": "2026-12-01T19:54:13.775373-05:00",
+        "hostname": "c886e33d90b1"
+      }
+    ]
+  },
+  "postgres_v31": {
+    "actual_engine": true,
+    "mode": "single_user",
+    "assertions": 13,
+    "postgres": "16.10",
+    "pgvector": "0.8.1",
+    "concurrent_or_networked": false
+  },
+  "frontend": {
+    "exit_code": 0,
+    "modules": 33,
+    "typescript": true,
+    "vite": true,
+    "browser_interaction": false
+  },
+  "catalog": {
+    "operations": 50,
+    "paths": 38,
+    "application_version": "0.3.1"
+  },
+  "dependency_lock": {
+    "resolver": "uv",
+    "validation": "dry_run_require_hashes",
+    "exit_code": 0,
+    "resolved_python_packages": 169,
+    "full_runtime_install": false
+  },
+  "sbom": {
+    "format": "CycloneDX 1.6",
+    "components": 243,
+    "scope": "resolved_python_cpu_and_npm",
+    "vulnerability_audit": false,
+    "json_schema_validated": true,
+    "schema_sha256": "18f57f7482593bad9f21b4feed09084640cbeff419d62ad5090c5ceccca5b37d"
+  },
+  "docker": {
+    "available": false,
+    "command_exit": 127,
+    "real_stack_run": false
+  },
+  "test_environment_direct_dependencies": {
+    "pytest": "9.2.0",
+    "pytest-asyncio": "1.5.0",
+    "pydantic": "2.13.4",
+    "httpx": "0.28.1",
+    "cryptography": "49.0.0",
+    "fastapi": "0.141.1",
+    "asyncpg": "0.32.0",
+    "redis": "7.4.1",
+    "boto3": "1.44.17",
+    "azure-identity": "1.27.1",
+    "aiohttp": "3.14.5",
+    "google-auth": "2.63.1",
+    "PyJWT": "2.13.0",
+    "pymupdf": "1.26.6",
+    "Pillow": "12.3.0",
+    "numpy": "2.3.5",
+    "uvicorn": "0.52.1",
+    "psycopg": "3.3.9",
+    "z3-solver": "5.4.1.0"
+  },
+  "evidence_sha256": {
+    "pytest.txt": "9cf702cdb1022f83f2347e48adedf4b9af32488701aea8afadd97a496b149e28",
+    "postgres_focused.txt": "17c5c37428336a50205ecab8291d286cd8efc0317da059a563aa24ea6107b751",
+    "postgres_focused.sql": "0e476e1ecd02b736d17fec57bef53e1c9d04a9a8556aca0861a781687dc7bcf5",
+    "dependency_lock.txt": "9936462dc71d5fd0b5492581ff32b6ca273e8db967a296577c47efe6bb45c207",
+    "postgres_combined.sql": "7beb2f3d409debd2b4ec8ccb48e4aadc858f201951fda30c1f0947c90710c3b3",
+    "pytest.xml": "cb779c435da0c32a31fb8207d2c9ce7bc5069fa99ed096b56362cdbdb8c2b31b",
+    "postgres_combined.txt": "382ad5ac7f4dd3ae04c2885683e4aed48dafb063fd90b0c7a2f3b6d67fbb1ed3",
+    "frontend_build.txt": "ccc87d5fc1fc1031151994412b9efa63871eb1c268cc106191e45f0961141094",
+    "sbom_validation.json": "d94f54ac80d0a5f4bd857b756441a66e825e7757a53574383658134d96dec527"
+  }
+}

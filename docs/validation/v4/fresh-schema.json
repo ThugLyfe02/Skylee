@@ -1,0 +1,11 @@
+{
+  "engine": "PostgreSQL 16.10",
+  "mode": "disposable single-user database",
+  "database": "skylee_v4_fresh_f99808_test",
+  "status": "passed",
+  "schema_tables_and_views": 37,
+  "required_objects_checked": true,
+  "roles": "existing restricted skylee_app and skylee_worker roles",
+  "schema_sha256": "01b60d8d23f9e5ceac2306f16b8760698c783e36e7d31ced85a10bc4831f8913",
+  "network_concurrency_tested": false
+}

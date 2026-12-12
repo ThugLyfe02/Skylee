@@ -1,0 +1,3 @@
+Command: ruff check --select F,E9 backend scripts tests infra/sandbox
+All checks passed!
+Exit code: 0

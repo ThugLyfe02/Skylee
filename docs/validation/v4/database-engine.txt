@@ -1,0 +1,96 @@
+
+PostgreSQL stand-alone backend 16.10
+backend> backend> backend> backend> backend> backend> backend> 	 1: set_config	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: set_config = "a24a27b3-4bc4-46e4-8097-8ae990a699fd"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: set_config	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: set_config = "9c6d989e-df32-4739-a8ce-c882018de1e1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: set_config	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: set_config = "a24a27b3-4bc4-46e4-8097-8ae990a699fd"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: set_config	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: set_config = "9c6d989e-df32-4739-a8ce-c882018de1e1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: set_config	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: set_config = "a24a27b3-4bc4-46e4-8097-8ae990a699fd"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: frontier_maintenance	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: frontier_maintenance = "1"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: frontier_maintenance	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: frontier_maintenance = "1"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: ?column?	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: ?column? = "SKYLEE_V4_DATABASE_CHECKS_PASSED:24"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 2026-12-01 20:46:07.414 EST [153] LOG:  checkpoint starting: shutdown immediate
+2026-12-01 20:46:07.451 EST [153] LOG:  checkpoint complete: wrote 78 buffers (0.5%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.005 s, sync=0.020 s, total=0.041 s; sync files=59, longest=0.008 s, average=0.001 s; distance=289 kB, estimate=289 kB; lsn=0/2F2B078, redo lsn=0/2F2B078

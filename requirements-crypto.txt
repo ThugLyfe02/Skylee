@@ -1,0 +1,4 @@
+# Optional client / dedicated trusted-cohort worker dependencies.
+# These are not loaded into the default inference/ingestion worker image.
+tenseal==0.3.18
+pycryptodome==3.24.1
