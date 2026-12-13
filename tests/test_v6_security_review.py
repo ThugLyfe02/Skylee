@@ -145,16 +145,22 @@ async def test_rejected_user_signature_fails_task_permanently_without_worker_ret
         async def fetchrow(self, query, *_):
             if query.startswith("SELECT * FROM sovereign_tasks"):
                 return task
+            if query.strip().startswith("SELECT attempts,max_attempts FROM jobs"):
+                assert "lease_until>clock_timestamp()" in query and "FOR UPDATE" in query
+                return {"attempts":job["attempts"],"max_attempts":job["max_attempts"]}
             raise AssertionError("Unexpected database read or worker retry: "+query)
 
-        async def fetchval(self, query, *_):
-            assert query.startswith("SELECT id FROM jobs")
-            return job["id"]
+        async def fetchval(self, query, *args):
+            if query.startswith("SELECT id FROM jobs"):
+                return job["id"]
+            assert query.strip().startswith("UPDATE sovereign_tasks SET state=$5")
+            assert args[:4] == (context.tenant,context.owner,job["resource_id"],job["lease_token"])
+            assert "state='running'" in query and "generation=$4" in query
+            self.task_state,self.error_code=args[4:6]
+            return job["resource_id"]
 
         async def execute(self, query, *args):
             assert "SET state='active'" not in query
-            if query.startswith("UPDATE sovereign_tasks SET state=$4"):
-                self.task_state, self.error_code = args[3:5]
             if query.startswith("UPDATE jobs SET status='done'"):
                 self.job_done = True
             return "UPDATE 1"
@@ -179,6 +185,8 @@ async def test_rejected_user_signature_fails_task_permanently_without_worker_ret
     monkeypatch.setattr(worker_module, "scoped", scoped_io)
     monkeypatch.setattr(service, "from_state", lambda *args, **kwargs: context)
     monkeypatch.setattr(service, "audit", audit_io)
+    from skylee import db as db_module
+    monkeypatch.setattr(db_module, "audit", audit_io)
     worker = worker_module.Worker.__new__(worker_module.Worker)
     worker.s, worker.pool, worker.models = context.settings, object(), None
     worker.vault, worker.router, worker.storage = vault, context.router, None
@@ -188,4 +196,7 @@ async def test_rejected_user_signature_fails_task_permanently_without_worker_ret
     assert database.task_state == "failed" and database.error_code == "ValueError"
     assert database.job_done, "Permanent rejection must complete the queue item without a retry"
     assert len(context.store.writes) == before and not context.pending_effects
-    assert audit_events == [("sovereign.task.failed", {"operation": operation, "code": "ValueError", "retryable": False})]
+    assert audit_events == [
+        ("sovereign.task.started", {"operation":operation,"attempt":1}),
+        ("sovereign.task.failed", {"operation":operation,"code":"ValueError","retryable":False,"attempt":1}),
+    ]
