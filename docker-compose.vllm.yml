@@ -1,0 +1,25 @@
+# Optional private GPU serving. Requires a reviewed digest-pinned image and local weights.
+# docker compose -f docker-compose.yml -f docker-compose.vllm.yml up -d
+services:
+  vllm:
+    image: ${VLLM_IMAGE:?set a reviewed vllm image including its sha256 digest}
+    command: [--model,/model,--served-model-name,skylee-local,--max-model-len,'32768',--disable-log-requests,--enable-lora,--max-loras,'4',--max-lora-rank,'64']
+    environment:
+      HF_HUB_OFFLINE: '1'
+      TRANSFORMERS_OFFLINE: '1'
+      VLLM_NO_USAGE_STATS: '1'
+      DO_NOT_TRACK: '1'
+    volumes:
+      - ${VLLM_MODEL_DIR:?supply reviewed local model directory}:/model:ro
+    shm_size: 4gb
+    init: true
+    restart: unless-stopped
+    security_opt: [no-new-privileges:true]
+    networks: [private]
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]

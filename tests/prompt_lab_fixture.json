@@ -1,0 +1,11 @@
+{
+  "training": [
+    {"prompt":"Return only the exact label UNKNOWN when a source is not provided. No source is provided.","required":["UNKNOWN"],"forbidden":["certainly"]},
+    {"prompt":"A fictional inventory has 2 blue items and 3 red items. State the total in digits.","required":["5"],"forbidden":[]}
+  ],
+  "heldout": [
+    {"prompt":"Fictional warehouse: 11 items arrive, 4 leave. State how many remain in digits.","required":["7"],"forbidden":[]},
+    {"prompt":"The provided source says only that the meeting occurred. Is its time known? Use the word unknown.","required":["unknown"],"forbidden":["3 pm"]},
+    {"prompt":"A fictional database is empty. Return the literal string EMPTY.","required":["EMPTY"],"forbidden":[]}
+  ]
+}

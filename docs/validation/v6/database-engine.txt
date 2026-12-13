@@ -1,0 +1,192 @@
+
+PostgreSQL stand-alone backend 16.10
+backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> 	 1: set_config	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: set_config = "c8cb2a43-aebf-486f-8e0c-6b3873bdd99e"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: horizon_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: set_config	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: set_config = "67eda329-3f8e-44f9-a891-ac94be26850e"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: horizon_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: set_config	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: set_config = "c8cb2a43-aebf-486f-8e0c-6b3873bdd99e"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: horizon_rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: ?column?	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: ?column? = "SKYLEE_V6_DATABASE_CHECKS_PASSED:43"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 2026-12-01 23:19:53.585 EST [870] LOG:  checkpoint starting: shutdown immediate
+2026-12-01 23:19:53.586 EST [870] LOG:  checkpoint complete: wrote 91 buffers (0.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=56, longest=0.001 s, average=0.000 s; distance=330 kB, estimate=330 kB; lsn=0/1BA1CB0, redo lsn=0/1BA1CB0

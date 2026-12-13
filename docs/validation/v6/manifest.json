@@ -1,0 +1,109 @@
+{
+  "release": "Skylee V6",
+  "version": "0.6.0",
+  "new_operations": 50,
+  "registered_operations": 191,
+  "new_capability_families": 20,
+  "new_replay_families": 17,
+  "total_replay_families": 32,
+  "new_database_tables": 3,
+  "new_tests": 295,
+  "pytest": {
+    "passed": 1167,
+    "skipped": 1,
+    "warnings": 1,
+    "subtests_passed": 18,
+    "seconds": 24.9
+  },
+  "postgres": {
+    "server_version": "16.10",
+    "pgvector_version": "0.8.1",
+    "relations": 46,
+    "verification": "disposable_loopback_role_separated_database",
+    "v6_prepared_statements": 8,
+    "v6_assertions": 43,
+    "network_role_tests": 11
+  },
+  "source_checks": {
+    "syntax_files": 162,
+    "operations": 191,
+    "http_paths": 39,
+    "version": "0.6.0",
+    "compose_settings_forwarded": [
+      "SKYLEE_ROYALTY_POOLS_JSON",
+      "CHAT_REFILL_PER_MINUTE",
+      "CHAT_BURST",
+      "SKYLEE_VOICE_ASR_SHA256"
+    ],
+    "compose_runtime_executed": false,
+    "docker_available": false,
+    "node_version": "v24.22.3",
+    "csp_check": "passed",
+    "ruff_F_E9": "passed",
+    "dependency_components": 245,
+    "redis_server_available": false,
+    "compose_static_yaml_parse": "passed; API/worker inherit all four V6 settings; interpolation and runtime not executed"
+  },
+  "files": {
+    "REPORT.md": {
+      "bytes": 10351,
+      "sha256": "5c4ad76f789ad01dec2f9391cba5748015700a980e89ecc885fd9e880856fcdb"
+    },
+    "database-engine.txt": {
+      "bytes": 7936,
+      "sha256": "c4ea2f4049ade4d83c59d220599b12530214e2303e74b671b4fe1a1f3e8bd357"
+    },
+    "fresh-schema.sql": {
+      "bytes": 56872,
+      "sha256": "aa2deddbbb6a014d85bec012c4d0bd8931e95c217df950b9d49176aa115fc828"
+    },
+    "frontend-build.txt": {
+      "bytes": 503,
+      "sha256": "1f44cf68bee075f59c8007e0dbf170120b094f79963abe85a3ff38e0abaa098b"
+    },
+    "network-postgres.txt": {
+      "bytes": 3561,
+      "sha256": "fed670906563c488550c77e2490efd67e7f3f0ad5541bfede64575901aca586b"
+    },
+    "postgres-environment.json": {
+      "bytes": 141,
+      "sha256": "fa2005fce3cb2d1bd0a79d085ae8a84c1f21727971151ec1559f8f059d9dbaf0"
+    },
+    "postgres-setup.txt": {
+      "bytes": 9091,
+      "sha256": "49140ff0f87f065b27bd8e195a98716070acaee8cc71de0bf105745b63a0de3f"
+    },
+    "postgres_checks.sql": {
+      "bytes": 19340,
+      "sha256": "4b41fe6f45fb9dfe070c87270465373ee1575187e4ef247431f4e976d9e32770"
+    },
+    "pytest.txt": {
+      "bytes": 2103,
+      "sha256": "0daf3de71df0e05a7beab1d6a3c656cf731d0afdb8d4e5864109b89c1ca14ad5"
+    },
+    "pytest.xml": {
+      "bytes": 165146,
+      "sha256": "6c028942ea338f645c1b6fe861e3a66ba9310ac849cabe6a211f3ac46c990635"
+    },
+    "ruff.txt": {
+      "bytes": 102,
+      "sha256": "a86f560a13bf1c24ed0202c562be3cf37381588cbda3a6584766357bf53a1bf7"
+    },
+    "source_checks.json": {
+      "bytes": 574,
+      "sha256": "8635efff1f7ab2b7686e4779614446335ddcd6fbb07347fc1a8f5e5440e3504d"
+    },
+    "v31-engine.txt": {
+      "bytes": 795,
+      "sha256": "b5e3dc1756e9dc3037e58b5a7eb4906797e9c82b8b5710f5c2122e2b3efe46c9"
+    },
+    "v4-engine.txt": {
+      "bytes": 4096,
+      "sha256": "f5ee0d7d761b37d4b384c809fd7f8be3aa71ed55df17f04d2cfdaadd71dfd190"
+    },
+    "v5-engine.txt": {
+      "bytes": 7295,
+      "sha256": "21a2d40ea6cbd2510ceb861437002344800b4d03cdb71780397e2d3fa6855013"
+    }
+  }
+}

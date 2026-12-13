@@ -1,0 +1,7 @@
+# V7.4 actual validation
+
+- 277 selected Python tests passed; one Google ADC refresh case deselected (missing dependency). 15 new V7.4 cases, including actual signatures and AES-GCM, shared-anchor test doubles, mocked HTTP stream interruption, conservative allocation, blinded scoring, and upload-age ranking. V7.3's 20 cases are included in the selected total.
+- Python compilation and YAML parsing passed. Static contract compatibility verified 221 frozen entries. CI actual-runtime contract comparison added, not executed here.
+- Full collection still failed with 23 errors related to missing runtime dependencies (notably asyncpg); captured collection log is a pre-final snapshot. No live Redis, PostgreSQL, Docker, browser, GPU, NLI or actual LLM evaluation was executed. Redis Lua activation and persistence, retrieval SQL, and deployment overlay are not live-tested.
+- No frontend source changes in this increment; no frontend build run. Full HTTP OpenAPI remains inherited. No new typed operations or schema migrations. Historical validations retained in docs/validation.
+- Selected command: `PYTHONPATH=backend:tests pytest -q tests/test_v74_assurance.py tests/test_v73_qualification.py tests/test_v72_frontier.py tests/test_v71_hardening.py tests/test_v7_axiom.py tests/test_core.py tests/test_intelligence.py tests/test_cloud_providers.py -k 'not google_adc_refreshes_expired_tokens_and_rejects_failed_refresh'`.

@@ -1,0 +1,12 @@
+
+PostgreSQL stand-alone backend 16.10
+backend> 	 1: set_config	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: set_config = "53727807-4727-4d79-9402-d4f84e266cbc"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: validation_report	(typeid = 3802, len = -1, typmod = -1, byval = f)
+	----
+	 1: validation_report = "{"checks": ["actual restricted roles", "tenant RLS read/write", "app cannot claim worker jobs", "audit append and rewrite denial", "stale lease predicate", "worker source-deletion trigger", "record and interaction lineage traversal", "recursive shared publication withdrawal", "few-shot revocation", "cache invalidation", "inspection grant invalidation", "task result invalidation"], "engine": "PostgreSQL 16.10 on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit", "result": "passed", "vector": "0.8.1"}"	(typeid = 3802, len = -1, typmod = -1, byval = f)
+	----
+backend> 2026-12-01 19:15:04.014 EST [11] LOG:  checkpoint starting: shutdown immediate
+2026-12-01 19:15:04.037 EST [11] LOG:  checkpoint complete: wrote 185 buffers (1.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.006 s, sync=0.016 s, total=0.026 s; sync files=80, longest=0.005 s, average=0.001 s; distance=195 kB, estimate=195 kB; lsn=0/2DD52B0, redo lsn=0/2DD52B0

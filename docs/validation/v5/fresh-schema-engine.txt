@@ -1,0 +1,8 @@
+
+PostgreSQL stand-alone backend 16.10
+backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> 	 1: ?column?	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: ?column? = "SKYLEE_V5_FRESH_SCHEMA_PASSED:43"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> backend> 2026-12-01 21:40:11.270 EST [8] LOG:  checkpoint starting: shutdown immediate
+2026-12-01 21:40:11.369 EST [8] LOG:  checkpoint complete: wrote 416 buffers (2.5%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.016 s, sync=0.081 s, total=0.104 s; sync files=307, longest=0.004 s, average=0.001 s; distance=2726 kB, estimate=2726 kB; lsn=0/4E3B0C0, redo lsn=0/4E3B0C0

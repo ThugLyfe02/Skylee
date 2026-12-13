@@ -1,0 +1,32 @@
+[Unit]
+Description=Skylee isolated gVisor execution broker
+After=docker.service network-online.target
+Requires=docker.service
+
+[Service]
+Type=simple
+User=skylee-sandbox
+Group=skylee-sandbox
+SupplementaryGroups=docker
+WorkingDirectory=/opt/skylee
+Environment=PYTHONPATH=/opt/skylee/backend
+Environment=SKYLEE_SANDBOX_SPOOL=/run/skylee-sandbox
+EnvironmentFile=/etc/skylee-sandbox/broker.env
+ExecStart=/opt/skylee/.venv/bin/python /opt/skylee/infra/sandbox/broker.py
+Restart=on-failure
+RestartSec=3
+RuntimeDirectory=skylee-sandbox
+RuntimeDirectoryMode=0700
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/run/skylee-sandbox /var/run/docker.sock
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+UMask=0077
+MemoryMax=1G
+TasksMax=128
+LimitNOFILE=1024
+
+[Install]
+WantedBy=multi-user.target

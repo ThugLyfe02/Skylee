@@ -1,0 +1,36 @@
+2026-12-01 23:19:29.505 EST [31] LOG:  starting PostgreSQL 16.10 on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-01 23:19:29.506 EST [31] LOG:  listening on IPv4 address "127.0.0.1", port 51625
+2026-12-01 23:19:29.509 EST [35] LOG:  database system was shut down at 2026-12-01 23:19:28 EST
+2026-12-01 23:19:29.512 EST [31] LOG:  database system is ready to accept connections
+2026-12-01 23:19:29.820 EST [31] LOG:  received fast shutdown request
+2026-12-01 23:19:29.820 EST [31] LOG:  aborting any active transactions
+2026-12-01 23:19:29.820 EST [31] LOG:  background worker "logical replication launcher" (PID 38) exited with exit code 1
+2026-12-01 23:19:29.824 EST [33] LOG:  shutting down
+2026-12-01 23:19:29.824 EST [33] LOG:  checkpoint starting: shutdown immediate
+2026-12-01 23:19:29.846 EST [33] LOG:  checkpoint complete: wrote 1087 buffers (6.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.020 s, sync=0.001 s, total=0.022 s; sync files=519, longest=0.001 s, average=0.000 s; distance=6127 kB, estimate=6127 kB; lsn=0/1A923E8, redo lsn=0/1A923E8
+2026-12-01 23:19:29.850 EST [31] LOG:  database system is shut down
+2026-12-01 23:19:29.978 EST [48] LOG:  starting PostgreSQL 16.10 on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-01 23:19:29.978 EST [48] LOG:  listening on IPv4 address "127.0.0.1", port 51625
+2026-12-01 23:19:30.000 EST [52] LOG:  database system was shut down at 2026-12-01 23:19:29 EST
+2026-12-01 23:19:30.008 EST [48] LOG:  database system is ready to accept connections
+2026-12-01 23:19:34.906 EST [98] ERROR:  new row violates row-level security policy for table "users"
+2026-12-01 23:19:34.906 EST [98] STATEMENT:  INSERT INTO users(tenant_id,id) VALUES($1,$2)
+2026-12-01 23:19:34.954 EST [101] ERROR:  permission denied for function claim_job
+2026-12-01 23:19:34.954 EST [101] STATEMENT:  SELECT * FROM claim_job()
+2026-12-01 23:19:34.967 EST [101] ERROR:  permission denied for table platform_audit_events
+2026-12-01 23:19:34.967 EST [101] STATEMENT:  UPDATE platform_audit_events SET event_type='tampered' WHERE tenant_id=$1
+2026-12-01 23:19:53.861 EST [873] ERROR:  permission denied for table horizon_credit_entries
+2026-12-01 23:19:53.861 EST [873] STATEMENT:  UPDATE horizon_credit_entries SET credits=61 WHERE tenant_id=$1
+2026-12-01 23:19:53.864 EST [873] ERROR:  permission denied for table horizon_credit_settlements
+2026-12-01 23:19:53.864 EST [873] STATEMENT:  DELETE FROM horizon_credit_settlements WHERE tenant_id=$1
+2026-12-01 23:19:53.868 EST [872] ERROR:  permission denied for table horizon_credit_pools
+2026-12-01 23:19:53.868 EST [872] STATEMENT:  UPDATE horizon_credit_pools SET spent_credits=61 WHERE tenant_id=$1
+waiting for server to shut down....2026-12-01 23:19:56.819 EST [48] LOG:  received fast shutdown request
+2026-12-01 23:19:56.819 EST [48] LOG:  aborting any active transactions
+2026-12-01 23:19:56.819 EST [48] LOG:  background worker "logical replication launcher" (PID 55) exited with exit code 1
+2026-12-01 23:19:56.819 EST [50] LOG:  shutting down
+2026-12-01 23:19:56.819 EST [50] LOG:  checkpoint starting: shutdown immediate
+2026-12-01 23:19:56.833 EST [50] LOG:  checkpoint complete: wrote 1162 buffers (7.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.012 s, sync=0.002 s, total=0.014 s; sync files=523, longest=0.001 s, average=0.001 s; distance=6308 kB, estimate=6308 kB; lsn=0/1ABF8B8, redo lsn=0/1ABF8B8
+2026-12-01 23:19:56.845 EST [48] LOG:  database system is shut down
+ done
+server stopped

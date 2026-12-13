@@ -1,0 +1,6 @@
+ARG PYTHON_BASE
+FROM ${PYTHON_BASE}
+RUN mkdir -p /input /out && chmod 0555 /input && chmod 1777 /out
+USER 65532:65532
+WORKDIR /out
+ENTRYPOINT ["/usr/local/bin/python", "-I", "-B"]

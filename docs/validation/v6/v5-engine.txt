@@ -1,0 +1,188 @@
+
+PostgreSQL stand-alone backend 16.10
+backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> backend> 	 1: set_config	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: set_config = "52492924-c815-4ae8-bcd4-8f528a83cf2c"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: set_config	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: set_config = "e6ed494d-d882-4546-8063-5b7502e2119f"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: set_config	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: set_config = "52492924-c815-4ae8-bcd4-8f528a83cf2c"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: discovery_maintenance	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: discovery_maintenance = "2"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: check_true = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: rejects = ""	(typeid = 2278, len = 4, typmod = -1, byval = t)
+	----
+	 1: ?column?	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: ?column? = "SKYLEE_V5_DATABASE_CHECKS_PASSED:41"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 2026-12-01 23:19:47.082 EST [311] LOG:  checkpoint starting: shutdown immediate
+2026-12-01 23:19:47.084 EST [311] LOG:  checkpoint complete: wrote 104 buffers (0.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.002 s; sync files=64, longest=0.001 s, average=0.000 s; distance=374 kB, estimate=374 kB; lsn=0/1B4F1B0, redo lsn=0/1B4F1B0

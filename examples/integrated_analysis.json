@@ -1,0 +1,27 @@
+{
+  "question": "Determine whether the required worker capacity and the imposed worker limit can both hold. Explain the solver result and the scope of the proof. Cite the supplied computation identifier. Do not infer facts beyond this explicit encoding.",
+  "source_ids": [],
+  "assurance": "review",
+  "include_memory": false,
+  "include_corrections": false,
+  "domain": "systems",
+  "max_tokens": 1536,
+  "max_context_units": 12000,
+  "formal_problem": {
+    "variables": ["workers"],
+    "constraints": [
+      {
+        "id": "minimum_required_capacity",
+        "left": {"op": "var", "name": "workers"},
+        "relation": "ge",
+        "right": {"op": "const", "value": "12"}
+      },
+      {
+        "id": "maximum_allocated_capacity",
+        "left": {"op": "var", "name": "workers"},
+        "relation": "le",
+        "right": {"op": "const", "value": "8"}
+      }
+    ]
+  }
+}

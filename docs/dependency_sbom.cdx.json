@@ -1,0 +1,4951 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:4e7563fb-2ace-4e3a-8221-dc2584b00067",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-02T04:19:38.393683Z",
+    "component": {
+      "type": "application",
+      "name": "Skylee",
+      "version": "0.6.0"
+    },
+    "properties": [
+      {
+        "name": "skylee:scope",
+        "value": "Resolved Python CPU, optional crypto and npm dependencies only; not an installed-runtime or vulnerability attestation"
+      },
+      {
+        "name": "skylee:python-target",
+        "value": "CPython 3.12 Linux x86_64 glibc CPU"
+      },
+      {
+        "name": "skylee:lock-sha256:backend/requirements.lock",
+        "value": "48a1df59e6f2e910cb173c6a871ba97c9d24dc30aedf079a3e183eee252f8202"
+      },
+      {
+        "name": "skylee:lock-sha256:requirements-crypto.lock",
+        "value": "8ab7f77d06fef466c6414a0cc112003907f35215e1efac5711103883fe50916d"
+      },
+      {
+        "name": "skylee:lock-sha256:frontend/package-lock.json",
+        "value": "1f37949a8e91f2f883a83cb5fb58d95991ea1161049da6bb80a1a2c190509672"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/aix-ppc64@0.25.12",
+      "name": "@esbuild/aix-ppc64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/aix-ppc64@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1e19b077a0889d9dddc29b864c5f1f246eb2a169ac4e813ebd8803e27cad655c5cbb5ba51e9510440075509f3e375026dcccf8fb1381ca84284997f80fe0a990"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/android-arm64@0.25.12",
+      "name": "@esbuild/android-arm64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/android-arm64@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e800262c6ef3c03d59d79f6308a3ef03165de32fd54ced15929ad8cbedcdd85b49f3e0505855d4f8ec40448c00e3a739b5d0fd4ac28667fd6872a052fe000a1e"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/android-arm@0.25.12",
+      "name": "@esbuild/android-arm",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/android-arm@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "549fac2af340fc613b09c69c73d0a16bb6e94bc9f2cd5bf48dd560c0d0da478803302ff64d345cdf7229f2aacd61472990e1d44f9399d1b51c34d55943d44b96"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/android-x64@0.25.12",
+      "name": "@esbuild/android-x64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/android-x64@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e636dbfb68610c7c79a61611d81cbc193584ce7e88f54a91d752b07f6da229b36962bb26441d7c697ffd8af73971a6dc522013ff033e60867a486f503ba6bc92"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/darwin-arm64@0.25.12",
+      "name": "@esbuild/darwin-arm64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/darwin-arm64@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "377ce5fa5c470a27e022570c50fe74d7a11291e4232e3ffde7d471c4d608b61220f82407227ba316e5de59b58c8274e8e1ca795d51ea14f9a9caef49eb90b562"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/darwin-x64@0.25.12",
+      "name": "@esbuild/darwin-x64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/darwin-x64@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1d0f646b82b1db5a875f0b654d455b2893809e61b58a95e17564e635788fccf7d62a95ea01255c59d9dfd9b9cbef7c208cdac55c06b7c98bc149df69cdf108a4"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/freebsd-arm64@0.25.12",
+      "name": "@esbuild/freebsd-arm64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/freebsd-arm64@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "800d01c7be7dfbb26f7b4dcad52d2f90ebb92e0ffce5da2edc4b1e38651eb3c7e554e1b16e10c387f8996a87a4d7563c9adc8a3c6177bcff178679031009b37a"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/freebsd-x64@0.25.12",
+      "name": "@esbuild/freebsd-x64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/freebsd-x64@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4c66cedba630db1b07cf1b5b5451845c1147d054403fb82d70f13b3f9c8fef01b2edc5cada83bb4723a12f934b8aa4e5061e3b5e1988517b867225c4a9815f05"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-arm64@0.25.12",
+      "name": "@esbuild/linux-arm64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/linux-arm64@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f1bc17edaf05821220aeea5cc5be1a5266032e9f295f4eab1a1e47a834fb6c1fbc45d7a596cea61efac51c75b624038f6546e78d4a4a4cb83a102cb3bdab3601"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-arm@0.25.12",
+      "name": "@esbuild/linux-arm",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/linux-arm@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "94f0c6c82d493c3a2ef2419ccb06346082f35a58619d18dda1fdd495ca2a6264bd125f35f0b2df2497373d75e0647ac70802acfd9d92799b4326be4cae4c6d3b"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-ia32@0.25.12",
+      "name": "@esbuild/linux-ia32",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/linux-ia32@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d32f4aadd5676cc336fef1bc29f5346f285437e1050a7cbdfbc836d36818a924953289dbb027cb8d43beac2722ee933458112dcfea0afcf2301e4cf193285aac"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-loong64@0.25.12",
+      "name": "@esbuild/linux-loong64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/linux-loong64@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "87ffff2ebe5af6b89bfefd461aa5d51b38cbe1332f553bfeb350cfa3141dcfb97f018bfa2c34b1748c33c64acf5b8dfca145e20edc0cd74a3d3e6c12ffa67436"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-mips64el@0.25.12",
+      "name": "@esbuild/linux-mips64el",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/linux-mips64el@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8b246b3353f3cbd1853032ec5e7d621d49b5f2784a9cd316b1c8e6a78fa1a5a7dc663aebd966d3fff776d316869635c30581ea45c97c1e7c5b5fab9a03f78657"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-ppc64@0.25.12",
+      "name": "@esbuild/linux-ppc64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/linux-ppc64@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f6678cfe5457c4c8b93d252a117442b558c46411b007b3ff0f8c93f141bf9b021dcded9a578568e94e600f7f91b281d72a41c27d2c592b3983b2c565463d5040"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-riscv64@0.25.12",
+      "name": "@esbuild/linux-riscv64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/linux-riscv64@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "66beca478860294a560306f57f7a39ca04f4e0ccea56b18419718b9e3d796100c912b62efc11a0fb09859480ce749a743e607494bbf1148397660151add8d1d3"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-s390x@0.25.12",
+      "name": "@esbuild/linux-s390x",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/linux-s390x@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "32c2a770e7204cdbddb6221273f8d9b3f65ff1dd1c97fb77818597f09f6e6c19d53b0964eb9508104be004e4538a58e5a085a70732ece2a8733e425c8ad23322"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-x64@0.25.12",
+      "name": "@esbuild/linux-x64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/linux-x64@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "baa64c4cbaffcd1fde7788c81a7c122e468798f8ce8c9be79ba4d5562b406b4f122d2f59d1533cc08471ee059b241e7f279e18b883089c3aae5b262f40b66483"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/netbsd-arm64@0.25.12",
+      "name": "@esbuild/netbsd-arm64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/netbsd-arm64@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c57c1c4eae0685133b27d03c1afe5ba1a9c78516bf43d28b5667325c709368ce3029f2295a475788ca20fcab27c73274035fa70fece879cbb3a8f9824720468e"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/netbsd-x64@0.25.12",
+      "name": "@esbuild/netbsd-x64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/netbsd-x64@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2dde694e5ccfcb763019e7383ae1e1d5a095091bce5dd1fc0e04637c3cbfa2e995a2f9ae4b359f9d2260f95b5a901f429b483134ef41cd6923ea6b4ed4531791"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/openbsd-arm64@0.25.12",
+      "name": "@esbuild/openbsd-arm64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/openbsd-arm64@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7c5f7a4fa2ac068fe991023de74140454f5aa463534a5646b2fd6364102570b2f530b8cb34858f0648f93654b3f1a03360a83e78daa49eb509db8401c9b791e4"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/openbsd-x64@0.25.12",
+      "name": "@esbuild/openbsd-x64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/openbsd-x64@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "319c975246478d0c54bf32bbacdf032774919ab56b91ef19c91bac1e53fe92ec2a4dc7d62f2a8c384dec49c3cfc9e21737f9832487c65ef70ca8281829e92843"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/openharmony-arm64@0.25.12",
+      "name": "@esbuild/openharmony-arm64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/openharmony-arm64@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ae6d185aca94491ae39dc497180ed9bfbf0d6e7c385cbebf773af6d1ccab41fed999172ca2fa5c4417610f8dcdba4df2ed72285b63b1315bf0b91be4f577404a"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/sunos-x64@0.25.12",
+      "name": "@esbuild/sunos-x64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/sunos-x64@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "df0192083cae4c7414cedd2757b6e8703cbbdabda5237dd02f78240cd1a4a1ddb612c625d38b0c7f4a8b6fc96e34a4ce9a017f7831033f9045370a01287e38d7"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/win32-arm64@0.25.12",
+      "name": "@esbuild/win32-arm64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/win32-arm64@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "acc98baeeafae00efe0ca9674aec2a51d44ac9ddd413ba0f2599a7963a84a6d7ac28cf30c7d27c831e6ed3ef4fab47d0416f2fa9e29e6f035775f3b23fef01b2"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/win32-ia32@0.25.12",
+      "name": "@esbuild/win32-ia32",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/win32-ia32@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1e4aa79a606809b0b0c5428a34f062c62583182a50195b2b41f26854660b3d3e355d617c947b84e4de9685589ada7e28e502b9338b58af6d7cdbb7cd862e1bc9"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/win32-x64@0.25.12",
+      "name": "@esbuild/win32-x64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/win32-x64@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6a5242d2e099a5316b48bd020838dc8257815cf9c2ac40214c120ba5e029eccfce160a2ab407ad7c1cd7d31334d0c52c5553e956394fb8c6d112a9d90976939c"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-android-arm-eabi@4.69.2",
+      "name": "@rollup/rollup-android-arm-eabi",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-android-arm-eabi@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e3e257b2637025bea4f991fc0db840b4e90320cc38105dc44e277cedfb89607696703849337b22be4e937400d2f76d9fb35959f20e9401ce76196449be67090c"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-android-arm64@4.69.2",
+      "name": "@rollup/rollup-android-arm64",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-android-arm64@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0d1d97a0348d663547daa7d024b235473a0858abb172e7ba96c40383aa63538caa89e1ae4ab3e66a4c28208bad4a72b95d8d5615cdcb992f9bef241cb6cccb14"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-android-x64@4.69.2",
+      "name": "@rollup/rollup-android-x64",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-android-x64@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0f65a7174ca834a358f4d184c9ad1c59c1a3048ca562ccc3b33efc8e029cd93ab0a6d91b93ef3adf60f1700be274ef18e121693df2183e8a405491ecbae06d41"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-darwin-arm64@4.69.2",
+      "name": "@rollup/rollup-darwin-arm64",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-darwin-arm64@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "164798bb8551b4b509ba564e7ad1f197afce7b4f331fbcdf0e7372bd586479db07200160ce3bce6e5fa349889206fb848084f095174c340e97ff45a910b1a093"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-darwin-x64@4.69.2",
+      "name": "@rollup/rollup-darwin-x64",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-darwin-x64@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "294fc300071eaf171bfd62c12d8df67c4852a10b3e2f2918cda8ac68f3b5a68bfcb02c3f6b0d7ba3969d103df5c22e614183123f5df77e89c36ea16b82452847"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-freebsd-arm64@4.69.2",
+      "name": "@rollup/rollup-freebsd-arm64",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-freebsd-arm64@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6f8e3e8b0b5ecfc869cda55f9ad5f2d26b7271667d63598ac20e917ebf7399513b5f33024cfdd8ff689c91fd830f0f08e0de0943b8a2295069c343b11dfce868"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-freebsd-x64@4.69.2",
+      "name": "@rollup/rollup-freebsd-x64",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-freebsd-x64@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7a5846a35f0450d255e6b25d25d81f7f8947c919fa6f54b00df70ca724381a585449c6a84c22f0a19ebaaff9748cc5052ef80146eecbda8cd97565a9eb1feb9a"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-arm-gnueabihf@4.69.2",
+      "name": "@rollup/rollup-linux-arm-gnueabihf",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm-gnueabihf@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "38d1f983b2f528d5f0bac2502ddd427d9811ed1ad6ceb5e304ac77a80fd47787cb4afe768e7d2e6f9989a99e8b811a526428bb178d871aa17fac7beb0320d8ed"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-arm-musleabihf@4.69.2",
+      "name": "@rollup/rollup-linux-arm-musleabihf",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm-musleabihf@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c0906df5c2dc6e8332a7ecd75839f79b1c698a8dbdffe44257128ca213b6f8f88732052fc93765323416937c68593d71509494b02a51beb9590951e05158af7d"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-arm64-gnu@4.69.2",
+      "name": "@rollup/rollup-linux-arm64-gnu",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm64-gnu@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c8df05c348203b1eb6a698db0508750be5448f9103f0168315b769058f7c75bd250bb4c09f7896e1154adbc4166c93bea305e52dca86a1ab63388a10fbee7de4"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-arm64-musl@4.69.2",
+      "name": "@rollup/rollup-linux-arm64-musl",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm64-musl@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7f99d7c8459805319f51b49162ea02d098ace944a0df5c5b2137a09ffca47eca067ab6101bc971aa6549e6acdb6c6e487b3d3c619a1d9e3badfb44c38fd9726e"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-loong64-gnu@4.69.2",
+      "name": "@rollup/rollup-linux-loong64-gnu",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-loong64-gnu@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "00557e304798938457e701237431bd65a3477ef66633270c272a0578ef1781ba1b077ad1edaec8a98715c4da42dd81881021fb0e2854401e0c1bc4725ad6226c"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-loong64-musl@4.69.2",
+      "name": "@rollup/rollup-linux-loong64-musl",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-loong64-musl@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d4d2ea7ca5606765bceedb67b02c8eeea6b68e9944dfec3962e4dca857126c69e1f39e948d44203e062b88770f2de3928df31d6bd3048e4481b91962c6880581"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-ppc64-gnu@4.69.2",
+      "name": "@rollup/rollup-linux-ppc64-gnu",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-ppc64-gnu@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1ad0ffcd845a0a72a6a6b91c476406daf1c7205a0dbff3c0080ff395f2abb9c435ce5e606e1b4ae3eef1ced1445776b4ffd3d54afd62d8cdcea2f9250d669d76"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-ppc64-musl@4.69.2",
+      "name": "@rollup/rollup-linux-ppc64-musl",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-ppc64-musl@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "eba69356fee3ddc09fb5d8f95f6d821cc8129cfa0159a4556bcce4ed9f14f6f78b3c253f3d048fe9d2d839e47979f838bf0ab21e232cd972d046e00b4d7e2363"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-riscv64-gnu@4.69.2",
+      "name": "@rollup/rollup-linux-riscv64-gnu",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-riscv64-gnu@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ff4a4feb10b50afcc43605b32a9efc183df519c9393b9720438440e8bfed9cc976e09ced29f51291b8ec54fad583e7faa58d41754286396fe82f4a3141d75d1f"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-riscv64-musl@4.69.2",
+      "name": "@rollup/rollup-linux-riscv64-musl",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-riscv64-musl@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d6945927d1210b8ea99cee676612af83ba3c6467d195d9af32623d586fb3c659a6be46f3d41fbbd8c3820d12176ba6b3389119c561b7f7465d2d10aba0af4a0a"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-s390x-gnu@4.69.2",
+      "name": "@rollup/rollup-linux-s390x-gnu",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-s390x-gnu@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d4eb5b127e1e491c4bc1cbf72721801824839f3491c214d733417496a1fe5b7ca4f9562cbd197e78c62ca50d4e0b753d7d16d8b9a5400c85f05c4301ceefb7d1"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-x64-gnu@4.69.2",
+      "name": "@rollup/rollup-linux-x64-gnu",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-x64-gnu@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7faafcfdcd949080c12a5c39aaeb594632cc225b0175bf1ab92bd9383c86efe0d7e1d1bc69b8bdd48aa71b19ed8f42b43c94e32e4d72e99d009f79e830e17b77"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-x64-musl@4.69.2",
+      "name": "@rollup/rollup-linux-x64-musl",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-x64-musl@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "af4971af024df5063c2b06e39d6cfa506a56579557724163e3f7aa9ec46784d9e2446d71aeaea987886bafa915240055bca9d76b59192edddb1b28d26b594702"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-openbsd-x64@4.69.2",
+      "name": "@rollup/rollup-openbsd-x64",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-openbsd-x64@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "afde32786e2dfa0d062c1a44b1fa2470894d35561a55537a360fbd245469e7851902a9abdc1bbd55f8b521f38da9f2fc0391d0851976cd585014d5d26056cc7d"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-openharmony-arm64@4.69.2",
+      "name": "@rollup/rollup-openharmony-arm64",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-openharmony-arm64@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "232fb4136765b756d987910318962fbad970ef109e6e92d74a3e14722a05db66ad9590067812b59b353ceec28f00288aec4e62db83320af6273a1f5d62561a08"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-win32-arm64-msvc@4.69.2",
+      "name": "@rollup/rollup-win32-arm64-msvc",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-win32-arm64-msvc@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e905f9e0faa205bde0850ae4a038c140716374ddfc5039ca6bc572495209d7f956c93968bdcafdcf2ec2b8ad1a44f540a3d4c7accd0cdb5582257049349a8530"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-win32-ia32-msvc@4.69.2",
+      "name": "@rollup/rollup-win32-ia32-msvc",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-win32-ia32-msvc@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5eb26347fd72018c60f7593dc73b1ca8b4c926840941c16726b225805be9abfff0a524d0cbcf1f27a1d9d9778d36b167cd800c3d1b5508bd7fa395296ce2ea7f"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-win32-x64-gnu@4.69.2",
+      "name": "@rollup/rollup-win32-x64-gnu",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-win32-x64-gnu@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2f2dc74927c20daed3339a8ab8a686e35891331d0301bb434b428430af1d71aefbdcb6914716702a66f5bf21af9415028f3f3d8edb6a339022419fc6b0f0070a"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-win32-x64-msvc@4.69.2",
+      "name": "@rollup/rollup-win32-x64-msvc",
+      "version": "4.69.2",
+      "purl": "pkg:npm/%40rollup/rollup-win32-x64-msvc@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7e016c9a7445c93ce43467720069680a96cc94155e79a8dacfb9e3228bc37f3685648991ec00e8e93aa8275c5a3f7f7d6c14f62451fd71d38d7cfd437b5d786b"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/estree@1.0.11",
+      "name": "@types/estree",
+      "version": "1.0.11",
+      "purl": "pkg:npm/%40types/estree@1.0.11",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "60174d7b925c8d8474b0f8495b54087910a6235d58858bda46e182b3df9609e4d36fe6216f6044d9731ee7fc00a85d7414ae60dfeab53c38500017d3eda5f482"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/prop-types@15.7.15",
+      "name": "@types/prop-types",
+      "version": "15.7.15",
+      "purl": "pkg:npm/%40types/prop-types@15.7.15",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "17a6c4c9a995f632860050449a54277ac44f18e42a4b6f94c22d049b5e717a73b11da7f686fe8bf180959f7acf74f24e8897cf8829cb211cafc156aa318dcc23"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/react-dom@18.3.7",
+      "name": "@types/react-dom",
+      "version": "18.3.7",
+      "purl": "pkg:npm/%40types/react-dom@18.3.7",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3047b751ea043585455f3a17116b2f72983a66f96b14d94e43b10eb2f848dc27c05f0ccf7cef10c2ec5de349dea6c60aab2c954274dd11fbfaf2af75c8b70aad"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/react@18.3.32",
+      "name": "@types/react",
+      "version": "18.3.32",
+      "purl": "pkg:npm/%40types/react@18.3.32",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "84a4de37e4931e37ebd9e4b5b8b2263ec1a9988403e520fc0d44d0fb5e334a77b9093c11a58876e6080e286fe9148b36af4266358ad2bf866a20bd3b8a94af38"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/csstype@3.2.4",
+      "name": "csstype",
+      "version": "3.2.4",
+      "purl": "pkg:npm/csstype@3.2.4",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3e829aa0fcd06a99c4a2a5129c7c75bba5ba92ef0254480ab27a669b35379b59f09227693c143c57f66adbe6d636bb0e2a828bc1319d6f1eb117b0573f5ccb55"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/esbuild@0.25.12",
+      "name": "esbuild",
+      "version": "0.25.12",
+      "purl": "pkg:npm/esbuild@0.25.12",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6db3c1618aed65b92de8eb3a1624cb093171beae2db7724a6a5975bd1c2c840ddf755cedb0b01ab45699a1b864042f3f06b3deb686b4a24b18a0a5e81b8af226"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fdir@6.5.0",
+      "name": "fdir",
+      "version": "6.5.0",
+      "purl": "pkg:npm/fdir@6.5.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b486d8b596ee70eb340511aa3c992c84951874bf920c7edd54cf208f2f84469dd60148cb105244fb4da46a7c87b708d63a7c2b298062c0098cd29e242c90275e"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fsevents@2.3.3",
+      "name": "fsevents",
+      "version": "2.3.3",
+      "purl": "pkg:npm/fsevents@2.3.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e71a037d7f9f2fb7da0139da82658fa5b16dc21fd1efb5a630caaa1c64bae42defbc1d181eb805f81d58999df8e35b4c8f99fade4d36d765cda09c339617df43"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/js-tokens@4.0.0",
+      "name": "js-tokens",
+      "version": "4.0.0",
+      "purl": "pkg:npm/js-tokens@4.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "45d2547e5704ddc5332a232a420b02bb4e853eef5474824ed1b7986cf84737893a6a9809b627dca02b53f5b7313a9601b690f690233a49bce0e026aeb16fcf29"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "false"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/loose-envify@1.4.0",
+      "name": "loose-envify",
+      "version": "1.4.0",
+      "purl": "pkg:npm/loose-envify@1.4.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "972bb13c6aff59f86b95e9b608bfd472751cd7372a280226043cee918ed8e45ff242235d928ebe7d12debe5c351e03324b0edfeb5d54218e34f04b71452a0add"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "false"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/nanoid@3.3.20",
+      "name": "nanoid",
+      "version": "3.3.20",
+      "purl": "pkg:npm/nanoid@3.3.20",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b8a760d86dc63422909fd6f260ea716c6aab4f67c63b9291b7927ff1bde9a24f2b4faab119617a871332262118b407fe155c98b83f6145a0ea5f9b8f15827865"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/picocolors@1.1.1",
+      "name": "picocolors",
+      "version": "1.1.1",
+      "purl": "pkg:npm/picocolors@1.1.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c5c787dac9e1b5be4cf658aa0ec984c39ea57b7efa993664117fe311bfd1c4d1727a036e97b78db250973fd1438ff2dcbb45fc284c8c71e3f69eda5a1eb0c454"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/picomatch@4.0.7",
+      "name": "picomatch",
+      "version": "4.0.7",
+      "purl": "pkg:npm/picomatch@4.0.7",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a9c26ef3c436216a89b030f9dbd24a31dc069bf76f2275b81ef427470887f49b62849bf318eb1c0ed1c4df1d6904a794393cac43c91598b9c9da426eef285c18"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/postcss@8.5.34",
+      "name": "postcss",
+      "version": "8.5.34",
+      "purl": "pkg:npm/postcss@8.5.34",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3f54338f45d766331d6bbe02eea8959c11bdd1428d6f235400e7904415bc5fadd1b08315e7b81ebd1aa39e410b770b59fd2dbfb90164b09866c2e37cc5284b3f"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/react-dom@18.3.1",
+      "name": "react-dom",
+      "version": "18.3.1",
+      "purl": "pkg:npm/react-dom@18.3.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e66e2740aa7ead945bd3d2cd1f9f463380714e1f76e75ff295b2886e97bb4e91b17c9fbd92fe812e42c15c88e3b296e06e720136a948db7b519d3593d2c9d423"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "false"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/react@18.3.1",
+      "name": "react",
+      "version": "18.3.1",
+      "purl": "pkg:npm/react@18.3.1",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c12fa1020252851d0a844bcf240adfb8f54dd7e1f3d6dd18ea7e632eb1906e46f8bab80f13fd11bdefb590c075bffa16807826e1621c57e8bb176a53563fb689"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "false"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/rollup@4.69.2",
+      "name": "rollup",
+      "version": "4.69.2",
+      "purl": "pkg:npm/rollup@4.69.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "af5d57e26c9c815e5b18d64edfa2bc52b7de2ef2c34f218379c4d795e54dfca9efd11db89f9149ad9e2362c10aadc1d7da29a8db692434afa7296e55a458c818"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/scheduler@0.23.2",
+      "name": "scheduler",
+      "version": "0.23.2",
+      "purl": "pkg:npm/scheduler@0.23.2",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "50e4a1b0fc33ecdacc52a851eadd215a315dbaf3b36edbfbb680c7d7f848adf44d2030679c159dd02c094c6bd3a67815966c0609d3fdfd997fb55ac3a9cb98cd"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "false"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/source-map-js@1.3.0",
+      "name": "source-map-js",
+      "version": "1.3.0",
+      "purl": "pkg:npm/source-map-js@1.3.0",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a5d5157c859c2b490280af37d626ea9190dc2fb23dce58e33aed134059c0f9f890eb2d4262a601ed19133871cee39146320e4ffccbe4ffee13a10ee001800be5"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/tinyglobby@0.2.17",
+      "name": "tinyglobby",
+      "version": "0.2.17",
+      "purl": "pkg:npm/tinyglobby@0.2.17",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c1747f758a5ca8a99f5a911d66388a24ec023459dd0f40cc9eb5bf7188d51adb449017d581c2c51e836b963e3b9a339589cf72c8dbbae5a96c805e0d4324dada"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/typescript@5.9.3",
+      "name": "typescript",
+      "version": "5.9.3",
+      "purl": "pkg:npm/typescript@5.9.3",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8e5d6f6733c38a72ebf5e52ddc9feded5e8580d130f508ef04f772b33f4a7d00c3e357d0ac2d98e2f290762694a454f86d795bd511e12e9a7cc2d9ba3394e04b"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/vite@6.4.6",
+      "name": "vite",
+      "version": "6.4.6",
+      "purl": "pkg:npm/vite@6.4.6",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "46db2b680c041baf2274e03a8943a82293a57122913a77fcd79688abda874d2ac33692e806b05ad76b2ec9f70477caa7d31c0e5502356219b519b9938c5eb4d0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "frontend/package-lock.json"
+        },
+        {
+          "name": "skylee:development-only",
+          "value": "true"
+        },
+        {
+          "name": "skylee:optional",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/accelerate@1.16.0",
+      "name": "accelerate",
+      "version": "1.16.0",
+      "purl": "pkg:pypi/accelerate@1.16.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/aiohappyeyeballs@2.7.1",
+      "name": "aiohappyeyeballs",
+      "version": "2.7.1",
+      "purl": "pkg:pypi/aiohappyeyeballs@2.7.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/aiohttp@3.14.5",
+      "name": "aiohttp",
+      "version": "3.14.5",
+      "purl": "pkg:pypi/aiohttp@3.14.5",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "161"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/aiosignal@1.4.0",
+      "name": "aiosignal",
+      "version": "1.4.0",
+      "purl": "pkg:pypi/aiosignal@1.4.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/annotated-doc@0.0.7",
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "purl": "pkg:pypi/annotated-doc@0.0.7",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/annotated-types@0.8.0",
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "purl": "pkg:pypi/annotated-types@0.8.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/anyio@4.16.0",
+      "name": "anyio",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/anyio@4.16.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/asyncpg@0.32.0",
+      "name": "asyncpg",
+      "version": "0.32.0",
+      "purl": "pkg:pypi/asyncpg@0.32.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "82"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/attrs@26.1.0",
+      "name": "attrs",
+      "version": "26.1.0",
+      "purl": "pkg:pypi/attrs@26.1.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/av@16.1.0",
+      "name": "av",
+      "version": "16.1.0",
+      "purl": "pkg:pypi/av@16.1.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "50"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/azure-core@1.41.0",
+      "name": "azure-core",
+      "version": "1.41.0",
+      "purl": "pkg:pypi/azure-core@1.41.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/azure-identity@1.27.1",
+      "name": "azure-identity",
+      "version": "1.27.1",
+      "purl": "pkg:pypi/azure-identity@1.27.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/beautifulsoup4@4.15.0",
+      "name": "beautifulsoup4",
+      "version": "4.15.0",
+      "purl": "pkg:pypi/beautifulsoup4@4.15.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/blis@1.3.4",
+      "name": "blis",
+      "version": "1.3.4",
+      "purl": "pkg:pypi/blis@1.3.4",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/boto3@1.44.17",
+      "name": "boto3",
+      "version": "1.44.17",
+      "purl": "pkg:pypi/boto3@1.44.17",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/botocore@1.44.17",
+      "name": "botocore",
+      "version": "1.44.17",
+      "purl": "pkg:pypi/botocore@1.44.17",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/catalogue@2.0.10",
+      "name": "catalogue",
+      "version": "2.0.10",
+      "purl": "pkg:pypi/catalogue@2.0.10",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/certifi@2026.11.20",
+      "name": "certifi",
+      "version": "2026.11.20",
+      "purl": "pkg:pypi/certifi@2026.11.20",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cffi@2.1.1",
+      "name": "cffi",
+      "version": "2.1.1",
+      "purl": "pkg:pypi/cffi@2.1.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "100"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/charset-normalizer@3.5.3",
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "purl": "pkg:pypi/charset-normalizer@3.5.3",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "172"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/click@8.5.1",
+      "name": "click",
+      "version": "8.5.1",
+      "purl": "pkg:pypi/click@8.5.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cloudpathlib@0.26.0",
+      "name": "cloudpathlib",
+      "version": "0.26.0",
+      "purl": "pkg:pypi/cloudpathlib@0.26.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cloudpickle@3.1.3",
+      "name": "cloudpickle",
+      "version": "3.1.3",
+      "purl": "pkg:pypi/cloudpickle@3.1.3",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/colorlog@6.12.0",
+      "name": "colorlog",
+      "version": "6.12.0",
+      "purl": "pkg:pypi/colorlog@6.12.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/confection@1.3.4",
+      "name": "confection",
+      "version": "1.3.4",
+      "purl": "pkg:pypi/confection@1.3.4",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cryptography@49.0.0",
+      "name": "cryptography",
+      "version": "49.0.0",
+      "purl": "pkg:pypi/cryptography@49.0.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "46"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/ctranslate2@4.9.1",
+      "name": "ctranslate2",
+      "version": "4.9.1",
+      "purl": "pkg:pypi/ctranslate2@4.9.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "45"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cymem@2.0.16",
+      "name": "cymem",
+      "version": "2.0.16",
+      "purl": "pkg:pypi/cymem@2.0.16",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "73"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/defusedxml@0.7.1",
+      "name": "defusedxml",
+      "version": "0.7.1",
+      "purl": "pkg:pypi/defusedxml@0.7.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/dill@0.4.1",
+      "name": "dill",
+      "version": "0.4.1",
+      "purl": "pkg:pypi/dill@0.4.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/doclang@0.10.1",
+      "name": "doclang",
+      "version": "0.10.1",
+      "purl": "pkg:pypi/doclang@0.10.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/docling-core@2.109.0",
+      "name": "docling-core",
+      "version": "2.109.0",
+      "purl": "pkg:pypi/docling-core@2.109.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/docling-ibm-models@4.0.5",
+      "name": "docling-ibm-models",
+      "version": "4.0.5",
+      "purl": "pkg:pypi/docling-ibm-models@4.0.5",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/docling-parse@7.28.0",
+      "name": "docling-parse",
+      "version": "7.28.0",
+      "purl": "pkg:pypi/docling-parse@7.28.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "31"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/docling-slim@2.155.0",
+      "name": "docling-slim",
+      "version": "2.155.0",
+      "purl": "pkg:pypi/docling-slim@2.155.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/docling@2.155.0",
+      "name": "docling",
+      "version": "2.155.0",
+      "purl": "pkg:pypi/docling@2.155.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/et-xmlfile@2.0.0",
+      "name": "et-xmlfile",
+      "version": "2.0.0",
+      "purl": "pkg:pypi/et-xmlfile@2.0.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/faker@40.63.0",
+      "name": "faker",
+      "version": "40.63.0",
+      "purl": "pkg:pypi/faker@40.63.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/fastapi@0.165.0",
+      "name": "fastapi",
+      "version": "0.165.0",
+      "purl": "pkg:pypi/fastapi@0.165.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/faster-whisper@1.2.1",
+      "name": "faster-whisper",
+      "version": "1.2.1",
+      "purl": "pkg:pypi/faster-whisper@1.2.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/filelock@4.3.2",
+      "name": "filelock",
+      "version": "4.3.2",
+      "purl": "pkg:pypi/filelock@4.3.2",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/filetype@1.2.0",
+      "name": "filetype",
+      "version": "1.2.0",
+      "purl": "pkg:pypi/filetype@1.2.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/flatbuffers@25.12.19",
+      "name": "flatbuffers",
+      "version": "25.12.19",
+      "purl": "pkg:pypi/flatbuffers@25.12.19",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/frozenlist@1.8.0",
+      "name": "frozenlist",
+      "version": "1.8.0",
+      "purl": "pkg:pypi/frozenlist@1.8.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "130"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/fsspec@2026.9.0",
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "purl": "pkg:pypi/fsspec@2026.9.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/google-auth@2.63.1",
+      "name": "google-auth",
+      "version": "2.63.1",
+      "purl": "pkg:pypi/google-auth@2.63.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/h11@0.16.0",
+      "name": "h11",
+      "version": "0.16.0",
+      "purl": "pkg:pypi/h11@0.16.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/hf-xet@1.8.0",
+      "name": "hf-xet",
+      "version": "1.8.0",
+      "purl": "pkg:pypi/hf-xet@1.8.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "17"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/httpcore2@2.17.0",
+      "name": "httpcore2",
+      "version": "2.17.0",
+      "purl": "pkg:pypi/httpcore2@2.17.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/httpcore@1.0.9",
+      "name": "httpcore",
+      "version": "1.0.9",
+      "purl": "pkg:pypi/httpcore@1.0.9",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/httptools@0.9.0",
+      "name": "httptools",
+      "version": "0.9.0",
+      "purl": "pkg:pypi/httptools@0.9.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "118"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/httpx2@2.17.0",
+      "name": "httpx2",
+      "version": "2.17.0",
+      "purl": "pkg:pypi/httpx2@2.17.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/httpx@0.29.0",
+      "name": "httpx",
+      "version": "0.29.0",
+      "purl": "pkg:pypi/httpx@0.29.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/huggingface-hub@2.5.0",
+      "name": "huggingface-hub",
+      "version": "2.5.0",
+      "purl": "pkg:pypi/huggingface-hub@2.5.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/idna@3.20",
+      "name": "idna",
+      "version": "3.20",
+      "purl": "pkg:pypi/idna@3.20",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jinja2@3.1.6",
+      "name": "jinja2",
+      "version": "3.1.6",
+      "purl": "pkg:pypi/jinja2@3.1.6",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jmespath@1.1.0",
+      "name": "jmespath",
+      "version": "1.1.0",
+      "purl": "pkg:pypi/jmespath@1.1.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/joblib@1.6.0",
+      "name": "joblib",
+      "version": "1.6.0",
+      "purl": "pkg:pypi/joblib@1.6.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jsonref@1.1.0",
+      "name": "jsonref",
+      "version": "1.1.0",
+      "purl": "pkg:pypi/jsonref@1.1.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jsonschema-specifications@2025.9.1",
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "purl": "pkg:pypi/jsonschema-specifications@2025.9.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jsonschema@4.26.0",
+      "name": "jsonschema",
+      "version": "4.26.0",
+      "purl": "pkg:pypi/jsonschema@4.26.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/kernels@0.19.1",
+      "name": "kernels",
+      "version": "0.19.1",
+      "purl": "pkg:pypi/kernels@0.19.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "53"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/langcodes@3.5.1",
+      "name": "langcodes",
+      "version": "3.5.1",
+      "purl": "pkg:pypi/langcodes@3.5.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/latex2mathml@3.81.1",
+      "name": "latex2mathml",
+      "version": "3.81.1",
+      "purl": "pkg:pypi/latex2mathml@3.81.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/lxml@6.2.1",
+      "name": "lxml",
+      "version": "6.2.1",
+      "purl": "pkg:pypi/lxml@6.2.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "164"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/mail-parser@4.13.0",
+      "name": "mail-parser",
+      "version": "4.13.0",
+      "purl": "pkg:pypi/mail-parser@4.13.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/markdown-it-py@4.3.0",
+      "name": "markdown-it-py",
+      "version": "4.3.0",
+      "purl": "pkg:pypi/markdown-it-py@4.3.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/marko@2.2.5",
+      "name": "marko",
+      "version": "2.2.5",
+      "purl": "pkg:pypi/marko@2.2.5",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/markupsafe@3.0.4",
+      "name": "markupsafe",
+      "version": "3.0.4",
+      "purl": "pkg:pypi/markupsafe@3.0.4",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "151"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/mdurl@0.1.2",
+      "name": "mdurl",
+      "version": "0.1.2",
+      "purl": "pkg:pypi/mdurl@0.1.2",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/mpire@2.10.2",
+      "name": "mpire",
+      "version": "2.10.2",
+      "purl": "pkg:pypi/mpire@2.10.2",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/mpmath@1.3.0",
+      "name": "mpmath",
+      "version": "1.3.0",
+      "purl": "pkg:pypi/mpmath@1.3.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/msal-extensions@1.3.1",
+      "name": "msal-extensions",
+      "version": "1.3.1",
+      "purl": "pkg:pypi/msal-extensions@1.3.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/msal@1.39.0",
+      "name": "msal",
+      "version": "1.39.0",
+      "purl": "pkg:pypi/msal@1.39.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/multidict@7.2.1",
+      "name": "multidict",
+      "version": "7.2.1",
+      "purl": "pkg:pypi/multidict@7.2.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "151"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/multiprocess@0.70.19",
+      "name": "multiprocess",
+      "version": "0.70.19",
+      "purl": "pkg:pypi/multiprocess@0.70.19",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "16"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/murmurhash@1.0.16",
+      "name": "murmurhash",
+      "version": "1.0.16",
+      "purl": "pkg:pypi/murmurhash@1.0.16",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "73"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/narwhals@2.30.0",
+      "name": "narwhals",
+      "version": "2.30.0",
+      "purl": "pkg:pypi/narwhals@2.30.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/networkx@3.7",
+      "name": "networkx",
+      "version": "3.7",
+      "purl": "pkg:pypi/networkx@3.7",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/numpy@2.5.5",
+      "name": "numpy",
+      "version": "2.5.5",
+      "purl": "pkg:pypi/numpy@2.5.5",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "66"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/olefile@0.47",
+      "name": "olefile",
+      "version": "0.47",
+      "purl": "pkg:pypi/olefile@0.47",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/omegaconf@2.4.0",
+      "name": "omegaconf",
+      "version": "2.4.0",
+      "purl": "pkg:pypi/omegaconf@2.4.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/onnxruntime@1.32.0",
+      "name": "onnxruntime",
+      "version": "1.32.0",
+      "purl": "pkg:pypi/onnxruntime@1.32.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "24"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/opencv-python-headless@5.1.0.95",
+      "name": "opencv-python-headless",
+      "version": "5.1.0.95",
+      "purl": "pkg:pypi/opencv-python-headless@5.1.0.95",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "10"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/openpyxl@3.1.5",
+      "name": "openpyxl",
+      "version": "3.1.5",
+      "purl": "pkg:pypi/openpyxl@3.1.5",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/opentelemetry-api@1.45.3",
+      "name": "opentelemetry-api",
+      "version": "1.45.3",
+      "purl": "pkg:pypi/opentelemetry-api@1.45.3",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/packaging@26.4",
+      "name": "packaging",
+      "version": "26.4",
+      "purl": "pkg:pypi/packaging@26.4",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pandas@3.1.2",
+      "name": "pandas",
+      "version": "3.1.2",
+      "purl": "pkg:pypi/pandas@3.1.2",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "58"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pillow@12.3.0",
+      "name": "pillow",
+      "version": "12.3.0",
+      "purl": "pkg:pypi/pillow@12.3.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "87"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pluggy@1.7.0",
+      "name": "pluggy",
+      "version": "1.7.0",
+      "purl": "pkg:pypi/pluggy@1.7.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/polyfactory@3.5.0",
+      "name": "polyfactory",
+      "version": "3.5.0",
+      "purl": "pkg:pypi/polyfactory@3.5.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/preshed@3.0.15",
+      "name": "preshed",
+      "version": "3.0.15",
+      "purl": "pkg:pypi/preshed@3.0.15",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "73"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/propcache@0.5.4",
+      "name": "propcache",
+      "version": "0.5.4",
+      "purl": "pkg:pypi/propcache@0.5.4",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "138"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/protobuf@7.36.2",
+      "name": "protobuf",
+      "version": "7.36.2",
+      "purl": "pkg:pypi/protobuf@7.36.2",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "8"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/psutil@7.2.2",
+      "name": "psutil",
+      "version": "7.2.2",
+      "purl": "pkg:pypi/psutil@7.2.2",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "21"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyasn1-modules@0.4.2",
+      "name": "pyasn1-modules",
+      "version": "0.4.2",
+      "purl": "pkg:pypi/pyasn1-modules@0.4.2",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyasn1@0.6.5",
+      "name": "pyasn1",
+      "version": "0.6.5",
+      "purl": "pkg:pypi/pyasn1@0.6.5",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyclipper@1.4.0",
+      "name": "pyclipper",
+      "version": "1.4.0",
+      "purl": "pkg:pypi/pyclipper@1.4.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "36"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pycparser@3.12",
+      "name": "pycparser",
+      "version": "3.12",
+      "purl": "pkg:pypi/pycparser@3.12",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pycryptodome@3.24.1",
+      "name": "pycryptodome",
+      "version": "3.24.1",
+      "purl": "pkg:pypi/pycryptodome@3.24.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "requirements-crypto.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "43"
+        },
+        {
+          "name": "skylee:optional-profile",
+          "value": "experimental-crypto"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pydantic-core@2.50.5",
+      "name": "pydantic-core",
+      "version": "2.50.5",
+      "purl": "pkg:pypi/pydantic-core@2.50.5",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "140"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pydantic-settings@2.16.3",
+      "name": "pydantic-settings",
+      "version": "2.16.3",
+      "purl": "pkg:pypi/pydantic-settings@2.16.3",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pydantic@2.14.4",
+      "name": "pydantic",
+      "version": "2.14.4",
+      "purl": "pkg:pypi/pydantic@2.14.4",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pygments@2.21.0",
+      "name": "pygments",
+      "version": "2.21.0",
+      "purl": "pkg:pypi/pygments@2.21.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyjwt@2.15.1",
+      "name": "pyjwt",
+      "version": "2.15.1",
+      "purl": "pkg:pypi/pyjwt@2.15.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pylatexenc@2.11",
+      "name": "pylatexenc",
+      "version": "2.11",
+      "purl": "pkg:pypi/pylatexenc@2.11",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pymupdf@1.28.2",
+      "name": "pymupdf",
+      "version": "1.28.2",
+      "purl": "pkg:pypi/pymupdf@1.28.2",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "11"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pypdfium2@5.15.2",
+      "name": "pypdfium2",
+      "version": "5.15.2",
+      "purl": "pkg:pypi/pypdfium2@5.15.2",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "23"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pytesseract@0.3.13",
+      "name": "pytesseract",
+      "version": "0.3.13",
+      "purl": "pkg:pypi/pytesseract@0.3.13",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-dateutil@2.9.0.post0",
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "purl": "pkg:pypi/python-dateutil@2.9.0.post0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-docx@1.2.0",
+      "name": "python-docx",
+      "version": "1.2.0",
+      "purl": "pkg:pypi/python-docx@1.2.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-dotenv@1.2.4",
+      "name": "python-dotenv",
+      "version": "1.2.4",
+      "purl": "pkg:pypi/python-dotenv@1.2.4",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-oxmsg@0.0.2",
+      "name": "python-oxmsg",
+      "version": "0.0.2",
+      "purl": "pkg:pypi/python-oxmsg@0.0.2",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-pptx@1.0.2",
+      "name": "python-pptx",
+      "version": "1.0.2",
+      "purl": "pkg:pypi/python-pptx@1.0.2",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyyaml@6.0.4",
+      "name": "pyyaml",
+      "version": "6.0.4",
+      "purl": "pkg:pypi/pyyaml@6.0.4",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "75"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/rapidocr@3.10.0",
+      "name": "rapidocr",
+      "version": "3.10.0",
+      "purl": "pkg:pypi/rapidocr@3.10.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/redis@7.4.1",
+      "name": "redis",
+      "version": "7.4.1",
+      "purl": "pkg:pypi/redis@7.4.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/referencing@0.37.0",
+      "name": "referencing",
+      "version": "0.37.0",
+      "purl": "pkg:pypi/referencing@0.37.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/regex@2026.11.30",
+      "name": "regex",
+      "version": "2026.11.30",
+      "purl": "pkg:pypi/regex@2026.11.30",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "114"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/requests@2.34.2",
+      "name": "requests",
+      "version": "2.34.2",
+      "purl": "pkg:pypi/requests@2.34.2",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/rich@15.0.0",
+      "name": "rich",
+      "version": "15.0.0",
+      "purl": "pkg:pypi/rich@15.0.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/rpds-py@2026.9.1",
+      "name": "rpds-py",
+      "version": "2026.9.1",
+      "purl": "pkg:pypi/rpds-py@2026.9.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "128"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/rtree@1.4.1",
+      "name": "rtree",
+      "version": "1.4.1",
+      "purl": "pkg:pypi/rtree@1.4.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/s3transfer@0.19.3",
+      "name": "s3transfer",
+      "version": "0.19.3",
+      "purl": "pkg:pypi/s3transfer@0.19.3",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/safetensors@0.8.0",
+      "name": "safetensors",
+      "version": "0.8.0",
+      "purl": "pkg:pypi/safetensors@0.8.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "17"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/scikit-learn@1.9.1",
+      "name": "scikit-learn",
+      "version": "1.9.1",
+      "purl": "pkg:pypi/scikit-learn@1.9.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "43"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/scipy@1.18.1",
+      "name": "scipy",
+      "version": "1.18.1",
+      "purl": "pkg:pypi/scipy@1.18.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "61"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/semchunk@3.2.5",
+      "name": "semchunk",
+      "version": "3.2.5",
+      "purl": "pkg:pypi/semchunk@3.2.5",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/sentence-transformers@5.7.0",
+      "name": "sentence-transformers",
+      "version": "5.7.0",
+      "purl": "pkg:pypi/sentence-transformers@5.7.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/setuptools@84.2.1",
+      "name": "setuptools",
+      "version": "84.2.1",
+      "purl": "pkg:pypi/setuptools@84.2.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/shapely@2.2.0",
+      "name": "shapely",
+      "version": "2.2.0",
+      "purl": "pkg:pypi/shapely@2.2.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/shellingham@1.5.4",
+      "name": "shellingham",
+      "version": "1.5.4",
+      "purl": "pkg:pypi/shellingham@1.5.4",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/six@1.17.0",
+      "name": "six",
+      "version": "1.17.0",
+      "purl": "pkg:pypi/six@1.17.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/smart-open@10.0.1",
+      "name": "smart-open",
+      "version": "10.0.1",
+      "purl": "pkg:pypi/smart-open@10.0.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/soupsieve@4.1.4",
+      "name": "soupsieve",
+      "version": "4.1.4",
+      "purl": "pkg:pypi/soupsieve@4.1.4",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/spacy-legacy@3.0.12",
+      "name": "spacy-legacy",
+      "version": "3.0.12",
+      "purl": "pkg:pypi/spacy-legacy@3.0.12",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/spacy-loggers@1.0.5",
+      "name": "spacy-loggers",
+      "version": "1.0.5",
+      "purl": "pkg:pypi/spacy-loggers@1.0.5",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/spacy@3.8.18",
+      "name": "spacy",
+      "version": "3.8.18",
+      "purl": "pkg:pypi/spacy@3.8.18",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "48"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/srsly@2.5.6",
+      "name": "srsly",
+      "version": "2.5.6",
+      "purl": "pkg:pypi/srsly@2.5.6",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "73"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/starlette@1.10.0",
+      "name": "starlette",
+      "version": "1.10.0",
+      "purl": "pkg:pypi/starlette@1.10.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/sympy@1.14.0",
+      "name": "sympy",
+      "version": "1.14.0",
+      "purl": "pkg:pypi/sympy@1.14.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tabulate@0.10.0",
+      "name": "tabulate",
+      "version": "0.10.0",
+      "purl": "pkg:pypi/tabulate@0.10.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tenseal@0.3.18",
+      "name": "tenseal",
+      "version": "0.3.18",
+      "purl": "pkg:pypi/tenseal@0.3.18",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "requirements-crypto.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "21"
+        },
+        {
+          "name": "skylee:optional-profile",
+          "value": "experimental-crypto"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/thinc@8.3.14",
+      "name": "thinc",
+      "version": "8.3.14",
+      "purl": "pkg:pypi/thinc@8.3.14",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "48"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/threadpoolctl@3.8.0",
+      "name": "threadpoolctl",
+      "version": "3.8.0",
+      "purl": "pkg:pypi/threadpoolctl@3.8.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tokenizers@0.23.3",
+      "name": "tokenizers",
+      "version": "0.23.3",
+      "purl": "pkg:pypi/tokenizers@0.23.3",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "24"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tomlkit@0.15.3",
+      "name": "tomlkit",
+      "version": "0.15.3",
+      "purl": "pkg:pypi/tomlkit@0.15.3",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/torch@2.15.0%2Bcpu",
+      "name": "torch",
+      "version": "2.15.0+cpu",
+      "purl": "pkg:pypi/torch@2.15.0%2Bcpu",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "29"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/torchvision@0.29.2%2Bcpu",
+      "name": "torchvision",
+      "version": "0.29.2+cpu",
+      "purl": "pkg:pypi/torchvision@0.29.2%2Bcpu",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tqdm@4.70.1",
+      "name": "tqdm",
+      "version": "4.70.1",
+      "purl": "pkg:pypi/tqdm@4.70.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/transformers@5.25.0",
+      "name": "transformers",
+      "version": "5.25.0",
+      "purl": "pkg:pypi/transformers@5.25.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tree-sitter-c@0.24.2",
+      "name": "tree-sitter-c",
+      "version": "0.24.2",
+      "purl": "pkg:pypi/tree-sitter-c@0.24.2",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tree-sitter-javascript@0.25.0",
+      "name": "tree-sitter-javascript",
+      "version": "0.25.0",
+      "purl": "pkg:pypi/tree-sitter-javascript@0.25.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tree-sitter-python@0.25.0",
+      "name": "tree-sitter-python",
+      "version": "0.25.0",
+      "purl": "pkg:pypi/tree-sitter-python@0.25.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tree-sitter-typescript@0.23.2",
+      "name": "tree-sitter-typescript",
+      "version": "0.23.2",
+      "purl": "pkg:pypi/tree-sitter-typescript@0.23.2",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "8"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tree-sitter@0.26.1",
+      "name": "tree-sitter",
+      "version": "0.26.1",
+      "purl": "pkg:pypi/tree-sitter@0.26.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "41"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/truststore@0.10.5",
+      "name": "truststore",
+      "version": "0.10.5",
+      "purl": "pkg:pypi/truststore@0.10.5",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/typer@0.27.3",
+      "name": "typer",
+      "version": "0.27.3",
+      "purl": "pkg:pypi/typer@0.27.3",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/typing-extensions@4.16.0",
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/typing-extensions@4.16.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/typing-inspection@0.4.5",
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "purl": "pkg:pypi/typing-inspection@0.4.5",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/urllib3@2.8.0",
+      "name": "urllib3",
+      "version": "2.8.0",
+      "purl": "pkg:pypi/urllib3@2.8.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/uvicorn@0.55.0",
+      "name": "uvicorn",
+      "version": "0.55.0",
+      "purl": "pkg:pypi/uvicorn@0.55.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/uvloop@0.23.0",
+      "name": "uvloop",
+      "version": "0.23.0",
+      "purl": "pkg:pypi/uvloop@0.23.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "61"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/wasabi@1.1.3",
+      "name": "wasabi",
+      "version": "1.1.3",
+      "purl": "pkg:pypi/wasabi@1.1.3",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/watchfiles@1.3.0",
+      "name": "watchfiles",
+      "version": "1.3.0",
+      "purl": "pkg:pypi/watchfiles@1.3.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "33"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/weasel@1.0.1",
+      "name": "weasel",
+      "version": "1.0.1",
+      "purl": "pkg:pypi/weasel@1.0.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/websockets@17.4",
+      "name": "websockets",
+      "version": "17.4",
+      "purl": "pkg:pypi/websockets@17.4",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "154"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/wrapt@2.5.2",
+      "name": "wrapt",
+      "version": "2.5.2",
+      "purl": "pkg:pypi/wrapt@2.5.2",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "101"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/xlsxwriter@3.3.5",
+      "name": "xlsxwriter",
+      "version": "3.3.5",
+      "purl": "pkg:pypi/xlsxwriter@3.3.5",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/yarl@1.25.1",
+      "name": "yarl",
+      "version": "1.25.1",
+      "purl": "pkg:pypi/yarl@1.25.1",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "138"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/z3-solver@5.4.1.0",
+      "name": "z3-solver",
+      "version": "5.4.1.0",
+      "purl": "pkg:pypi/z3-solver@5.4.1.0",
+      "properties": [
+        {
+          "name": "skylee:lock",
+          "value": "backend/requirements.lock"
+        },
+        {
+          "name": "skylee:distribution-sha256-count",
+          "value": "9"
+        }
+      ]
+    }
+  ]
+}

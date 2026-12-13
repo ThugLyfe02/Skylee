@@ -1,0 +1,23 @@
+{
+  "project": "Skylee",
+  "source_release": "0.7.7",
+  "release": "AXIOM Constitutional Intelligence",
+  "source_base": "Skylee_V7_6_AXIOM_Institution.zip",
+  "source_base_sha256": "9202cfd2bfbb5d8b0337129b12c7e8a67be5fa5b1b6d85934756d22c39f7f2f4",
+  "capabilities": {
+    "catalog_operations": 248,
+    "new_typed_operations": 8,
+    "replay_families": 85,
+    "schema_changes": 0
+  },
+  "validation": {
+    "selected_passed": 393,
+    "new_tests": 35,
+    "deselected": 1,
+    "full_collection_errors": 23,
+    "live_deployment": false,
+    "original_paths_preserved": 415,
+    "historical_catalog_contracts_compatible": 240,
+    "studio_enum_additive": true
+  }
+}

@@ -1,0 +1,40 @@
+
+PostgreSQL stand-alone backend 16.10
+backend> backend> backend> backend> backend> backend> 	 1: name	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 2: parameter_types	(typeid = 2211, len = -1, typmod = -1, byval = f)
+	----
+	 1: name = "v4_0"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 2: parameter_types = "{uuid,uuid,uuid}"	(typeid = 2211, len = -1, typmod = -1, byval = f)
+	----
+	 1: name = "v4_1"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 2: parameter_types = "{uuid,uuid,uuid,bytea,text,uuid,jsonb,uuid[]}"	(typeid = 2211, len = -1, typmod = -1, byval = f)
+	----
+	 1: name = "v4_10"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 2: parameter_types = "{uuid,uuid,uuid}"	(typeid = 2211, len = -1, typmod = -1, byval = f)
+	----
+	 1: name = "v4_2"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 2: parameter_types = "{uuid,uuid,uuid,"timestamp with time zone"}"	(typeid = 2211, len = -1, typmod = -1, byval = f)
+	----
+	 1: name = "v4_3"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 2: parameter_types = "{uuid,uuid,uuid}"	(typeid = 2211, len = -1, typmod = -1, byval = f)
+	----
+	 1: name = "v4_4"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 2: parameter_types = "{uuid,uuid,uuid,text,bigint,bigint,bytea,bigint}"	(typeid = 2211, len = -1, typmod = -1, byval = f)
+	----
+	 1: name = "v4_5"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 2: parameter_types = "{uuid,uuid,uuid}"	(typeid = 2211, len = -1, typmod = -1, byval = f)
+	----
+	 1: name = "v4_6"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 2: parameter_types = "{uuid,uuid,uuid[]}"	(typeid = 2211, len = -1, typmod = -1, byval = f)
+	----
+	 1: name = "v4_7"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 2: parameter_types = "{uuid,uuid,text,uuid,text,uuid}"	(typeid = 2211, len = -1, typmod = -1, byval = f)
+	----
+	 1: name = "v4_8"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 2: parameter_types = "{uuid,uuid,uuid,uuid,text,bigint,bigint,bigint,integer,text,text}"	(typeid = 2211, len = -1, typmod = -1, byval = f)
+	----
+	 1: name = "v4_9"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 2: parameter_types = "{uuid,uuid,uuid}"	(typeid = 2211, len = -1, typmod = -1, byval = f)
+	----
+backend> 2026-12-01 20:39:50.372 EST [6] LOG:  checkpoint starting: shutdown immediate
+2026-12-01 20:39:50.394 EST [6] LOG:  checkpoint complete: wrote 23 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.008 s, sync=0.003 s, total=0.025 s; sync files=14, longest=0.001 s, average=0.001 s; distance=105 kB, estimate=105 kB; lsn=0/2E94E10, redo lsn=0/2E94E10

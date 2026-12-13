@@ -1,0 +1,12 @@
+# Supply an independently reviewed, digest-pinned image containing Python at
+# /usr/local/bin/python, tshark and a JDK-compatible Ghidra distribution. This
+# build performs no downloads and does not manufacture a trusted image digest.
+ARG ANALYSIS_BASE
+FROM ${ANALYSIS_BASE}
+USER root
+RUN test -x /usr/local/bin/python && test -x /usr/bin/tshark && test -x /opt/ghidra/support/analyzeHeadless
+COPY infra/analysis/BoundedFunctions.java /opt/skylee-analysis/BoundedFunctions.java
+RUN mkdir -p /input /out && chmod 0555 /input && chmod 1777 /out && chmod -R a+rX /opt/skylee-analysis
+USER 65532:65532
+WORKDIR /out
+ENTRYPOINT ["/usr/local/bin/python", "-I", "-B"]
