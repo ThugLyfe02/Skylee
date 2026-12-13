@@ -43,7 +43,7 @@ class Worker:
         self.models=None if native_only else LocalModels(s)
         self.router=Router(s,redis)
     async def assert_lease(self,c,j):
-        ok=await c.fetchval("SELECT id FROM jobs WHERE id=$1 AND lease_token=$2 AND status='running' AND lease_until>now() FOR UPDATE",j['id'],j['lease_token'])
+        ok=await c.fetchval("SELECT id FROM jobs WHERE id=$1 AND lease_token=$2 AND status='running' AND lease_until>clock_timestamp() FOR UPDATE",j['id'],j['lease_token'])
         if not ok: raise RuntimeError('lease lost')
     async def seal(self,value,aad): return await asyncio.to_thread(self.vault.seal,value,aad)
     async def renew(self,j):
@@ -161,11 +161,11 @@ class Worker:
                 await execute(self,j)
             else: await self.purge(j)
             async with scoped(self.pool,j['tenant_id']) as c:
-                await c.execute("UPDATE jobs SET status='done',lease_until=NULL,diagnostic=diagnostic || $3::jsonb WHERE id=$1 AND lease_token=$2 AND status='running'",j['id'],j['lease_token'],trace.diagnosis('complete',{},[]))
+                await c.execute("UPDATE jobs SET status='done',lease_until=NULL,diagnostic=diagnostic || $3::jsonb WHERE id=$1 AND lease_token=$2 AND status='running' AND tenant_id=$4 AND owner_id=$5 AND lease_until>clock_timestamp()",j['id'],j['lease_token'],trace.diagnosis('complete',{},[]),j['tenant_id'],j['owner_id'])
         except Exception as e:
             log.warning('job_failed id=%s kind=%s error=%s',j['id'],j['kind'],type(e).__name__)
             async with scoped(self.pool,j['tenant_id']) as c:
-                r=await c.fetchrow("UPDATE jobs SET status=CASE WHEN attempts>=max_attempts THEN 'dead' ELSE 'queued' END,available_at=now()+make_interval(secs=>LEAST(300,5*power(2,attempts)::int)),lease_until=NULL,error_code=$3,diagnostic=diagnostic || $4::jsonb WHERE id=$1 AND lease_token=$2 AND status='running' RETURNING status",j['id'],j['lease_token'],type(e).__name__,trace.diagnosis('failed',{},[]))
+                r=await c.fetchrow("UPDATE jobs SET status=CASE WHEN attempts>=max_attempts THEN 'dead' ELSE 'queued' END,available_at=now()+make_interval(secs=>LEAST(300,5*power(2,attempts)::int)),lease_until=NULL,error_code=$3,diagnostic=diagnostic || $4::jsonb WHERE id=$1 AND lease_token=$2 AND status='running' AND tenant_id=$5 AND owner_id=$6 AND lease_until>clock_timestamp() RETURNING status",j['id'],j['lease_token'],type(e).__name__,trace.diagnosis('failed',{},[]),j['tenant_id'],j['owner_id'])
                 if r and r['status']=='dead' and j['kind']=='ingest':
                     await c.execute("UPDATE user_files SET state='failed' WHERE tenant_id=$1 AND id=$2 AND state<>'deleted'",j['tenant_id'],j['resource_id'])
                     await audit(c,j['tenant_id'],j['owner_id'],'job.dead',j['resource_id'],{'kind':j['kind'],'error':type(e).__name__})

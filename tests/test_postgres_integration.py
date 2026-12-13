@@ -184,5 +184,48 @@ class PostgreSQLIntegration(unittest.IsolatedAsyncioTestCase):
             self.assertTrue(all(row["state"] == "revoked" and row["envelope"] is None for row in rows))
 
 
+    async def test_v8_failure_fences_and_owner_snapshot_actual_database(self):
+        from skylee.db import scoped
+        from skylee.sovereign.runtime_assurance import record_failure, snapshot
+        task, job, generation, other_task = (uuid4() for _ in range(4))
+        async with self.admin.acquire() as db:
+            for identifier, owner in ((task,self.owner),(other_task,self.other_owner)):
+                await db.execute("""INSERT INTO sovereign_tasks
+                    (tenant_id,id,owner_id,operation,payload_cipher,request_hash,idempotency_key,consent_snapshot,state,generation)
+                    VALUES($1,$2,$3,'formal.solve',$4,$5,$6,'{}','running',$7)""",
+                    self.tenant,identifier,owner,b"synthetic cipher","0"*64,uuid4(),generation)
+            await db.execute("""INSERT INTO jobs(id,tenant_id,owner_id,kind,resource_id,status,attempts,lease_token,lease_until)
+                                VALUES($1,$2,$3,'sovereign',$4,'running',1,$5,now()+interval '5 minutes')""",
+                             job,self.tenant,self.owner,task,generation)
+        principal=SimpleNamespace(tenant=self.tenant,user=self.owner)
+        other=SimpleNamespace(tenant=self.tenant,user=self.other_owner)
+        data=dict(id=job,resource_id=task,lease_token=generation)
+        ctx=self.context(pool=self.worker,task_id=task,job_id=job,generation=generation)
+        staged=await ctx.store.create("integration_v8_stage",{"synthetic":True})
+        async with scoped(self.app,self.tenant) as db:
+            self.assertEqual((await snapshot(db,principal))["lifecycle"],{"active_lease":1})
+            self.assertEqual((await snapshot(db,other))["lifecycle"],{"missing_job":1})
+        async with scoped(self.worker,self.tenant) as db:
+            self.assertEqual(await record_failure(db,other,data,"formal.solve",RuntimeError(),False),"lease_lost")
+        async with self.admin.acquire() as db:
+            await db.execute("UPDATE jobs SET lease_until=now()-interval '1 second' WHERE id=$1",job)
+        async with scoped(self.worker,self.tenant) as db:
+            self.assertEqual(await record_failure(db,principal,data,"formal.solve",RuntimeError(),False),"lease_lost")
+        async with self.admin.acquire() as db:
+            self.assertEqual(await db.fetchval("SELECT state FROM sovereign_tasks WHERE tenant_id=$1 AND id=$2",self.tenant,task),"running")
+            self.assertEqual(await db.fetchval("SELECT state FROM sovereign_records WHERE tenant_id=$1 AND id=$2",self.tenant,staged),"staged")
+            await db.execute("UPDATE jobs SET lease_until=now()+interval '5 minutes' WHERE id=$1",job)
+        async with scoped(self.worker,self.tenant) as db:
+            self.assertEqual(await record_failure(db,principal,data,"formal.solve",ValueError(),True),"failed")
+        async with self.admin.acquire() as db:
+            row=await db.fetchrow("SELECT state,finished_at FROM sovereign_tasks WHERE tenant_id=$1 AND id=$2",self.tenant,task)
+            self.assertEqual(row["state"],"failed")
+            self.assertIsNotNone(row["finished_at"])
+            row=await db.fetchrow("SELECT state,envelope FROM sovereign_records WHERE tenant_id=$1 AND id=$2",self.tenant,staged)
+            self.assertEqual(row["state"],"revoked")
+            self.assertIsNone(row["envelope"])
+        async with scoped(self.worker,self.tenant) as db:
+            self.assertEqual(await record_failure(db,principal,data,"formal.solve",ValueError(),True),"superseded")
+
 if __name__ == "__main__":
     unittest.main()

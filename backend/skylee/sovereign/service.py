@@ -122,7 +122,7 @@ async def execute(worker,job):
                 error.diagnostics if isinstance(error,AnalysisFailure) else None)
         if outcome == 'lease_lost':
             raise LeaseLost('Workflow lease lost during failure handling') from error
-        if outcome == 'retry':
+        if outcome in ('retry','exhausted'):
             raise
 
 async def task_result(s,p,rid):

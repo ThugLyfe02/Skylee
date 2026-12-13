@@ -105,4 +105,4 @@ async def record_failure(db, principal, job, operation, error, permanent, diagno
     await audit(db, tenant, owner, "sovereign.task.failed", rid,
                 {"operation": operation, "code": type(error).__name__,
                  "retryable": retry, "attempt": lease["attempts"]})
-    return "retry" if retry else "failed"
+    return "retry" if retry else ("failed" if permanent else "exhausted")

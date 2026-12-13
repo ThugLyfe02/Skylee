@@ -56,7 +56,7 @@ async def test_snapshot_is_owner_scoped_and_metadata_only():
     (None, None, False, "lease_lost"),
     ({"attempts": 1, "max_attempts": 3}, None, False, "superseded"),
     ({"attempts": 1, "max_attempts": 3}, True, False, "retry"),
-    ({"attempts": 3, "max_attempts": 3}, True, False, "failed"),
+    ({"attempts": 3, "max_attempts": 3}, True, False, "exhausted"),
     ({"attempts": 1, "max_attempts": 3}, True, True, "failed"),
 ])
 async def test_failure_fence(monkeypatch, lease, changed, permanent, expected):
