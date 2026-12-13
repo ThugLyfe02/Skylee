@@ -25,9 +25,10 @@ deployment, new dependency, provider authorization or external egress.
 
 ## Remaining
 
-PARALLAX independently custodied experiments, EUREKA measured research allocation,
-LOGOS reasoning cost/quality optimization, full NEXUS replay/checkpointing,
-full PHOENIX crash matrix and live SENTINEL suspension still require qualification.
+PARALLAX, EUREKA and LOGOS now have an offline signed research portfolio
+screen (see V8_RESEARCH_PORTFOLIO.md); live independently custodied measurements
+remain outstanding. Full NEXUS replay/checkpointing, full PHOENIX crash matrix
+and live SENTINEL suspension still require qualification.
 Existing AXIOM research and policy implementations remain unchanged. Future
 work must use the same source and consent fences and never auto-promote.
 

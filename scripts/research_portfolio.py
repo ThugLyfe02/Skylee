@@ -81,6 +81,9 @@ def verify_metering(receipt, pinned_key, audit, meter_identity):
         return sorted(values)[(95*len(values)+99)//100-1]
     return {"environment_sha256":statement["environment_sha256"],
             "groups":len(seen),
+            "baseline_profile_sha256":digest(sorted(
+                ({"group":row["group"],"baseline":row["baseline"]} for row in rows),
+                key=lambda row:row["group"])),
             **{arm:{"total_compute_units":sum(metrics["compute_units"]),
                     "p95_latency_ms":p95(metrics["latency_ms"]),
                     "total_tokens":sum(metrics["tokens"])}
@@ -141,8 +144,11 @@ def portfolio(entries, *, budget, policy, reviewer_key, meter_key,
                        meter_key=meter_key,reviewer=reviewer,author=author,
                        meter_identity=meter_identity,policy=policy)
         key=(report["baseline"],report["corpus"],report["observed"]["environment_sha256"],
-             tuple(sorted(p["group"] for p in entry["audit"]["experiment"]["heldout"]["pairs"])),
-             digest(report["observed"]["baseline"]))
+             entry["audit"]["baseline_predictions_sha256"],
+             digest(sorted(({"group":p["group"],"category":p["category"],
+                            "baseline":p["baseline"]} for p in entry["audit"]["experiment"]["heldout"]["pairs"]),
+                           key=lambda p:p["group"])),
+             report["observed"]["baseline_profile_sha256"])
         if common is not None and common!=key:
             raise ValueError("Portfolio contains incomparable experiment conditions")
         common=key

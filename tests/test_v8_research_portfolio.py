@@ -94,3 +94,19 @@ def test_quality_win_cannot_override_resource_regression(metric,reason):
     result=r.qualify(audit,receipt,**params)
     assert not result["eligible_for_review"] and reason in result["failures"]
     assert result["production_authority"] is False
+
+
+def test_equal_aggregate_cost_cannot_hide_different_baseline_profiles():
+    audit,receipt,params,meter=fixture()
+    alternate=copy.deepcopy(receipt)
+    rows=alternate["statement"]["rows"]
+    rows[0]["baseline"]["compute_units"]-=1
+    rows[1]["baseline"]["compute_units"]+=1
+    resign(alternate,meter)
+    first=r.qualify(audit,receipt,**params)["observed"]
+    second=r.qualify(audit,alternate,**params)["observed"]
+    assert first["baseline"]==second["baseline"]
+    assert first["baseline_profile_sha256"]!=second["baseline_profile_sha256"]
+    with pytest.raises(ValueError,match="incomparable"):
+        r.portfolio([dict(audit=audit,metering=receipt,review_cost=1),
+                     dict(audit=audit,metering=alternate,review_cost=1)],budget=2,**params)

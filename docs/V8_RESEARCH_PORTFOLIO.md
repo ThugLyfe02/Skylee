@@ -14,7 +14,8 @@ The policy screens total compute, p95 latency and total tokens using integer
 basis-point limits; zero baseline resource use permits zero candidate use only.
 Quality improvements cannot override resource regressions outside policy.
 Candidates are only comparable under the same baseline, corpus, group IDs,
-environment and aggregate baseline measurements. A deterministic marginal
+environment, baseline prediction commitment, per-group correctness/category
+profile and exact per-group baseline resource commitment (not just aggregates). A deterministic marginal
 quality gain / declared review-cost ordering generates a bounded review queue.
 It is greedy, not an optimization proof; no additive cross-candidate impact
 claim or automatic release is made.
