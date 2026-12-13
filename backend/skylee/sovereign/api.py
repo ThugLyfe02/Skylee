@@ -83,6 +83,12 @@ def mount_sovereign(app):
             return await submit(req.app.state,p,body['operation'],body['payload'],body['idempotency_key'])
         except (ValueError,PermissionError) as error:raise translate(error) from None
 
+    @app.get('/v1/sovereign/runtime/assurance')
+    async def runtime_assurance(req:Request,p=Depends(identity)):
+        from .runtime_assurance import snapshot
+        async with scoped(req.app.state.pool,p.tenant) as db:
+            return await snapshot(db,p)
+
     @app.get('/v1/sovereign/tasks')
     async def tasks(req:Request,p=Depends(identity)):
         async with scoped(req.app.state.pool,p.tenant) as db:

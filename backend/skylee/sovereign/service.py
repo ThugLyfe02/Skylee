@@ -8,6 +8,7 @@ from pydantic import ValidationError
 from ..crypto import canonical,context,digest
 from ..db import scoped,audit
 from .common import from_state, LeaseLost
+from .runtime_assurance import record_failure
 
 def registry():
     from . import learning,training,knowledge,documents,research,execution,formal,orchestration,security,controller
@@ -78,8 +79,9 @@ async def execute(worker,job):
         await worker.assert_lease(db,job)
         row=await db.fetchrow('SELECT * FROM sovereign_tasks WHERE tenant_id=$1 AND owner_id=$2 AND id=$3 FOR UPDATE',p.tenant,p.user,rid)
         if not row or row['state'] in ('complete','cancelled','failed'): return
-        await db.execute("UPDATE sovereign_records SET state='revoked',envelope=NULL,revoked_at=now() WHERE tenant_id=$1 AND task_id=$2 AND state='staged'",p.tenant,rid)
-        await db.execute("UPDATE sovereign_tasks SET state='running',generation=$3,error_code=NULL WHERE tenant_id=$1 AND id=$2",p.tenant,rid,job['lease_token'])
+        await db.execute("UPDATE sovereign_records SET state='revoked',envelope=NULL,revoked_at=now() WHERE tenant_id=$1 AND owner_id=$2 AND task_id=$3 AND state='staged'",p.tenant,p.user,rid)
+        await db.execute("UPDATE sovereign_tasks SET state='running',generation=$4,error_code=NULL,finished_at=NULL WHERE tenant_id=$1 AND owner_id=$2 AND id=$3",p.tenant,p.user,rid,job['lease_token'])
+        await audit(db,p.tenant,p.user,'sovereign.task.started',rid,{'operation':row['operation'],'attempt':job['attempts']})
         await db.execute("UPDATE jobs SET diagnostic=diagnostic - 'analysis' WHERE id=$1 AND lease_token=$2 AND status='running'",job['id'],job['lease_token'])
     ctx=from_state(s,p,task_id=rid,generation=job['lease_token'],job_id=job['id'],consent_snapshot=dict(row['consent_snapshot']))
     try:
@@ -116,12 +118,12 @@ async def execute(worker,job):
         from .controller import AnalysisFailure
         permanent=isinstance(error,(ValueError,PermissionError,LeaseLost,ValidationError)) or (isinstance(error,AnalysisFailure) and error.permanent)
         async with scoped(s.pool,p.tenant) as db:
-            await db.execute("UPDATE sovereign_records SET state='revoked',envelope=NULL,revoked_at=now() WHERE tenant_id=$1 AND task_id=$2 AND generation=$3 AND state='staged'",p.tenant,rid,job['lease_token'])
-            await db.execute("UPDATE sovereign_tasks SET state=$4,error_code=$5 WHERE tenant_id=$1 AND id=$2 AND generation=$3 AND state='running'",p.tenant,rid,job['lease_token'],'failed' if permanent or job['attempts']>=job['max_attempts'] else 'queued',type(error).__name__)
-            if isinstance(error,AnalysisFailure):
-                await db.execute("UPDATE jobs SET diagnostic=diagnostic || $4::jsonb WHERE tenant_id=$1 AND id=$2 AND lease_token=$3 AND status='running'",p.tenant,job['id'],job['lease_token'],{'analysis':error.diagnostics})
-            await audit(db,p.tenant,p.user,'sovereign.task.failed',rid,{'operation':row['operation'],'code':type(error).__name__,'retryable':not permanent})
-        if not permanent: raise
+            outcome=await record_failure(db,p,job,row['operation'],error,permanent,
+                error.diagnostics if isinstance(error,AnalysisFailure) else None)
+        if outcome == 'lease_lost':
+            raise LeaseLost('Workflow lease lost during failure handling') from error
+        if outcome == 'retry':
+            raise
 
 async def task_result(s,p,rid):
     async with scoped(s.pool,p.tenant) as db:
