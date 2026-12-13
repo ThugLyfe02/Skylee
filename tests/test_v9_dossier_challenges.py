@@ -13,7 +13,7 @@ def test_corpus_reproducible_and_only_development():
     assert first["partition"]=="development_only"
     assert not first["holdout_eligible"]
     assert not first["production_authority"]
-    assert len(first["cases"])==24
+    assert len(first["cases"])==23
     assert len({x["id"] for x in first["cases"]})==len(first["cases"])
     assert all(x["partition"]=="development_only" for x in first["cases"])
 

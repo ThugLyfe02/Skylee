@@ -253,8 +253,11 @@ def _claim_report(claim, branches, dependencies):
                              if not dependencies[key]["evidence_ready"])
     if blocked_parents:
         blockers.append("dependency_unready")
-    sources = {q["source_id"] for row in exact for q in row["evidence"]}
-    payloads = {q["payload_sha256"] for row in exact for q in row["evidence"]}
+    # Auxiliary evidence may supply context but is not another matching quote.
+    matching = [q for row in exact for q in row["evidence"]
+                if q["text_sha256"] == row["value_sha256"]]
+    sources = {q["source_id"] for q in matching}
+    payloads = {q["payload_sha256"] for q in matching}
     return {
         "key": claim.key,
         "required": claim.required,
@@ -283,9 +286,19 @@ def compile_report(request: DossierRequest, source_bindings):
                           for (claim_key, _), rows in sorted(branches.items())
                           if claim_key == key]
         reports[key] = _claim_report(claim, branch_reports, reports)
-    unresolved = [Target(key, row["priority"], row["required"])
+    # A required claim inherits every transitive prerequisite. An action that
+    # merely covers the downstream claim cannot hide an unresolved ancestor.
+    required_closure = {c.key for c in claims.values() if c.required}
+    pending = list(required_closure)
+    while pending:
+        for parent in claims[pending.pop()].dependencies:
+            if parent not in required_closure:
+                required_closure.add(parent)
+                pending.append(parent)
+    unresolved = [Target(key, row["priority"], key in required_closure)
                   for key, row in reports.items() if not row["evidence_ready"]]
-    required_blockers = [target.key for target in unresolved if target.required]
+    required_blockers = [target.key for target in unresolved if reports[target.key]["required"]]
+    required_dependency_blockers = [target.key for target in unresolved if target.required]
     plan = choose(request.plan, set(claims), unresolved) if request.plan else None
     # The expectation itself is excluded from the input commitment so replay
     # does not change the commitment it attempts to reproduce.
@@ -298,7 +311,8 @@ def compile_report(request: DossierRequest, source_bindings):
         "timestamps_independently_authenticated": False,
         "claims": [reports[key] for key in order],
         "required_blockers": required_blockers,
-        "required_evidence_ready": not required_blockers,
+        "required_dependency_blockers": required_dependency_blockers,
+        "required_evidence_ready": not required_dependency_blockers,
         "verification_plan": plan,
         "exact_quote_count": len(bindings),
         "factual_truth_verified": False,

@@ -48,7 +48,8 @@ agreement with truth. Inferences are never counted as exact quotation
 readiness. Different active literal values, declared disputes, explicit
 unknowns, stale sources and unready dependencies block evidence readiness.
 Freshness is based on declared recorded times, not a verified temporal oracle.
-Source counts are distinct record IDs and payload hashes, never independence.
+Source counts are distinct record IDs and payload hashes for exact matching
+quotations only, never independence. Contextual quotations do not inflate them.
 
 All branches and all revisions submitted are validated, including historical
 and future revisions. Revoked source evidence cannot be loaded merely because
@@ -64,7 +65,8 @@ private report hashes or source identifiers as anonymous public evidence.
 The DAG is validated with deterministic topological traversal. The optimizer
 enumerates at most 2**14 subsets, respecting mandatory action ancestry and
 declared integer budget. It first seeks coverage of all required unresolved
-claims, then maximizes the union of covered declared risk priorities,
+claims and their transitive unresolved prerequisites, then maximizes the
+union of covered declared risk priorities,
 minimizes cost and count, and breaks ties lexicographically. Duplicate coverage
 does not inflate benefit. If full coverage is impossible, the optimal partial
 plan is explicitly infeasible. A plan is not evidence that a check ran.

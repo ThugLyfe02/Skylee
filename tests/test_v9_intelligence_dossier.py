@@ -248,3 +248,25 @@ async def test_authorization_order_and_fail_closed(monkeypatch,fault):
         with pytest.raises((PermissionError,RecordUnavailable)):
             await d.authorize_and_compile(ctx,model)
         assert events==expected[:expected.index(fault)+1]
+
+
+def test_required_plan_inherits_transitive_unready_dependencies():
+    claims=[dict(key="c",required=True,dependencies=["b"]),
+            dict(key="b",dependencies=["a"]),dict(key="a")]
+    rows=[revision(key="a",status="inference",value="unverified"),
+          revision(key="b"),revision(key="c")]
+    actions=[dict(key="review",kind="dependency_review",covers=["c"],cost=1)]
+    result=compile_(request(claims=claims,revisions=rows,plan=dict(budget=10,actions=actions)))
+    assert result["required_dependency_blockers"]==["a","b","c"]
+    assert result["verification_plan"]["required_uncovered"]==["a","b"]
+    assert not result["verification_plan"]["feasible"]
+
+
+def test_contextual_quote_not_counted_as_matching_source():
+    first=quote()
+    extra=quote("auxiliary context",digest="b"*64)
+    result=compile_(request(evidence=[first,extra],revisions=[revision(evidence=[0,1])]))
+    row=result["claims"][0]
+    assert len(row["branches"][0]["evidence"])==2
+    assert row["distinct_source_ids"]==1
+    assert row["distinct_payload_digests"]==1
