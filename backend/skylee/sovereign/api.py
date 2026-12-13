@@ -89,6 +89,9 @@ def mount_sovereign(app):
         async with scoped(req.app.state.pool,p.tenant) as db:
             return await snapshot(db,p)
 
+    from .intelligence_dossier import mount_dossier
+    mount_dossier(app, identity, translate)
+
     @app.get('/v1/sovereign/tasks')
     async def tasks(req:Request,p=Depends(identity)):
         async with scoped(req.app.state.pool,p.tenant) as db:

@@ -227,5 +227,40 @@ class PostgreSQLIntegration(unittest.IsolatedAsyncioTestCase):
         async with scoped(self.worker,self.tenant) as db:
             self.assertEqual(await record_failure(db,principal,data,"formal.solve",ValueError(),True),"superseded")
 
+    async def test_v9_dossier_live_sources_owner_consent_and_replay(self):
+        from skylee.sovereign.intelligence_dossier import DossierRequest, authorize_and_compile
+        from skylee.sovereign.frontier_common import sha
+        from skylee.sovereign.common import ConsentRequired
+        from skylee.sovereign.store import RecordUnavailable
+        async with self.admin.acquire() as db:
+            await db.execute("INSERT INTO sovereign_consents(tenant_id,owner_id,scope,enabled) VALUES($1,$2,'memory',true),($1,$3,'memory',true)",self.tenant,self.owner,self.other_owner)
+        ctx=self.context()
+        payload={"text":"synthetic independently authorized source"}
+        rid=await ctx.store.create("integration_dossier_source",payload)
+        raw=dict(owner_approved=True,effective_at=100,known_at=100,
+            claims=[dict(key="claim",required=True)],
+            evidence=[dict(source_id=str(rid),payload_sha256=sha(payload),pointer="/text",
+                           start=0,text=payload["text"])],
+            revisions=[dict(key="claim",branch="origin",sequence=1,recorded_at=99,
+                            valid_from=0,valid_until=200,status="quotation",
+                            value=payload["text"],evidence_indices=[0])])
+        report=await authorize_and_compile(self.context(),DossierRequest(**raw))
+        self.assertTrue(report["required_evidence_ready"])
+        self.assertFalse(report["factual_truth_verified"])
+        replay=await authorize_and_compile(self.context(),DossierRequest(
+            **raw,expected_report_sha256=report["report_sha256"]))
+        self.assertEqual(report,replay)
+        with self.assertRaises(RecordUnavailable):
+            await authorize_and_compile(self.context(owner=self.other_owner),DossierRequest(**raw))
+        async with self.admin.acquire() as db:
+            await db.execute("UPDATE sovereign_consents SET enabled=false,revision=revision+1 WHERE tenant_id=$1 AND owner_id=$2 AND scope='memory'",self.tenant,self.owner)
+        with self.assertRaises(ConsentRequired):
+            await authorize_and_compile(self.context(),DossierRequest(**raw))
+        async with self.admin.acquire() as db:
+            await db.execute("UPDATE sovereign_consents SET enabled=true,revision=revision+1 WHERE tenant_id=$1 AND owner_id=$2 AND scope='memory'",self.tenant,self.owner)
+        await self.context().store.erase(rid)
+        with self.assertRaises(RecordUnavailable):
+            await authorize_and_compile(self.context(),DossierRequest(**raw))
+
 if __name__ == "__main__":
     unittest.main()
