@@ -24,7 +24,11 @@ from ..crypto import b64
 from .documents import Request, canonical
 from .frontier_common import save_replay_record, sha, pointer_value
 from .provenance import ReceiptSigner
-from .discovery import Computation
+# Freeze the disclosure schema independently from the expanding Studio allowlist.
+class Computation(Request):
+    record_id: UUID
+    family: Literal["geometry", "transition", "belief", "interrogation", "abstraction", "trajectory", "tournament", "artifact", "structural", "mechanism", "tensor", "immune", "market", "jurisdiction", "goal", "dialect", "survival", "spectral", "conjecture", "automata", "prior_art", "chaos", "hardware", "structuring", "governor", "voice", "spatial", "consolidation", "adaptive", "royalty", "shield", "compute", "axiom_world", "axiom_glue", "axiom_fork", "axiom_match", "axiom_premises", "axiom_negotiate", "axiom_meta", "axiom_protocol", "axiom_defense", "axiom_factory", "axiom_audio"]
+
 
 
 def decode64(value: str, length=None, maximum=300_000):
@@ -86,7 +90,7 @@ CONDITIONAL_CONSENTS = {"credential.issue": {"computations": "consent scope of e
 def required_consents(operation, payload):
     if operation != "credential.issue":
         return []
-    from .discovery import Computation, scopes
+    from .discovery import scopes
     return scopes([Computation.model_validate(x) for x in payload.get("computations", [])])
 
 
